@@ -1,0 +1,18 @@
+{
+  "stages": {
+    "angle": {
+      "seconds": 41.3,
+      "at": "2026-11-12 01:29"
+    },
+    "write": {
+      "seconds": 385.7,
+      "at": "2026-11-12 01:35"
+    },
+    "script_eval": {
+      "seconds": 27.8,
+      "at": "2026-11-12 01:36"
+    }
+  },
+  "llm_usd": 0.5413,
+  "total_seconds": 454.8
+}

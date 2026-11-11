@@ -26,13 +26,16 @@ from pipeline.llm import LLMUnavailable, _extract_json, _load_env, _spend, setti
 ROOT = Path(__file__).resolve().parents[1]
 
 RESEARCH_PROMPT = """Research the place below for a two-host travel audio episode (4-5 minutes).
-Search the web. Collect 25-40 facts, each a single checkable claim. Cover:
-- the one thing most visitors do not know;
-- stories with people in them;
-- what a visitor sees, hears, smells and tastes;
-- local words and what they mean;
-- practical details worth knowing on site;
-- numbers and dates, each with a source.
+Search the web. Collect 25-35 facts, each a single checkable claim. This is material for
+storytelling, not a guidebook. Aim for this mix:
+- at least 3 surprises: things most visitors do not know, myths that turn out false, odd details;
+- at least 8 stories with people in them: who built it, who fought over it, legends, rituals;
+- at least 5 senses: what a visitor sees, hears, smells and tastes there, specifically;
+- 3-5 local words and what they mean;
+- at most 4 practical details (timings, dress rules) - never addresses, phone numbers,
+  coordinates, ticket prices or official contact pages;
+- numbers and dates only where they make a story (with a source).
+Prefer fewer, richer facts over many dry ones.
 For every fact give its source URLs and a confidence mark:
   high = two independent sources agree, or one official source
   medium = one reasonable source

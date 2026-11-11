@@ -20,21 +20,25 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 SPEND_FILE = ROOT / "output" / "llm_spend.json"
 
-DEFAULT_MODELS = {"openai": "gpt-5.1", "anthropic": "claude-sonnet-5-5"}
+DEFAULT_MODELS = {"openai": "gpt-5.5", "anthropic": "claude-sonnet-5-5"}
 # Rough USD per million tokens (input, output). Unknown models use the fallback.
 PRICES: dict[str, tuple[float, float]] = {
     "gpt-4o": (2.5, 10.0),
-    "fallback": (3.0, 15.0),
+    # Prices for current models were not checked; this deliberately high guess keeps
+    # the spend limit conservative. Replace with real prices when known.
+    "fallback": (5.0, 25.0),
 }
 
 
 def _load_env() -> None:
+    """Values in the project's .env win over the shell. (~/.zshrc exports an older
+    OPENAI_API_KEY that OpenAI rejects; the project's own key must take precedence.)"""
     env = ROOT / ".env"
     if not env.exists():
         return
     for line in env.read_text(encoding="utf-8").splitlines():
-        m = re.match(r"^\s*([A-Z_][A-Z0-9_]*)\s*=\s*(.*)\s*$", line)
-        if m and m.group(1) not in os.environ:
+        m = re.match(r"^\s*(?:export\s+)?([A-Z_][A-Z0-9_]*)\s*=\s*(.*)\s*$", line)
+        if m and m.group(2).strip():
             os.environ[m.group(1)] = m.group(2).strip().strip('"').strip("'")
 
 

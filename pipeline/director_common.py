@@ -18,6 +18,9 @@ SECTIONS = ("arrival", "culture", "performance", "craft", "food", "close")
 
 
 def client() -> OpenAI:
+    # The project's .env key must win over an older key exported in ~/.zshrc.
+    from pipeline.llm import _load_env
+    _load_env()
     if not os.environ.get("OPENAI_API_KEY"):
         raise SystemExit(
             "OPENAI_API_KEY not set. Add it to .env or export it in your shell."

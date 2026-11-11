@@ -131,14 +131,25 @@ Scored against one common reference (the mixed text), since each form's own spel
 ### Name check (Phase 7)
 - Chokhi Dhani Hinglish, Maya Abhay: 23/23 names pass listen-back on the first spelling.
 
+### Automatic research and writing (key working, 2026-11-12)
+- Model: gpt-5.5 (account also has gpt-5.6-*, gpt-6-*, gpt-6.1-*; prices unchecked).
+- research.py on Meenakshi Temple: 42 facts (34 high, 8 medium) in 3 min, but dry (12 practical incl.
+  address, 2 surprises). Prompt rewritten to require stories/surprises/senses and cap practical; not re-run.
+- Writer on Chokhi Dhani Hinglish (run 2026-11-12-hing-auto): passes hard checks, 727 words, English
+  share 11% (warning). Judge 3.57/5 - exactly the same as the hand-written script, so the judge does not
+  separate them yet; calibration (H4) is needed before trusting it.
+
 ## Spend estimate (OpenAI)
 
-USD 0.00
+USD 1.17 (output/llm_spend.json; high fallback prices)
 
 ## Open questions for Parth
 
 0. The listening session: output/blind/review/index.html (links to the clip page and script page).
 
-1. The OpenAI key in `.env` is rejected (401 "Incorrect API key"). Code that calls an LLM
-   (research.py, writer, judge) cannot run automatically until a working key is added. Until then
-   the model running this plan does that work in-session and saves results in the same formats.
+1. RESOLVED 2026-11-12: the key in `.env` is valid. `~/.zshrc` exports an older OPENAI_API_KEY
+   (84 chars, not "sk-") that overrode it. pipeline/llm.py and director_common.py now let `.env` win.
+   ~/.zshrc was not changed; Parth may want to remove that old line.
+2. Budget: automatic research costs ~0.59 USD per place and writing ~0.54 per script (estimates at a
+   deliberately high fallback price). Finishing the golden set (7 more places + scripts) would pass
+   the 5 USD limit. Needs Parth's yes on a higher limit.

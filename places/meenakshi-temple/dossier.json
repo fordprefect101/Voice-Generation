@@ -1,0 +1,410 @@
+{
+  "place": "Meenakshi Amman Temple",
+  "slug": "meenakshi-temple",
+  "city": "Madurai",
+  "country": "India",
+  "method": "pipeline/research.py (gpt-5.5 + web_search)",
+  "facts": [
+    {
+      "id": "meenakshi-01",
+      "claim": "Arulmigu Meenakshi Sundaraswarar Temple is in Madurai South, Madurai District, Tamil Nadu, India, with the postal code 625001.",
+      "kind": "place",
+      "confidence": "high",
+      "sources": [
+        "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/index_temple.php?action=contact_us&tid=31962"
+      ]
+    },
+    {
+      "id": "meenakshi-02",
+      "claim": "The temple’s official contact address places it on Chithirai Veedhi in Madurai.",
+      "kind": "practical",
+      "confidence": "high",
+      "sources": [
+        "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/index_temple.php?action=contact_us&tid=31962"
+      ]
+    },
+    {
+      "id": "meenakshi-03",
+      "claim": "The twin temple enshrines Meenakshi, identified with Parvati, and Sundareswarar, identified with Shiva.",
+      "kind": "culture",
+      "confidence": "high",
+      "sources": [
+        "https://www.tamilnadutourism.com/attractions/temples/meenakshi-amman-temple",
+        "https://madurai.nic.in/tourist-place/sri-meenakshi-sundareswarar-temple/"
+      ]
+    },
+    {
+      "id": "meenakshi-04",
+      "claim": "Madurai District’s official site describes the temple complex as extending over 65,000 square metres.",
+      "kind": "place",
+      "confidence": "high",
+      "sources": [
+        "https://madurai.nic.in/tourist-place/sri-meenakshi-sundareswarar-temple/"
+      ]
+    },
+    {
+      "id": "meenakshi-05",
+      "claim": "Madurai District’s official site says the temple first came into being about 2,000 years ago.",
+      "kind": "history",
+      "confidence": "high",
+      "sources": [
+        "https://madurai.nic.in/tourist-place/sri-meenakshi-sundareswarar-temple/"
+      ],
+      "note": "This is the district tourism wording; the exact archaeological construction date is not fixed."
+    },
+    {
+      "id": "meenakshi-06",
+      "claim": "Tamil Nadu Tourism says the present temple structure was built during 1623–1655 CE.",
+      "kind": "history",
+      "confidence": "medium",
+      "sources": [
+        "https://www.tamilnadutourism.com/attractions/temples/meenakshi-amman-temple"
+      ],
+      "note": "Madurai District phrases the same period as a major expansion under Thirumalai Nayak rather than as the whole construction."
+    },
+    {
+      "id": "meenakshi-07",
+      "claim": "The temple has 14 gopurams, or temple towers, according to Tamil Nadu Tourism.",
+      "kind": "place",
+      "confidence": "high",
+      "sources": [
+        "https://www.tamilnadutourism.com/attractions/temples/meenakshi-amman-temple",
+        "https://ewsdata.rightsindevelopment.org/files/documents/37/ADB-40648-037_1N1i4cC.pdf"
+      ]
+    },
+    {
+      "id": "meenakshi-08",
+      "claim": "Tamil Nadu Tourism gives the gopurams’ heights as roughly 45 to 50 metres.",
+      "kind": "place",
+      "confidence": "high",
+      "sources": [
+        "https://www.tamilnadutourism.com/attractions/temples/meenakshi-amman-temple"
+      ]
+    },
+    {
+      "id": "meenakshi-09",
+      "claim": "The southern gopuram is the tallest tower in the complex.",
+      "kind": "place",
+      "confidence": "medium",
+      "sources": [
+        "https://govtmuseumchennai.org/uploads/topics/16529639911706.pdf",
+        "https://ewsdata.rightsindevelopment.org/files/documents/37/ADB-40648-037_1N1i4cC.pdf"
+      ],
+      "note": "Sources agree that the south tower is tallest, but differ on height: 160 feet in one museum directory and 51.9 metres, about 170 feet, in an ADB-linked tourism document."
+    },
+    {
+      "id": "meenakshi-10",
+      "claim": "A surprising detail for visitors is that the famous 'Hall of Thousand Pillars' actually has 985 pillars.",
+      "kind": "surprise",
+      "confidence": "high",
+      "sources": [
+        "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/madurai/sri-meenakshi-sundareswarar-temple.html",
+        "https://smarthistory.org/meenakshi-madurai/"
+      ]
+    },
+    {
+      "id": "meenakshi-11",
+      "claim": "The Tamil name Ayiramkaal Mandapam means Hall of Thousand Pillars.",
+      "kind": "language",
+      "confidence": "high",
+      "sources": [
+        "https://madurai.nic.in/tourist-place/sri-meenakshi-sundareswarar-temple/"
+      ]
+    },
+    {
+      "id": "meenakshi-12",
+      "claim": "The temple has stone musical pillars that produce different notes when tapped.",
+      "kind": "senses",
+      "confidence": "high",
+      "sources": [
+        "https://madurai.nic.in/tourist-place/sri-meenakshi-sundareswarar-temple/",
+        "https://www.tamilnadutourism.com/attractions/temples/meenakshi-amman-temple"
+      ]
+    },
+    {
+      "id": "meenakshi-13",
+      "claim": "Tamil Nadu Tourism identifies Potramarai Kulam as the large water tank inside the temple complex.",
+      "kind": "place",
+      "confidence": "medium",
+      "sources": [
+        "https://www.tamilnadutourism.com/attractions/temples/meenakshi-amman-temple"
+      ]
+    },
+    {
+      "id": "meenakshi-14",
+      "claim": "Corridor walls around the temple tank carry murals showing stories from the Thiruvilaiyadal Puranam.",
+      "kind": "culture",
+      "confidence": "high",
+      "sources": [
+        "https://www.tamilnadutourism.com/attractions/temples/meenakshi-amman-temple",
+        "https://www.incredibleindia.gov.in/en/tamil-nadu/madurai/meenakshi-amman-temple"
+      ]
+    },
+    {
+      "id": "meenakshi-15",
+      "claim": "The temple’s official history counts the site among the 274 Shaiva shrines praised in Tevaram hymns.",
+      "kind": "culture",
+      "confidence": "high",
+      "sources": [
+        "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/history.php?tid=31962"
+      ]
+    },
+    {
+      "id": "meenakshi-16",
+      "claim": "In the temple’s own history, a merchant named Dhananjayan found a self-manifested Shiva lingam in the Kadamba forest and saw celestial beings worship it at night.",
+      "kind": "story",
+      "confidence": "high",
+      "sources": [
+        "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/history.php?tid=31962"
+      ]
+    },
+    {
+      "id": "meenakshi-17",
+      "claim": "In the temple’s own history, Kulasekara Pandya built a great temple and city after Shiva appeared to him in a dream.",
+      "kind": "story",
+      "confidence": "high",
+      "sources": [
+        "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/history.php?tid=31962"
+      ]
+    },
+    {
+      "id": "meenakshi-18",
+      "claim": "The official temple history says a Kadamba tree still stands in the northern circuit as a reminder of the old Kadambavanam forest.",
+      "kind": "surprise",
+      "confidence": "high",
+      "sources": [
+        "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/history.php?tid=31962"
+      ]
+    },
+    {
+      "id": "meenakshi-19",
+      "claim": "Another foundation legend says Indra discovered or enshrined the self-manifested lingam at Madurai.",
+      "kind": "story",
+      "confidence": "high",
+      "sources": [
+        "https://www.tamilnadutourism.com/attractions/temples/meenakshi-amman-temple",
+        "https://www.incredibleindia.gov.in/en/tamil-nadu/madurai/meenakshi-amman-temple"
+      ]
+    },
+    {
+      "id": "meenakshi-20",
+      "claim": "The name Meenakshi is commonly explained as 'fish-eyed goddess.'",
+      "kind": "language",
+      "confidence": "high",
+      "sources": [
+        "https://smarthistory.org/meenakshi-madurai/",
+        "https://www.rarebooksocietyofindia.org/book_archive/196174216674_10153610922011675.pdf"
+      ]
+    },
+    {
+      "id": "meenakshi-21",
+      "claim": "In a major Meenakshi legend, she is born with three breasts and the third disappears when she meets Shiva.",
+      "kind": "story",
+      "confidence": "high",
+      "sources": [
+        "https://smarthistory.org/meenakshi-madurai/",
+        "https://www.rarebooksocietyofindia.org/book_archive/196174216674_10153610922011675.pdf"
+      ]
+    },
+    {
+      "id": "meenakshi-22",
+      "claim": "In the same legend, Meenakshi is raised as a warrior and ruler rather than as a passive bride.",
+      "kind": "people",
+      "confidence": "medium",
+      "sources": [
+        "https://smarthistory.org/meenakshi-madurai/"
+      ]
+    },
+    {
+      "id": "meenakshi-23",
+      "claim": "Malik Kafur’s forces damaged or plundered Madurai and the temple in the early fourteenth century.",
+      "kind": "history",
+      "confidence": "medium",
+      "sources": [
+        "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/history.php?tid=31962",
+        "https://madurai.nic.in/history/",
+        "https://www.tamilnadutourism.com/attractions/temples/meenakshi-amman-temple"
+      ],
+      "note": "Sources disagree on the exact date: Madurai District says April 1311, while Tamil Nadu Tourism’s temple page says 1310."
+    },
+    {
+      "id": "meenakshi-24",
+      "claim": "The official temple history says the Thousand Pillar Hall was built in the time of Viswanatha Nayak by Ariyanatha Mudaliar.",
+      "kind": "people",
+      "confidence": "high",
+      "sources": [
+        "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/history.php?tid=31962"
+      ]
+    },
+    {
+      "id": "meenakshi-25",
+      "claim": "The official temple history says Thirumalai Nayak ruled from 1623 to 1659 and gave villages and jewels to the temple.",
+      "kind": "people",
+      "confidence": "high",
+      "sources": [
+        "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/history.php?tid=31962"
+      ]
+    },
+    {
+      "id": "meenakshi-26",
+      "claim": "Tamil Nadu Tourism says about 15,000 devotees visit the temple on a typical day.",
+      "kind": "practical",
+      "confidence": "medium",
+      "sources": [
+        "https://www.tamilnadutourism.com/attractions/temples/meenakshi-amman-temple"
+      ],
+      "note": "Visitor counts can change seasonally and during festivals."
+    },
+    {
+      "id": "meenakshi-27",
+      "claim": "Tamil Nadu Tourism says the Thirukalyanam festival can draw more than one million visitors.",
+      "kind": "culture",
+      "confidence": "high",
+      "sources": [
+        "https://www.tamilnadutourism.com/attractions/temples/meenakshi-amman-temple"
+      ]
+    },
+    {
+      "id": "meenakshi-28",
+      "claim": "The Chithirai festival begins with Kodi Yetram, the hoisting of the flag by the chief priest at the Meenakshi temple.",
+      "kind": "culture",
+      "confidence": "high",
+      "sources": [
+        "https://www.tamilnadutourism.com/attractions/festivals/chithirai-festival"
+      ]
+    },
+    {
+      "id": "meenakshi-29",
+      "claim": "In the Chithirai festival story, Vishnu as Alagar rides toward Madurai on a golden horse, learns he is late for Meenakshi’s wedding, and returns toward Azhagar Kovil without crossing the Vaigai.",
+      "kind": "story",
+      "confidence": "high",
+      "sources": [
+        "https://www.tamilnadutourism.com/attractions/festivals/chithirai-festival",
+        "https://www.incredibleindia.gov.in/en/tamil-nadu/madurai"
+      ]
+    },
+    {
+      "id": "meenakshi-30",
+      "claim": "The official temple opening hours are 5:00 AM to 12:30 PM and 4:00 PM to 10:00 PM.",
+      "kind": "practical",
+      "confidence": "high",
+      "sources": [
+        "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/index_temple.php?action=pooja_info&tid=31962"
+      ],
+      "note": "Tamil Nadu Tourism’s public page gives 9:00 AM to 7:00 PM, so visitors should treat the temple’s HR&CE page as the stronger source and recheck before going."
+    },
+    {
+      "id": "meenakshi-31",
+      "claim": "The official pooja schedule lists six daily poojas, beginning with Thiruvananthal Pooja at 5:30–5:45 AM and ending with Palliyarai Pooja at 9:30–10:00 PM.",
+      "kind": "practical",
+      "confidence": "high",
+      "sources": [
+        "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/index_temple.php?action=pooja_info&tid=31962"
+      ]
+    },
+    {
+      "id": "meenakshi-32",
+      "claim": "The official temple site warns that daily pooja times may change during festivals.",
+      "kind": "practical",
+      "confidence": "high",
+      "sources": [
+        "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/index_temple.php?action=pooja_info&tid=31962"
+      ]
+    },
+    {
+      "id": "meenakshi-33",
+      "claim": "The official service-fee list gives special-entry charges of ₹100 for both Amman and Swami shrines and ₹50 for either Amman or Swami alone.",
+      "kind": "practical",
+      "confidence": "high",
+      "sources": [
+        "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/index_temple.php?action=pooja_info&tid=31962"
+      ]
+    },
+    {
+      "id": "meenakshi-34",
+      "claim": "The official service-fee list gives ₹5 as the mobile-phone safekeeping charge and ₹2 as the belongings-room charge.",
+      "kind": "practical",
+      "confidence": "high",
+      "sources": [
+        "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/index_temple.php?action=pooja_info&tid=31962"
+      ]
+    },
+    {
+      "id": "meenakshi-35",
+      "claim": "The official facilities list says free footwear safekeeping is available at five entrances.",
+      "kind": "practical",
+      "confidence": "high",
+      "sources": [
+        "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/facility.php?tid=31962"
+      ]
+    },
+    {
+      "id": "meenakshi-36",
+      "claim": "The official facilities list says RO drinking water is available at five gopuram entrances.",
+      "kind": "practical",
+      "confidence": "high",
+      "sources": [
+        "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/facility.php?tid=31962"
+      ]
+    },
+    {
+      "id": "meenakshi-37",
+      "claim": "The official facilities list says a wheelchair is available near the kumkum-preparation room at the junction of West Aadi Veedhi and South Aadi Veedhi.",
+      "kind": "practical",
+      "confidence": "high",
+      "sources": [
+        "https://maduraimeenakshi.hrce.tn.gov.in/hrcehome/facility.php?tid=31962"
+      ]
+    },
+    {
+      "id": "meenakshi-38",
+      "claim": "Madurai Airport is roughly 11 to 12 kilometres from the temple or city centre.",
+      "kind": "practical",
+      "confidence": "medium",
+      "sources": [
+        "https://madurai.nic.in/tourist-place/sri-meenakshi-sundareswarar-temple/",
+        "https://www.tamilnadutourism.com/attractions/temples/meenakshi-amman-temple"
+      ],
+      "note": "Madurai District gives about 12 km from the city; Tamil Nadu Tourism gives 11 km from the temple."
+    },
+    {
+      "id": "meenakshi-39",
+      "claim": "Madurai Junction has direct train connections to major Indian cities including New Delhi, Mumbai, Kolkata and Chennai.",
+      "kind": "practical",
+      "confidence": "high",
+      "sources": [
+        "https://madurai.nic.in/tourist-place/sri-meenakshi-sundareswarar-temple/"
+      ]
+    },
+    {
+      "id": "meenakshi-40",
+      "claim": "The temple’s Maha Kumbhabhishekam was scheduled for 17 September 2026.",
+      "kind": "history",
+      "confidence": "high",
+      "sources": [
+        "https://madurai.nic.in/meenakashmi-amman-temple/",
+        "https://madurai.nic.in/kumbhabhishekam/"
+      ],
+      "note": "As of 11 November 2026, this date is in the past."
+    },
+    {
+      "id": "meenakshi-41",
+      "claim": "Madurai Malli jasmine has official GI registration, with certificate date 15 January 2013.",
+      "kind": "senses",
+      "confidence": "high",
+      "sources": [
+        "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/238",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1860960&lang=2&reg=3"
+      ]
+    },
+    {
+      "id": "meenakshi-42",
+      "claim": "Incredible India describes jigarthanda as a cold beverage that originated in Madurai and is made with milk, almond gum, sarsaparilla-root syrup, sugar and ice cream.",
+      "kind": "food",
+      "confidence": "medium",
+      "sources": [
+        "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/madurai/food-and-cuisine.html"
+      ]
+    }
+  ]
+}

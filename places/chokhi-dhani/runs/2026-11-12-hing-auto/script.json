@@ -1,0 +1,403 @@
+{
+  "place": "chokhi-dhani",
+  "lang": "hing",
+  "angle": {
+    "title": "The Snake Dance Question",
+    "hook": "A dancer in black spins like a cobra under Jaipur’s evening lights—and one host whispers, “How old is this moment, really?”",
+    "beats": [
+      {
+        "beat": "The hosts arrive on Tonk Road after dark, expecting a village, then realize Chokhi Dhani is a purpose-built recreation of rural Rajasthan: an evening world made for families and travelers to step out of the city for a few hours.",
+        "facts": [
+          "cd-01",
+          "cd-03",
+          "cd-09"
+        ]
+      },
+      {
+        "beat": "They follow the sound of music to a Kalbelia performance, where the dance’s snake-like movements open a story of a travelling community once associated with handling snakes, venom, herbal medicine, and a guru said to have given power over snakes.",
+        "facts": [
+          "cd-12",
+          "kb-02",
+          "kb-03"
+        ]
+      },
+      {
+        "beat": "The scene complicates: Kalbelia is now UNESCO-recognized and carried to world stages by figures like Gulabo Sapera, yet one researcher argues the staged version visitors often see was shaped largely in the 1980s, after snake charming was restricted.",
+        "facts": [
+          "kb-01",
+          "kb-05",
+          "kb-04"
+        ]
+      },
+      {
+        "beat": "Over dinner on low seats with leaf plates being refilled again and again, the hosts ask whether authenticity is about age—or about how a community keeps moving when its old livelihood changes.",
+        "facts": [
+          "cd-13",
+          "fd-05"
+        ]
+      }
+    ],
+    "surprise": "The “ancient” snake dance a visitor watches may, in its staged form, be partly a 1980s reinvention after snake charming was restricted.",
+    "close": "At Chokhi Dhani, the cobra may be gone, but the curve of its body keeps moving; next time, we follow another Rajasthan performance where wood starts talking.",
+    "why": "The Kalbelia angle is strongest because it gives the episode a visible scene, a human conflict over authenticity and livelihood, and a genuinely repeatable surprise.",
+    "all": [
+      {
+        "title": "The Snake Dance Question",
+        "hook": "A dancer in black spins like a cobra under Jaipur’s evening lights—and one host whispers, “How old is this moment, really?”",
+        "beats": [
+          {
+            "beat": "The hosts arrive on Tonk Road after dark, expecting a village, then realize Chokhi Dhani is a purpose-built recreation of rural Rajasthan: an evening world made for families and travelers to step out of the city for a few hours.",
+            "facts": [
+              "cd-01",
+              "cd-03",
+              "cd-09"
+            ]
+          },
+          {
+            "beat": "They follow the sound of music to a Kalbelia performance, where the dance’s snake-like movements open a story of a travelling community once associated with handling snakes, venom, herbal medicine, and a guru said to have given power over snakes.",
+            "facts": [
+              "cd-12",
+              "kb-02",
+              "kb-03"
+            ]
+          },
+          {
+            "beat": "The scene complicates: Kalbelia is now UNESCO-recognized and carried to world stages by figures like Gulabo Sapera, yet one researcher argues the staged version visitors often see was shaped largely in the 1980s, after snake charming was restricted.",
+            "facts": [
+              "kb-01",
+              "kb-05",
+              "kb-04"
+            ]
+          },
+          {
+            "beat": "Over dinner on low seats with leaf plates being refilled again and again, the hosts ask whether authenticity is about age—or about how a community keeps moving when its old livelihood changes.",
+            "facts": [
+              "cd-13",
+              "fd-05"
+            ]
+          }
+        ],
+        "surprise": "The “ancient” snake dance a visitor watches may, in its staged form, be partly a 1980s reinvention after snake charming was restricted.",
+        "close": "At Chokhi Dhani, the cobra may be gone, but the curve of its body keeps moving; next time, we follow another Rajasthan performance where wood starts talking."
+      },
+      {
+        "title": "The Village That Was Built",
+        "hook": "What if Jaipur’s famous village night is not an old village at all, but a carefully made doorway into an imagined Rajasthan?",
+        "beats": [
+          {
+            "beat": "The hosts begin at the edge of Jaipur, on Tonk Road, walking into a place that looks rural but was built as a recreation—an evening destination rather than an inherited village.",
+            "facts": [
+              "cd-01",
+              "cd-03",
+              "cd-09"
+            ]
+          },
+          {
+            "beat": "They rewind to the early nineties, when Chokhi Dhani opened with the stated aim of promoting Rajasthan’s local heritage and culture, with business press naming Gul Vaswani and the Vaswani family behind the group.",
+            "facts": [
+              "cd-02",
+              "cd-04",
+              "cd-05"
+            ]
+          },
+          {
+            "beat": "The hosts test the illusion on foot: camel and bullock-cart rides, dancers, puppets, magicians, musicians, potters, and mehendi artists turn the resort into a walkable village fair.",
+            "facts": [
+              "cd-11",
+              "cd-12"
+            ]
+          },
+          {
+            "beat": "The story widens from one Jaipur night to a brand: a five-star ethnic resort was added in 1994, and the village-fair idea later travelled to places including Amritsar, Sonipat, and Dubai.",
+            "facts": [
+              "cd-06",
+              "cd-07"
+            ]
+          }
+        ],
+        "surprise": "Chokhi Dhani feels timeless, but it is a modern, early-nineties recreation that became exportable enough to reach Dubai.",
+        "close": "This is not a village preserved in amber; it is a village designed to be entered after sunset—next episode, we ask what happens when a staged tradition becomes someone’s first memory of a place."
+      },
+      {
+        "title": "Please, Take More",
+        "hook": "The night’s real drama is not on the stage—it is a server leaning over a leaf plate, insisting you eat one more bite.",
+        "beats": [
+          {
+            "beat": "The hosts sit low for dinner, eating from pattal leaf plates while servers keep refilling; the meal becomes a lesson in manuhar, the Rajasthani art of lovingly pressing food on a guest.",
+            "facts": [
+              "cd-13",
+              "fd-05"
+            ]
+          },
+          {
+            "beat": "Dal baati churma arrives as comfort food with desert intelligence: baked wheat balls dipped in ghee, lentils, and sweet crumbled wheat, with baati valued because it needs little water and keeps for days.",
+            "facts": [
+              "fd-01",
+              "fd-03"
+            ]
+          },
+          {
+            "beat": "Then comes gatte ki sabzi, gram-flour dumplings in yoghurt curry, another dish that makes sense where fresh vegetables may not always be easy to rely on.",
+            "facts": [
+              "fd-04"
+            ]
+          },
+          {
+            "beat": "Between bites, the hosts step back into the evening fair—Ghoomar skirts flaring like wheels, puppets dancing, craftspeople working—then return to the table, where hospitality is the final performance.",
+            "facts": [
+              "cd-12",
+              "gh-01",
+              "kp-01"
+            ]
+          }
+        ],
+        "surprise": "Baati is not just indulgent ghee-soaked comfort food; it is desert engineering, needing little water and lasting for days.",
+        "close": "At Chokhi Dhani, the plate is never just a plate—it is an argument that you are still a guest; next time, we chase the Rajasthan stories told not by food, but by puppets on strings."
+      }
+    ]
+  },
+  "turns": [
+    {
+      "host": "F",
+      "text": "काली dress में उसकी चाल सच में सांप जैसी लहरदार है—पर ये डांस कितना पुराना होगा?",
+      "facts": [
+        "cd-12",
+        "kb-02"
+      ]
+    },
+    {
+      "host": "M",
+      "text": "हाँ, यही तो चोखी ढाणी का मज़ा और confusion है। जयपुर से बाहर टोंक रोड पर रात होते ही ये पूरा मेला-सा खुल जाता है।",
+      "facts": [
+        "cd-01",
+        "cd-09"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "मैंने सोचा था हम किसी पुराने गाँव में जा रहे हैं। लेकिन gate के अंदर lights, music, families… सब बहुत planned लग रहा है।",
+      "facts": [
+        "cd-03",
+        "cd-09"
+      ]
+    },
+    {
+      "host": "M",
+      "text": "हाँ, असली गाँव नहीं—गाँव की feel बनाकर रखी है, ताकि शहर वाले एक शाम में पूरा राजस्थान चख लें।",
+      "facts": [
+        "cd-03"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "मतलब ये सचमुच का गाँव कम, गाँव जैसी शाम ज़्यादा है? जैसे शहर के बीच pause button मिल गया।",
+      "facts": [
+        "cd-03",
+        "cd-09"
+      ]
+    },
+    {
+      "host": "M",
+      "text": "Exactly. देखो, एक तरफ़ तांगा की आवाज़ है, दूसरी तरफ़ ढोल। और हवा में खाना, धुआँ, मेहंदी, सब mix हो रहा है।",
+      "facts": [
+        "cd-11",
+        "cd-12"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "और बच्चों की आवाज़ भी। कोई camel ride की तरफ़ भाग रहा है, कोई puppet show ढूँढ रहा है। ये full fair जैसा है।",
+      "facts": [
+        "cd-11",
+        "cd-12"
+      ]
+    },
+    {
+      "host": "M",
+      "text": "हाँ, यहाँ हर मोड़ पर कुछ रखा है—उधर कठपुतली वाला बच्चे को आवाज़ दे रहा है, इधर कुम्हार चाक घुमा रहा है। हर दस कदम पर scene बदल रहा है।",
+      "facts": [
+        "cd-12",
+        "cd-03"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "रुको, वो ढोल तेज़ हो गया। और ये वही black costume वाली dancer है न? कालबेलिया?",
+      "facts": [
+        "cd-12"
+      ]
+    },
+    {
+      "host": "M",
+      "text": "हाँ, कालबेलिया। उसके हाथ देख—कलाई से कंधे तक पूरा शरीर लहर की तरह चल रहा है।",
+      "facts": [
+        "kb-02"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "इसलिए लोग इसे snake dance बोल देते हैं। लेकिन ये सिर्फ़ style नहीं लग रहा, पीछे कोई community story है?",
+      "facts": [
+        "kb-02"
+      ]
+    },
+    {
+      "host": "M",
+      "text": "हाँ। कालबेलिया लोग पहले घूमंतू समुदाय थे। पहले इनके काम का बड़ा हिस्सा सांपों से जुड़ा था—सांप पकड़ना, ज़हर की समझ, जड़ी-बूटियाँ। इसलिए ये movement हवा से नहीं आया।",
+      "facts": [
+        "kb-02"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "मतलब dance में जो cobra वाली body दिख रही है, वो सिर्फ़ costume idea नहीं है। उनकी old livelihood की memory भी है।",
+      "facts": [
+        "kb-02"
+      ]
+    },
+    {
+      "host": "M",
+      "text": "बिलकुल। एक लोक-कहानी भी सुनने को मिलती है—कानीपाव नाथ गुरु वाली। लोग मानते हैं कि उनसे सांपों से जुड़ी खास विद्या मिली।",
+      "facts": [
+        "kb-03"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "ये सुनकर performance अलग दिखने लगी। अभी तक बस fast spins दिख रहे थे। अब हर bend में कोई पुरानी बात चिपकी लग रही है।",
+      "facts": [
+        "kb-02",
+        "kb-03"
+      ]
+    },
+    {
+      "host": "M",
+      "text": "और ये सिर्फ़ यहाँ तक नहीं रुका। twenty ten में UNESCO ने कालबेलिया गीत और नृत्य को अपनी intangible heritage list में दर्ज किया।",
+      "facts": [
+        "kb-01"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "ओह, तो ये यहाँ courtyard तक limited नहीं रहा। ये world stages तक गया होगा?",
+      "facts": [
+        "kb-01"
+      ]
+    },
+    {
+      "host": "M",
+      "text": "हाँ। और इसमें गुलाबो सपेरा का नाम बार-बार आता है—उन्होंने इसे सचमुच दुनिया तक पहुँचाया।",
+      "facts": [
+        "kb-05"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "तो फिर मेरा पहला सवाल वापस आ गया। जो हम देख रहे हैं, वो कितना old है, और कितना stage के लिए shaped है?",
+      "facts": [
+        "kb-04"
+      ]
+    },
+    {
+      "host": "M",
+      "text": "यहीं twist है। मैंने researcher Ayla Joncheere का काम पढ़ा था। वो कहती हैं, आज वाला stage रूप ज़्यादातर nineteen eighties के बाद उभरा। तब सांप दिखाकर कमाने पर क़ानूनी और सामाजिक दबाव बढ़ने लगा।",
+      "facts": [
+        "kb-04"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "Wait, तो लोग जिसे ancient समझकर देखते हैं, वो असल में बाद में बना हुआ बचने का तरीका भी है?",
+      "facts": [
+        "kb-04"
+      ]
+    },
+    {
+      "host": "M",
+      "text": "हाँ, पर इसे fake बोलना easy और unfair होगा। जब पुराना काम बंद हुआ, उन्होंने वही शरीर की चाल, वही धुनें और अपनी यादें लेकर कमाई का नया तरीका बनाया।",
+      "facts": [
+        "kb-02",
+        "kb-04"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "मुझे ये बात ज़्यादा honest लगती है। परंपरा ज़िंदा है तो बदलेगी भी न—पत्थर की मूर्ति थोड़ी है।",
+      "facts": [
+        "kb-04"
+      ]
+    },
+    {
+      "host": "M",
+      "text": "हाँ, अब मुझे भी ‘कितना पुराना’ से ज़्यादा ये लग रहा है—काम गया तो इन्होंने हुनर कैसे बचाया।",
+      "facts": [
+        "kb-04",
+        "kb-02"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "मेरे लिए भी अब photo लेना थोड़ा अलग feel हो रहा है। अब ये सिर्फ़ घूमती skirt नहीं लग रही—इसके पीछे रोज़गार बदलने की पूरी कहानी है।",
+      "facts": [
+        "kb-02",
+        "kb-04"
+      ]
+    },
+    {
+      "host": "M",
+      "text": "चलो अब dinner की तरफ़। यहाँ लोग low बैठते हैं, पत्तल पर खाना आता है, और servers बार-बार refill करते रहते हैं।",
+      "facts": [
+        "cd-13"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "हाँ, मैंने ‘थोड़ा सा’ बोला था, और plate में फिर दाल बाटी चूरमा आ गया। ये प्यार है या pressure?",
+      "facts": [
+        "cd-13",
+        "fd-05"
+      ]
+    },
+    {
+      "host": "M",
+      "text": "राजस्थान में इसे मनुहार कहते हैं—प्यार से खिलाना, और फिर प्यार से तुम्हारी हार करवा देना।",
+      "facts": [
+        "fd-05",
+        "cd-13"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "पत्तल की smell, ghee की चमक, और पीछे ढोल। Server जैसे कटोरी घुमा-घुमा कर डाल रहा है, उसमें भी वही rhythm है।",
+      "facts": [
+        "cd-13",
+        "cd-12",
+        "kb-02"
+      ]
+    },
+    {
+      "host": "M",
+      "text": "तो हाँ, ये बनाया हुआ गाँव है। लेकिन ये दाल-बाटी खाते हुए भी दिमाग में वही बात घूम रही है। हम जिन चीज़ों को show बोलते हैं, वो किसी की रोज़ी भी हैं।",
+      "facts": [
+        "cd-03",
+        "kb-04"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "मतलब हाँ, हम tourist लोग शायद जल्दी फैसला कर देते हैं—ये असली, ये नकली। कभी-कभी असलीपन इस बात में है कि लोग बदलकर भी अपना कुछ बचा लें।",
+      "facts": [
+        "kb-04",
+        "kb-02"
+      ]
+    },
+    {
+      "host": "M",
+      "text": "सांप दिखाने वाला पुराना काम भले पीछे छूट गया, पर उसकी लहराती चाल नृत्य में रह गई। अगली बार चोखी ढाणी की कठपुतलियों और लकड़ी के खिलौनों की कहानी सुनेंगे।",
+      "facts": [
+        "kb-04",
+        "kp-03"
+      ]
+    }
+  ]
+}

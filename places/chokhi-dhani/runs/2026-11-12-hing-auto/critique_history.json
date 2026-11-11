@@ -1,0 +1,303 @@
+[
+  {
+    "hard": {
+      "passed": true,
+      "problems": {},
+      "warnings": [],
+      "stats": {
+        "words": 693,
+        "turns": 32,
+        "facts_used": [
+          "cd-01",
+          "cd-03",
+          "cd-09",
+          "cd-11",
+          "cd-12",
+          "cd-13",
+          "fd-05",
+          "kb-01",
+          "kb-02",
+          "kb-03",
+          "kb-04",
+          "kb-05",
+          "kp-03"
+        ],
+        "english_share": 0.222,
+        "host_words": {
+          "F": 340,
+          "M": 353
+        }
+      }
+    },
+    "critique": {
+      "marks": [
+        {
+          "turn": 1,
+          "quote": "जैसे cobra ने body बना ली हो। पर सच बताओ… ये moment कितना पुराना है?",
+          "problem": "पहली image striking है, लेकिन 'cobra ने body बना ली हो' बोलने में अजीब लगता है, और 'moment कितना पुराना है' unclear है—dance पुराना है, जगह पुरानी है, या performance tradition?",
+          "fix": "इसे बोलचाल में साफ़ करो: 'जैसे कोई कोबरा इंसान बनकर घूम रहा हो। पर ये डांस सच में कितना पुराना है?'"
+        },
+        {
+          "turn": 2,
+          "quote": "यही सवाल चोखी ढाणी में सबसे interesting है। जयपुर के बाहर, टोंक रोड पर, रात होते ही ये पूरा evening world खुलता है।",
+          "problem": "Host तुरंत guidebook mode में चला जाता है। 'सबसे interesting' generic है और 'evening world' unnatural phrase है।",
+          "fix": "दोस्त की तरह react करे: 'हाँ, यही तो चोखी ढाणी का मज़ा और confusion है। जयपुर से बाहर टोंक रोड पर रात होते ही ये पूरा मेला-सा खुल जाता है।'"
+        },
+        {
+          "turn": 4,
+          "quote": "ये rural राजस्थान की recreation है, जहाँ लोग शहर से कुछ घंटों के लिए बाहर निकलते हैं।",
+          "problem": "'rural राजस्थान की recreation' बहुत academic/ brochure जैसा है। दो दोस्त ऐसे नहीं बोलते।",
+          "fix": "सरल करो: 'ये असली पुराना गाँव नहीं है—राजस्थान के गाँव जैसा बनाया गया experience है, जहाँ शहर वाले शाम बिताने आते हैं।'"
+        },
+        {
+          "turn": 5,
+          "quote": "तो village feeling असली मिट्टी से कम, और evening experience से ज़्यादा आ रही है?",
+          "problem": "Thought अच्छा है, पर phrasing थोड़ी essay जैसी है। 'असली मिट्टी' बनाम 'evening experience' बहुत constructed लगता है।",
+          "fix": "ज़्यादा natural: 'मतलब ये सचमुच का गाँव कम, गाँव जैसी शाम ज़्यादा है?'"
+        },
+        {
+          "turn": 8,
+          "quote": "चोखी ढाणी इसी तरह design हुआ है। performers, musicians, potters, मेहंदी artists… सब मिलकर राजस्थान का छोटा सा walk-through version बनाते हैं।",
+          "problem": "यह marketing explainer जैसा लग रहा है, दोस्ताना observation नहीं। 'walk-through version' भी unnatural है।",
+          "fix": "Scene से बोलो: 'हाँ, यहाँ हर मोड़ पर कुछ रखा है—कहीं कठपुतली, कहीं कुम्हार, कहीं मेहंदी। जैसे राजस्थान की छोटी-छोटी झलकियाँ एक जगह जमा कर दी हों।'"
+        },
+        {
+          "turn": 10,
+          "quote": "देखो उसकी कमर और हाथ। movement सीधी line में नहीं है, पूरा snake जैसा curve है।",
+          "problem": "'देखो उसकी कमर' थोड़ा objectifying लग सकता है, खासकर dancer को describe करते हुए।",
+          "fix": "Focus movement पर रखो: 'देखो उसके हाथ और spins—कुछ भी सीधी line में नहीं है, सब snake जैसे curves में जा रहा है।'"
+        },
+        {
+          "turn": 12,
+          "quote": "कालबेलिया एक travelling community रही है। पहले उनका काम snakes handle करना, venom trade करना, और herbal medicine से जुड़ा था।",
+          "problem": "यह अचानक lecture बन जाता है। 'venom trade' भी भारी और थोड़ा अस्पष्ट है—क्या बेचते थे, क्यों, किस context में?",
+          "fix": "आवाज़ को conversational रखो: 'हाँ। कालबेलिया लोग पहले घूमंतू समुदाय थे। सांप पकड़ना, ज़हर और जड़ी-बूटियों से जुड़ा काम—उनकी रोज़ी-रोटी उसी दुनिया से जुड़ी थी।'"
+        },
+        {
+          "turn": 14,
+          "quote": "उनकी origin story में कानीपाव नाम के Nath guru आते हैं। कहा जाता है, उन्होंने snakes पर power दी थी।",
+          "problem": "Myth को बहुत flat और vague तरीके से बोला गया है। 'snakes पर power दी थी' childish/unclear लगता है।",
+          "fix": "इसे सावधानी और oral-tradition tone में कहो: 'उनकी कहानियों में कानीपाव नाम के नाथ गुरु का ज़िक्र आता है—माना जाता है कि उनसे सांपों से जुड़ी खास विद्या मिली।'"
+        },
+        {
+          "turn": 16,
+          "quote": "कालबेलिया songs और dances को UNESCO ने Twenty ten में अपनी Representative List में रखा।",
+          "problem": "Pure fact-drop है। 'Twenty ten' हिंदी flow में अटकता है, और 'Representative List' बिना explain किए bureaucratic लगता है।",
+          "fix": "Fact को हल्का बनाओ: 'और ये सिर्फ़ यहाँ तक नहीं रुका—2010 में UNESCO ने कालबेलिया songs और dance को intangible heritage वाली list में भी शामिल किया।'"
+        },
+        {
+          "turn": 18,
+          "quote": "गुलाबो सपेरा का नाम बहुत important है। वो सबसे जानी-मानी कालबेलिया dancer हैं, और form को global stages तक ले गईं।",
+          "problem": "'बहुत important' और 'form को global stages तक ले गईं' textbook वाक्य हैं। Host दोस्त नहीं, narrator लग रहा है।",
+          "fix": "ज़्यादा alive: 'अगर एक नाम याद रखना हो, तो गुलाबो सपेरा। उन्होंने कालबेलिया को गाँव-मेलों से निकालकर दुनिया के बड़े stages तक पहुँचाया।'"
+        },
+        {
+          "turn": 20,
+          "quote": "Researcher Ayla Joncheere कहती हैं, staged कालबेलिया largely Nineteen eighties में shape हुआ। खासकर जब snake charming restricted हुआ।",
+          "problem": "बहुत academic और oral delivery में भारी। 'largely Nineteen eighties में shape हुआ' awkward Hinglish है; 'restricted' vague है।",
+          "fix": "इसे सुनने लायक बनाओ: 'यहीं twist है। Researcher Ayla Joncheere लिखती हैं कि जो stage वाला कालबेलिया हम आज पहचानते हैं, उसका रूप ज़्यादातर 1980s में बना—जब snake charming पर रोक और दबाव बढ़ा।'"
+        },
+        {
+          "turn": 21,
+          "quote": "newer survival version",
+          "problem": "अच्छा idea है, पर phrase बहुत podcast-thesis जैसा है, दोस्त के मुंह से कम natural।",
+          "fix": "बोलचाल में: 'तो लोग जिसे ancient समझकर देखते हैं, वो असल में बाद में बना हुआ बचने का तरीका भी है?'"
+        },
+        {
+          "turn": 24,
+          "quote": "यहाँ सवाल ये नहीं कि dance कितनी सदियों पुराना है। सवाल ये है कि लोग अपने हुनर को बदलकर कैसे बचाते हैं।",
+          "problem": "यह साफ़ है, लेकिन बहुत concluding-essay जैसा है। दोस्ताना बातचीत अचानक moral lesson बन जाती है।",
+          "fix": "इसे softer बनाओ: 'मुझे लगता है असली बात age नहीं है। असली बात ये है कि जब काम छिनता है, तो लोग अपना हुनर बचाते कैसे हैं।'"
+        },
+        {
+          "turn": 25,
+          "quote": "हम सिर्फ़ photo नहीं देख रहे। हम livelihood बदलने के बाद की body language देख रहे हैं।",
+          "problem": "'livelihood बदलने के बाद की body language' बहुत abstract और lecture-like है।",
+          "fix": "इसे concrete करो: 'हम सिर्फ़ घूमती हुई skirt की photo नहीं ले रहे—हम देख रहे हैं कि रोज़गार बदलने के बाद भी एक community ने अपनी चाल, अपना संगीत कैसे बचाया।'"
+        },
+        {
+          "turn": 28,
+          "quote": "राजस्थान में इसे मनुहार कहते हैं। Guest को प्यार से खाना खिलाना, थोड़ा और insist करना। यहाँ hospitality भी एक performance है।",
+          "problem": "पहले दो sentences ठीक हैं, पर 'hospitality भी एक performance है' फिर से thesis line बन जाती है।",
+          "fix": "Natural punch दो: 'राजस्थान में इसे मनुहार कहते हैं—प्यार से खिलाना, और फिर प्यार से तुम्हारी हार करवा देना।'"
+        },
+        {
+          "turn": 29,
+          "quote": "अभी वही कालबेलिया curve याद आ रहा है, बस plate के ऊपर।",
+          "problem": "Metaphor forced और unclear है। Plate पर curve क्या है—बाटी, दाल, ghee, serving motion?",
+          "fix": "या तो image साफ़ करो या हटाओ: 'Server जैसे कटोरी घुमा-घुमा कर डाल रहा है, उसमें भी वही rhythm है।'"
+        },
+        {
+          "turn": 30,
+          "quote": "इसलिए चोखी ढाणी simple नहीं है। यह built village है, हाँ। लेकिन इसके अंदर real questions घूमते रहते हैं।",
+          "problem": "Wrap-up बहुत generic है। 'simple नहीं है' और 'real questions' vague हैं; कोई दोस्त ऐसा नहीं कहेगा।",
+          "fix": "Specific बनाओ: 'तो हाँ, ये बनाया हुआ गाँव है। लेकिन यहाँ बैठे-बैठे असली सवाल उठते हैं—किसकी कला दिख रही है, किसकी रोज़ी, और किसकी कहानी?'"
+        },
+        {
+          "turn": 31,
+          "quote": "जैसे authenticity age से आती है, या उस रास्ते से, जो community अपने लिए नया बनाती है।",
+          "problem": "बहुत abstract, panel discussion जैसा। F की आवाज़ पहले playful थी, यहाँ essay conclusion बन गई।",
+          "fix": "उसी idea को ज़्यादा मानवीय करो: 'मतलब चीज़ पुरानी हो तभी असली है—ये बात शायद इतनी सीधी नहीं है। कभी-कभी असलीपन इस बात में है कि लोग बदलकर भी अपना कुछ बचा लें।'"
+        },
+        {
+          "turn": 32,
+          "quote": "चोखी ढाणी में cobra शायद चला गया है, पर उसके शरीर की curve अभी भी चल रही है। अगली बार, लकड़ी बोलेगी।",
+          "problem": "Closing poetic बनने की कोशिश में unclear हो गया। 'cobra चला गया' confusing है, और 'लकड़ी बोलेगी' बहुत abrupt teaser है—क्या puppet, woodcraft, या कुछ और?",
+          "fix": "Clear teaser दो: 'सांप शायद अब मंच पर नहीं है, लेकिन उसकी चाल dance में बची हुई है। अगली बार चोखी ढाणी की कठपुतलियों और लकड़ी के खिलौनों की कहानी सुनेंगे।'"
+        }
+      ],
+      "overall": "Script में strong visuals और good questions हैं, लेकिन कई turns दोस्ताना बातचीत से हटकर heritage lecture, brochure copy, या abstract thesis जैसी लगने लगती हैं।"
+    }
+  },
+  {
+    "hard": {
+      "passed": false,
+      "problems": {
+        "turns": [
+          "turn 20: sentence of 28 words",
+          "turn 25: sentence of 28 words"
+        ]
+      },
+      "warnings": [
+        "English share 13%, target 20%-35%"
+      ],
+      "stats": {
+        "words": 732,
+        "turns": 32,
+        "facts_used": [
+          "cd-01",
+          "cd-03",
+          "cd-09",
+          "cd-11",
+          "cd-12",
+          "cd-13",
+          "fd-05",
+          "kb-01",
+          "kb-02",
+          "kb-03",
+          "kb-04",
+          "kb-05",
+          "kp-03"
+        ],
+        "english_share": 0.132,
+        "host_words": {
+          "F": 360,
+          "M": 372
+        }
+      }
+    },
+    "critique": {
+      "marks": [
+        {
+          "turn": 1,
+          "quote": "जैसे कोई कोबरा इंसान बनकर घूम रहा हो",
+          "problem": "Image vivid है, लेकिन बोलने में थोड़ा cartoonish और performer को exotic object जैसा बना देता है; दोस्त की spontaneous reaction कम, scripted hook ज़्यादा लगता है।",
+          "fix": "इसे थोड़ा human और immediate बनाइए: “उसकी चाल सच में सांप जैसी लहरदार है—पर ये डांस कितना पुराना होगा?”"
+        },
+        {
+          "turn": 4,
+          "quote": "राजस्थान के गाँव जैसा बनाया गया experience है, जहाँ शहर वाले शाम बिताने आते हैं",
+          "problem": "यह साफ़ है, पर बहुत explanatory/tour-guide जैसा है; दो दोस्तों की बातचीत में ‘experience’ शब्द packaged review जैसा सुनता है।",
+          "fix": "कहें: “हाँ, असली गाँव नहीं—गाँव की feel बनाकर रखी है, ताकि शहर वाले एक शाम में पूरा राजस्थान चख लें।”"
+        },
+        {
+          "turn": 8,
+          "quote": "जैसे राजस्थान की छोटी-छोटी झलकियाँ एक जगह जमा कर दी हों",
+          "problem": "यह brochure line जैसी generic लगती है; host अभी जो देख रहा है उसकी जगह summary दे रहा है।",
+          "fix": "एक ठोस detail जोड़ें: “उधर कठपुतली वाला बच्चे को आवाज़ दे रहा है, इधर कुम्हार चाक घुमा रहा है—हर दस कदम पर scene बदल रहा है।”"
+        },
+        {
+          "turn": 10,
+          "quote": "कुछ भी सीधी line में नहीं है, सब snake जैसे curves में जा रहा है",
+          "problem": "‘कुछ भी सीधी line में नहीं’ awkward है और ‘snake जैसे curves’ बहुत literal/Englishy सुनता है।",
+          "fix": "कहें: “उसके हाथ देख—कलाई से कंधे तक पूरा शरीर लहर की तरह चल रहा है।”"
+        },
+        {
+          "turn": 12,
+          "quote": "सांप पकड़ना, ज़हर और जड़ी-बूटियों से जुड़ा काम—उनकी रोज़ी-रोटी उसी दुनिया से जुड़ी थी",
+          "problem": "फैक्ट सही दिशा में है, पर ‘उसी दुनिया’ vague है और टोन अचानक mini-lecture जैसा हो जाता है।",
+          "fix": "इसे बातचीत में उतारें: “पहले इनके काम का बड़ा हिस्सा सांपों से जुड़ा था—सांप पकड़ना, ज़हर की समझ, जड़ी-बूटियाँ। इसलिए ये movement हवा से नहीं आया।”"
+        },
+        {
+          "turn": 14,
+          "quote": "उनकी कहानियों में कानीपाव नाम के नाथ गुरु का ज़िक्र आता है—माना जाता है कि उनसे सांपों से जुड़ी खास विद्या मिली",
+          "problem": "यह बहुत अचानक और academic नाम-drop जैसा है; listener को पता नहीं यह folklore है, history है या belief।",
+          "fix": "पहले frame दें: “एक लोक-कहानी भी सुनने को मिलती है—कानीपाव नाथ गुरु वाली। लोग मानते हैं…”"
+        },
+        {
+          "turn": 16,
+          "quote": "two thousand ten में UNESCO ने कालबेलिया songs और dance को intangible heritage वाली list में भी शामिल किया",
+          "problem": "बहुत संस्था-जर्गन वाला वाक्य है; ‘two thousand ten’ और ‘intangible heritage वाली list’ aloud clunky हैं।",
+          "fix": "कहें: “2010 में UNESCO ने भी कालबेलिया गीत और नृत्य को दुनिया की अमूर्त सांस्कृतिक विरासत में दर्ज किया।” फिर F से छोटा reaction लें।"
+        },
+        {
+          "turn": 18,
+          "quote": "अगर एक नाम याद रखना हो, तो गुलाबो सपेरा",
+          "problem": "‘अगर एक नाम याद रखना हो’ teacher/podcast-explainer tone है, दोस्त जैसा नहीं।",
+          "fix": "कहें: “और इसमें गुलाबो सपेरा का नाम बार-बार आता है—उन्होंने इसे सचमुच दुनिया तक पहुँचाया।”"
+        },
+        {
+          "turn": 20,
+          "quote": "Researcher Ayla Joncheere लिखती हैं कि जो stage वाला कालबेलिया हम आज पहचानते हैं, उसका रूप ज़्यादातर nineteen eighties में बना",
+          "problem": "यह सबसे ज़्यादा lecture-like turn है; researcher name, thesis और date एक साथ आ रहे हैं, natural conversation रुक जाती है।",
+          "fix": "इसे हल्का करें: “मैंने एक researcher, Ayla Joncheere, का काम पढ़ा था—वो कहती हैं कि आज वाला stage रूप ज़्यादातर 1980s के बाद उभरा…”"
+        },
+        {
+          "turn": 20,
+          "quote": "जब snake charming पर रोक और दबाव बढ़ा",
+          "problem": "‘रोक और दबाव’ unclear है—कानूनी रोक? सामाजिक दबाव? रोज़गार का गिरना? Listener को context चाहिए।",
+          "fix": "एक साफ़ phrase जोड़ें: “जब सांप दिखाकर कमाने पर क़ानूनी और सामाजिक दबाव बढ़ने लगा।”"
+        },
+        {
+          "turn": 22,
+          "quote": "community ने movement, music और memory से नया रास्ता बनाया",
+          "problem": "Alliterative English phrase polished essay जैसा लगता है, दोस्त की बोलचाल नहीं।",
+          "fix": "कहें: “उन्होंने वही शरीर की चाल, वही धुनें और अपनी यादें लेकर कमाई का नया तरीका बनाया।”"
+        },
+        {
+          "turn": 23,
+          "quote": "Tradition अगर चलती रहती है, तो वो same shape में frozen क्यों रहे?",
+          "problem": "विचार अच्छा है, लेकिन Hinglish abstract है और ज़्यादा panel-discussion जैसा सुनता है।",
+          "fix": "कहें: “परंपरा ज़िंदा है तो बदलेगी भी न—पत्थर की मूर्ति थोड़ी है।”"
+        },
+        {
+          "turn": 24,
+          "quote": "मुझे लगता है असली बात age नहीं है। असली बात ये है कि जब काम छिनता है, तो लोग अपना हुनर बचाते कैसे हैं।",
+          "problem": "यह thesis statement जैसा है; M दोस्त से बात नहीं कर रहा, episode का moral बोल रहा है।",
+          "fix": "इसे F की बात पर personal response बनाइए: “हाँ, अब मुझे भी ‘कितना पुराना’ से ज़्यादा ये लग रहा है—काम गया तो इन्होंने हुनर कैसे बचाया।”"
+        },
+        {
+          "turn": 25,
+          "quote": "audience को भी शायद ये समझना चाहिए",
+          "problem": "Preachy है; listener को lecture दिया जा रहा है।",
+          "fix": "इसे खुद पर लाएँ: “मेरे लिए भी अब photo लेना थोड़ा अलग feel हो रहा है…”"
+        },
+        {
+          "turn": 25,
+          "quote": "हम सिर्फ़ घूमती हुई skirt की photo नहीं ले रहे—हम देख रहे हैं कि रोज़गार बदलने के बाद भी एक community ने अपनी चाल, अपना संगीत कैसे बचाया",
+          "problem": "लंबा और moralizing है; spoken conversation में भारी लगेगा, खासकर ‘community ने अपनी चाल…’ वाला phrasing।",
+          "fix": "छोटा करें: “अब ये सिर्फ़ घूमती skirt नहीं लग रही—इसके पीछे रोज़गार बदलने की पूरी कहानी है।”"
+        },
+        {
+          "turn": 30,
+          "quote": "लेकिन यहाँ बैठे-बैठे असली सवाल उठते हैं—किसकी कला दिख रही है, किसकी रोज़ी, और किसकी कहानी?",
+          "problem": "अच्छा विचार है, पर बहुत essay-ending जैसा है; dinner scene से अचानक seminar conclusion पर चला जाता है।",
+          "fix": "इसे plate/scene से जोड़ें: “ये दाल-बाटी खाते हुए भी दिमाग में वही बात घूम रही है—हम जिन चीज़ों को show बोलते हैं, वो किसी की रोज़ी भी हैं।”"
+        },
+        {
+          "turn": 31,
+          "quote": "चीज़ पुरानी हो तभी असली है—ये बात शायद इतनी सीधी नहीं है",
+          "problem": "पिछले कई turns में यही बात कही जा चुकी है; यहाँ repetition और neat moral जैसा लग रहा है।",
+          "fix": "नई emotional beat दें: “हाँ, और शायद हम tourist लोग जल्दी फैसला कर देते हैं—ये असली, ये नकली।”"
+        },
+        {
+          "turn": 32,
+          "quote": "सांप शायद अब मंच पर नहीं है, लेकिन उसकी चाल dance में बची हुई है",
+          "problem": "Poetic है, पर ‘सांप मंच पर नहीं है’ थोड़ा odd/unclear है—क्या पहले मंच पर सचमुच सांप था?",
+          "fix": "कहें: “सांप दिखाने वाला पुराना काम भले पीछे छूट गया, पर उसकी लहराती चाल नृत्य में रह गई।”"
+        }
+      ],
+      "overall": "Script में strong theme और sensory moments हैं, लेकिन बीच-बीच में hosts दोस्त कम और researched explainer ज़्यादा लगने लगते हैं; facts को personal reactions और छोटे spoken lines में तोड़ने से flow ज़्यादा natural होगा।"
+    }
+  }
+]

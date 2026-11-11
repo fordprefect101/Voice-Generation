@@ -1,0 +1,72 @@
+{
+  "hard": {
+    "passed": true,
+    "problems": {},
+    "warnings": [
+      "English share 11%, target 20%-35%"
+    ],
+    "stats": {
+      "words": 727,
+      "turns": 32,
+      "facts_used": [
+        "cd-01",
+        "cd-03",
+        "cd-09",
+        "cd-11",
+        "cd-12",
+        "cd-13",
+        "fd-05",
+        "kb-01",
+        "kb-02",
+        "kb-03",
+        "kb-04",
+        "kb-05",
+        "kp-03"
+      ],
+      "english_share": 0.108,
+      "host_words": {
+        "F": 341,
+        "M": 386
+      }
+    }
+  },
+  "judge": {
+    "scores": {
+      "hook": {
+        "score": 4,
+        "why": "काली dress, सांप जैसी चाल, और पहले ही सवाल में curiosity है, इसलिए opening सुनते ही रुकने का मन बनता है।"
+      },
+      "specificity": {
+        "score": 4,
+        "why": "चोखी ढाणी, टोंक रोड, कालबेलिया, दाल बाटी चूरमा और मनुहार इसे राजस्थान से मजबूती से जोड़ते हैं, लेकिन बीच का बड़ा हिस्सा किसी भी staged Rajasthan cultural evening में चल सकता है।"
+      },
+      "surprise": {
+        "score": 4,
+        "why": "कालबेलिया का modern stage रूप mostly nineteen eighties के बाद livelihood pressure से उभरा, ये genuinely repeatable बात है।"
+      },
+      "senses": {
+        "score": 4,
+        "why": "ढोल, धुआँ, मेहंदी, पत्तल, ghee, बच्चों की आवाज़ और dancer की movement से जगह साफ़ सुनाई और दिखती है।"
+      },
+      "chemistry": {
+        "score": 3,
+        "why": "दोनों की reactions ठीक हैं, लेकिन M कई बार prepared explainer बन जाता है और F mostly सवाल पूछने वाली host लगती है।"
+      },
+      "spoken": {
+        "score": 3,
+        "why": "ज़्यादातर lines बोलने लायक हैं, पर कुछ sentences research-note जैसे हैं, जैसे UNESCO और researcher वाली जानकारी।"
+      },
+      "pull": {
+        "score": 3,
+        "why": "कठपुतलियों और लकड़ी के खिलौनों का tease साफ़ है, पर emotional cliffhanger या strong unresolved सवाल नहीं बनता।"
+      }
+    },
+    "weakest_moments": [
+      "“twenty ten में UNESCO ने कालबेलिया गीत और नृत्य को अपनी intangible heritage list में दर्ज किया।” — जानकारी अच्छी है, पर ‘दर्ज किया’ और पूरा phrasing थोड़ा bulletin जैसा लगता है।",
+      "“मैंने researcher Ayla Joncheere का काम पढ़ा था।” — यह अचानक travel बातचीत से निकलकर research presentation जैसा हो जाता है।",
+      "“उनकी old livelihood की memory भी है।” — idea strong है, पर ‘old livelihood की memory’ असल बोलचाल में थोड़ा awkward लगेगा।",
+      "“ये बनाया हुआ गाँव है।” — अच्छा honest point है, लेकिन चोखी ढाणी की अपनी खास बनावट, staff, entry, layout या किसी एक अनोखे corner की detail और चाहिए थी।"
+    ],
+    "average": 3.57
+  }
+}
