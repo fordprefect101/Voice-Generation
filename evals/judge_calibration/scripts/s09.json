@@ -1,0 +1,30 @@
+{
+  "id": "s09",
+  "place": "amber-fort",
+  "lang": "en",
+  "turns": [
+    {
+      "host": "M",
+      "text": "Amber Fort is located about eleven kilometres from Jaipur. Construction began around fifteen ninety-two under Raja Man Singh the First. The fort served as the Kachhwaha capital until seventeen twenty-seven, when Sawai Jai Singh the Second moved the capital to Jaipur. In twenty thirteen, it was inscribed by UNESCO as one of the Hill Forts of Rajasthan.",
+      "facts": [
+        "af-01",
+        "af-02",
+        "af-03",
+        "af-05"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "That's really interesting. What else is there?",
+      "facts": []
+    },
+    {
+      "host": "M",
+      "text": "There is also the Sheesh Mahal, a hall decorated with mirror mosaic, and the Shila Devi temple at the entrance.",
+      "facts": [
+        "af-04",
+        "af-07"
+      ]
+    }
+  ]
+}

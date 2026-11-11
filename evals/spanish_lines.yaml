@@ -1,0 +1,76 @@
+# Spanish voice test lines (PLAN.md step 9.2), neutral Latin American Spanish.
+# For testing voices only; facts follow places/*/dossier.json but this is not episode content.
+# names: what listen-back must find in the audio. es_speak: respelling for a Spanish-reading voice.
+lines:
+  - id: 1
+    host: M
+    start_tag: excited
+    tests: opening energy, place name
+    names: [Chokhi Dhani]
+    text: "¡Llegamos! Esto es Chokhi Dhani. Y te cuento un secreto: este pueblo no es antiguo."
+  - id: 2
+    host: F
+    start_tag: curious
+    tests: interruption, rising question
+    names: []
+    text: "Espera, espera… ¿no es antiguo? Pero todo aquí parece de hace siglos."
+  - id: 3
+    host: M
+    start_tag: null
+    tests: calm explaining, number, road name
+    names: [Jaipur, Tonk Road]
+    text: "Lo construyeron alrededor de mil novecientos noventa, a las afueras de Jaipur, sobre Tonk Road."
+  - id: 4
+    host: F
+    start_tag: chuckle
+    tests: humour
+    names: []
+    text: "O sea que este pueblo es más joven que mis primos. Me encanta."
+  - id: 5
+    host: M
+    start_tag: low voice
+    tests: pause, dance names
+    names: [Kalbelia, Ghoomar]
+    text: "Escucha… ¿oyes ese tambor? Allá están bailando Kalbelia, y después viene el Ghoomar."
+  - id: 6
+    host: F
+    start_tag: excited
+    tests: excitement
+    names: [Kalbelia]
+    text: "¡Kalbelia! ¿Es ese baile donde las bailarinas se mueven como serpientes? Quiero verlo ya."
+  - id: 7
+    host: M
+    start_tag: null
+    tests: dish name
+    names: [dal baati churma]
+    text: "Y para cenar, la estrella es el dal baati churma: bolitas de trigo horneadas, bañadas en ghee."
+  - id: 8
+    host: F
+    start_tag: chuckle
+    tests: humour, second dish
+    names: [gatte ki sabzi]
+    text: "Bueno, la dieta queda oficialmente cancelada. ¿Y eso amarillo? ¿Gatte ki sabzi?"
+  - id: 9
+    host: M
+    start_tag: null
+    tests: explaining a local word
+    names: [manuhar]
+    text: "Aquí hay una costumbre que se llama manuhar: te insisten con cariño para que sigas comiendo."
+  - id: 10
+    host: F
+    start_tag: null
+    tests: soft, personal
+    names: []
+    text: "Igualito que en casa de mi abuela. Ahí \"solo uno más\" nunca era solo uno."
+  - id: 11
+    host: M
+    start_tag: soft awe
+    tests: quiet wonder, long sentence
+    names: []
+    text: "Cuando cae la tarde, todo el pueblo se ilumina con lámparas, y por un momento… parece real."
+  - id: 12
+    host: F
+    start_tag: excited
+    tests: list rhythm, closing energy
+    names: [Kathputli]
+    text: "Listo, me convenciste. Primero el show de Kathputli, después el camello, y después a comer. ¡Vamos!"

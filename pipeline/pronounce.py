@@ -1,6 +1,8 @@
 """Pronunciation speak-forms for TTS (written into script text).
 
-Today: lexicon in config/pronunciations.yaml.
+Lexicons: config/pronunciations/<lang>.yaml (en, hing, es), plus each place's
+places/<slug>/names.yaml. English is the default language everywhere, so older
+callers (fish_director, hindi_writer) keep their behaviour.
 Future: LLM pronunciation writer fills/overrides speak-forms; keep using
 apply_pronunciations() / apply_pronunciations_to_turns() as the single apply step.
 """
@@ -15,10 +17,15 @@ from typing import Any
 
 import yaml
 
-CONFIG_PATH = Path("config/pronunciations.yaml")
+CONFIG_DIR = Path("config/pronunciations")
+CONFIG_PATH = CONFIG_DIR / "en.yaml"
 
 
-@lru_cache(maxsize=1)
+def lexicon_path(lang: str = "en") -> Path:
+    return CONFIG_DIR / f"{lang}.yaml"
+
+
+@lru_cache(maxsize=8)
 def load_pronunciations(path: str | None = None) -> list[dict[str, str]]:
     p = Path(path) if path else CONFIG_PATH
     if not p.exists():
@@ -32,9 +39,24 @@ def load_pronunciations(path: str | None = None) -> list[dict[str, str]]:
         frm = str(item.get("from") or "").strip()
         to = str(item.get("to") or "").strip()
         if frm and to:
-            out.append({"from": frm, "to": to})
+            out.append({"from": frm, "to": to, "status": str(item.get("status") or "legacy")})
     out.sort(key=lambda x: len(x["from"]), reverse=True)
     return out
+
+
+def place_speak_forms(slug: str, lang: str = "en") -> list[dict[str, str]]:
+    """Speak-forms from places/<slug>/names.yaml for one language."""
+    p = Path("places") / slug / "names.yaml"
+    if not p.exists():
+        return []
+    key = {"en": "en_speak", "es": "es_speak"}.get(lang)
+    if not key:
+        return []
+    rows = []
+    for n in (yaml.safe_load(p.read_text(encoding="utf-8")) or {}).get("names", []):
+        if n.get(key) and n[key] != n["latin"]:
+            rows.append({"from": n["latin"], "to": n[key], "status": n.get("status", "untested")})
+    return rows
 
 
 def reload_pronunciations() -> None:

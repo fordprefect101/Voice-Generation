@@ -1,0 +1,131 @@
+{
+  "place": "Amber Fort",
+  "slug": "amber-fort",
+  "city": "Jaipur",
+  "country": "India",
+  "built": "2026-11-11",
+  "method": "in-session research",
+  "facts": [
+    {
+      "id": "af-01",
+      "claim": "Amber (Amer) Fort stands on a hill about eleven kilometres north of Jaipur, above Maota Lake.",
+      "kind": "place",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amber_Fort",
+        "https://www.incredibleindia.gov.in/en/rajasthan/jaipur/amber-fort"
+      ]
+    },
+    {
+      "id": "af-02",
+      "claim": "Raja Man Singh I, a top commander in Emperor Akbar's army, began the present palace-fort around 1592.",
+      "kind": "history",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amber_Fort",
+        "https://theculturetrip.com/asia/india/articles/21-stunning-photos-from-jaipurs-amber-fort-the-original-capital-of-the-rajputs"
+      ]
+    },
+    {
+      "id": "af-03",
+      "claim": "Amber was the Kachhwaha capital until Sawai Jai Singh II moved the court to his new city, Jaipur, in 1727.",
+      "kind": "history",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amber_Fort",
+        "https://www.backpackandsnorkel.com/India/Amber-Fort/"
+      ]
+    },
+    {
+      "id": "af-04",
+      "claim": "The Sheesh Mahal (mirror palace) is covered in a mosaic of mirror pieces and coloured glass; a few candles light up the whole room.",
+      "kind": "senses",
+      "confidence": "medium",
+      "sources": [
+        "https://inditales.com/amer-fort-jaipur-rajasthan/",
+        "https://imvoyager.com/interesting-facts-about-amber-fort-in-jaipur"
+      ],
+      "note": "The candle claim is guide-lore; say 'guides say'."
+    },
+    {
+      "id": "af-05",
+      "claim": "Amber is one of six Hill Forts of Rajasthan inscribed together as a UNESCO World Heritage Site in 2013.",
+      "kind": "culture",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amber_Fort",
+        "https://anantamias.com/hill-forts-of-rajasthan/?pdf=1"
+      ]
+    },
+    {
+      "id": "af-06",
+      "claim": "A passage of about two kilometres links Amber to Jaigarh Fort above it, an escape route for the royal family.",
+      "kind": "story",
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amber_Fort",
+        "https://www.jaipurstuff.com/amer-fort-jaipur"
+      ]
+    },
+    {
+      "id": "af-07",
+      "claim": "The Shila Devi temple at the palace entrance houses an image Man Singh brought back after defeating the Raja of Jessore in Bengal.",
+      "kind": "story",
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amber_Fort",
+        "https://www.backpackandsnorkel.com/India/Amber-Fort/"
+      ]
+    },
+    {
+      "id": "af-08",
+      "claim": "The name may come from the Ambikeshwar temple on the hill, or from Amba, the mother goddess; the origin is not settled.",
+      "kind": "language",
+      "confidence": "medium",
+      "sources": [
+        "https://www.rajasthantourplanner.com/About-Rajasthan/amber-fort-jaipur.html",
+        "https://en.wikipedia.org/wiki/Amber_Fort"
+      ],
+      "note": "Present as two stories."
+    },
+    {
+      "id": "af-09",
+      "claim": "Before the Kachhwahas, the area was held by the Meena community; the Kachhwahas took it from them.",
+      "kind": "history",
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amber_Fort",
+        "https://data.agatetravel.com/amer-fort-jaipur-india.html"
+      ]
+    },
+    {
+      "id": "af-10",
+      "claim": "Elephant rides up to the fort still run but are debated; many visitors walk or take a jeep.",
+      "kind": "practical",
+      "confidence": "medium",
+      "sources": [
+        "https://rishikeshdaytour.com/blog/?p=26615",
+        "https://www.tajmahaldaytour.net/blog/what-are-5-interesting-things-about-amber-fort-of-jaipur/"
+      ]
+    },
+    {
+      "id": "af-11",
+      "claim": "The fort mixes Rajput and Mughal styles: red sandstone and white marble, courtyards, gardens and carved halls.",
+      "kind": "senses",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amber_Fort",
+        "https://www.incredibleindia.gov.in/en/rajasthan/jaipur/amber-fort"
+      ]
+    },
+    {
+      "id": "af-12",
+      "claim": "An evening light and sound show tells the fort's legends.",
+      "kind": "practical",
+      "confidence": "medium",
+      "sources": [
+        "https://www.rajasthantourplanner.com/About-Rajasthan/amber-fort-jaipur.html"
+      ]
+    }
+  ]
+}

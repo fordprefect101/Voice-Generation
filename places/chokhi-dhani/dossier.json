@@ -1,0 +1,303 @@
+{
+  "place": "Chokhi Dhani",
+  "slug": "chokhi-dhani",
+  "city": "Jaipur",
+  "country": "India",
+  "built": "2026-11-11",
+  "method": "in-session research (OpenAI key rejected, so research.py not yet automatic)",
+  "confidence_rules": {
+    "high": "two independent sources agree, or one official source",
+    "medium": "one reasonable source",
+    "low": "one weak source or sources disagree; never used by the writer"
+  },
+  "facts": [
+    {
+      "id": "cd-01",
+      "claim": "Chokhi Dhani is an ethnic village-style resort and restaurant on Tonk Road on the southern edge of Jaipur.",
+      "kind": "place",
+      "confidence": "high",
+      "sources": [
+        "https://chokhidhani.com/?p=6",
+        "https://www.yometro.com/travel-guide/attraction-chokhi-dhani-jaipur"
+      ]
+    },
+    {
+      "id": "cd-02",
+      "claim": "It opened around 1990; most sources give 1990, one travel guide says 1989.",
+      "kind": "history",
+      "confidence": "medium",
+      "sources": [
+        "https://chokhidhani.com/?p=14550",
+        "https://www.yometro.com/travel-guide/attraction-chokhi-dhani-jaipur"
+      ],
+      "note": "Say 'around 1990' or 'early nineties'."
+    },
+    {
+      "id": "cd-03",
+      "claim": "It is not an old village: it was built as a recreation of rural Rajasthan, an evening destination for families and travellers to spend a few hours away from the city.",
+      "kind": "place",
+      "confidence": "high",
+      "sources": [
+        "https://chokhidhani.com/?p=6",
+        "https://www.yometro.com/travel-guide/attraction-chokhi-dhani-jaipur"
+      ]
+    },
+    {
+      "id": "cd-04",
+      "claim": "The group says it started with the aim of promoting Rajasthan's local heritage and culture.",
+      "kind": "history",
+      "confidence": "high",
+      "sources": [
+        "https://chokhidhani.com/?p=6",
+        "https://bwhotelier.com/article/%E2%80%98rajasthani-cuisine-is-the-epicentre-of-our-brand%E2%80%99-454454"
+      ]
+    },
+    {
+      "id": "cd-05",
+      "claim": "The founder is named in business press as Gul Vaswani; the Vaswani family runs the group.",
+      "kind": "people",
+      "confidence": "medium",
+      "sources": [
+        "https://www.priceless.com/celebrity/12764/about:blank",
+        "https://chokhidhani.com/?p=14550"
+      ]
+    },
+    {
+      "id": "cd-06",
+      "claim": "A five-star ethnic resort was added in Jaipur in 1994.",
+      "kind": "history",
+      "confidence": "medium",
+      "sources": [
+        "https://chokhidhani.com/?p=14550"
+      ]
+    },
+    {
+      "id": "cd-07",
+      "claim": "The brand has since opened other village-fair venues, including Amritsar and Sonipat near Delhi, and a restaurant in Dubai.",
+      "kind": "place",
+      "confidence": "medium",
+      "sources": [
+        "https://chokhidhani.com/about_stories/chokhi-dhani-village-fair-amritsar",
+        "https://www.ghumakkar.com/chokhi-dhani-sonipat-little-rajasthan-near-delhi/amp",
+        "https://www.zawya.com/en/life/food/indian-hospitality-brand-chokhi-dhani-now-in-dubai-rsu58ts5"
+      ]
+    },
+    {
+      "id": "cd-08",
+      "claim": "'Chokhi Dhani' means roughly 'a fine/special hamlet' (chokhi = good, fine; dhani = small hamlet).",
+      "kind": "language",
+      "confidence": "medium",
+      "sources": [
+        "places/chokhi-dhani/source/original_script.txt"
+      ],
+      "note": "Common gloss; not from a dictionary source."
+    },
+    {
+      "id": "cd-09",
+      "claim": "The village opens in the evening, typically about 5 pm to 11 pm, with last entry around 9 pm.",
+      "kind": "practical",
+      "confidence": "medium",
+      "sources": [
+        "https://www.veenaworld.com/blog/jaipur-chokhi-dhani-opening-time-ticket-price-how-to-visit",
+        "https://www.nativeplanet.com/entry-details/chokhi-dhani-entry-fee-timings-34.html"
+      ],
+      "note": "Timings change; say 'evenings'."
+    },
+    {
+      "id": "cd-10",
+      "claim": "Entry tickets include a Rajasthani dinner; 2026 guides list about 1,000 rupees per adult, more for the Royal Thali.",
+      "kind": "practical",
+      "confidence": "low",
+      "sources": [
+        "https://rajputanacabs.in/chokhi-dhani-jaipur-entry-fee/"
+      ],
+      "note": "Third-party only. Do not use exact prices."
+    },
+    {
+      "id": "cd-11",
+      "claim": "Rides include camel, elephant, bullock cart and tonga (horse cart) rides; some small activities cost extra.",
+      "kind": "practical",
+      "confidence": "medium",
+      "sources": [
+        "https://rajputanacabs.in/chokhi-dhani-jaipur-entry-fee/",
+        "https://wanderon.in/blogs/chokhi-dhani-village-jaipur"
+      ]
+    },
+    {
+      "id": "cd-12",
+      "claim": "Visitors see folk performers: Kalbelia and Ghoomar dancers, puppet shows, magicians and musicians, plus potters, mehendi artists and other craftspeople.",
+      "kind": "senses",
+      "confidence": "medium",
+      "sources": [
+        "https://wanderon.in/blogs/chokhi-dhani-village-jaipur",
+        "places/chokhi-dhani/source/original_script.txt"
+      ]
+    },
+    {
+      "id": "cd-13",
+      "claim": "Dinner is served traditionally: guests sit low and eat from leaf plates (pattal) while servers keep refilling.",
+      "kind": "senses",
+      "confidence": "medium",
+      "sources": [
+        "https://chokhidhani.com/village-fair-restaurant-jaipur/?p=1792",
+        "places/chokhi-dhani/source/original_script.txt"
+      ]
+    },
+    {
+      "id": "cd-14",
+      "claim": "After dark the village is lit by lanterns and lamps.",
+      "kind": "senses",
+      "confidence": "low",
+      "sources": [
+        "places/chokhi-dhani/source/original_script.txt"
+      ],
+      "note": "Only from the source script."
+    },
+    {
+      "id": "kb-01",
+      "claim": "Kalbelia songs and dances of Rajasthan were inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2010.",
+      "kind": "culture",
+      "confidence": "high",
+      "sources": [
+        "https://indianculture.gov.in/unesco/intangible-cultural-heritage/kalbelia-folk-songs-and-dances-rajasthan"
+      ]
+    },
+    {
+      "id": "kb-02",
+      "claim": "The Kalbelia were a travelling community who once lived by handling snakes, trading snake venom and herbal medicine; the dance evokes snake movements.",
+      "kind": "culture",
+      "confidence": "high",
+      "sources": [
+        "https://indianculture.gov.in/unesco/intangible-cultural-heritage/kalbelia-folk-songs-and-dances-rajasthan"
+      ]
+    },
+    {
+      "id": "kb-03",
+      "claim": "The community traces its origin to a Nath guru, Kanni Pavji (Kanipa), who in their story gave them power over snakes.",
+      "kind": "culture",
+      "confidence": "high",
+      "sources": [
+        "https://indianculture.gov.in/unesco/intangible-cultural-heritage/kalbelia-folk-songs-and-dances-rajasthan"
+      ]
+    },
+    {
+      "id": "kb-04",
+      "claim": "Surprise: researcher Ayla Joncheere argues the Kalbelia dance as staged today was largely shaped in the 1980s, after snake charming was restricted, yet it is often presented as ancient.",
+      "kind": "surprise",
+      "confidence": "medium",
+      "sources": [
+        "https://scite.ai/authors/ayla-joncheere-nD3X2X",
+        "https://core.ac.uk/download/55764624.pdf"
+      ],
+      "note": "Present as one researcher's view, not settled fact."
+    },
+    {
+      "id": "kb-05",
+      "claim": "Gulabo Sapera is the best-known Kalbelia dancer and helped bring the form to world stages.",
+      "kind": "people",
+      "confidence": "medium",
+      "sources": [
+        "https://anahad.ngo/groups/gulabosapera/"
+      ]
+    },
+    {
+      "id": "gh-01",
+      "claim": "Ghoomar takes its name from 'ghoomna', to spin or twirl; the dancers' long ghagra skirts flare into wheels of colour.",
+      "kind": "culture",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ghoomar",
+        "https://theculturetrip.com/asia/india/articles/why-ghoomar-is-one-of-the-worlds-best-local-dances"
+      ]
+    },
+    {
+      "id": "gh-02",
+      "claim": "Ghoomar is traced to the Bhil community and was later taken up by Rajput royal households, performed on festive occasions.",
+      "kind": "culture",
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ghoomar",
+        "https://rooftopapp.com/art-wiki/ghoomar"
+      ],
+      "note": "Origin story is tradition."
+    },
+    {
+      "id": "kp-01",
+      "claim": "Kathputli string puppetry is performed by the Bhat community of Rajasthan, who were also traditionally genealogists for patrons.",
+      "kind": "culture",
+      "confidence": "high",
+      "sources": [
+        "https://livehistoryindia.com/story/living-culture/the-unique-craft-of-rajasthans-puppeteers",
+        "https://www.incredibleindia.gov.in/en/rajasthan/kathputlis-of-rajasthan"
+      ]
+    },
+    {
+      "id": "kp-02",
+      "claim": "The classic kathputli story is the life of Amar Singh Rathore, a 17th-century Rajput noble at Shah Jahan's court; full shows once ran about three hours.",
+      "kind": "story",
+      "confidence": "medium",
+      "sources": [
+        "https://www.deccanherald.com/content/381925/puppets-recount-stories-rajput-valour.html",
+        "https://www.outlookindia.com/travel/hands-of-life-rajasthan-s-age-old-craft-of-puppetry-news-195960"
+      ]
+    },
+    {
+      "id": "kp-03",
+      "claim": "'Kathputli' combines kath (wood) and putli (doll).",
+      "kind": "language",
+      "confidence": "high",
+      "sources": [
+        "https://www.incredibleindia.gov.in/en/rajasthan/kathputlis-of-rajasthan"
+      ]
+    },
+    {
+      "id": "fd-01",
+      "claim": "Dal baati churma: baked wheat balls (baati) dipped in ghee, eaten with lentils (dal) and a sweet crumbled wheat dish (churma).",
+      "kind": "food",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dal_bati"
+      ]
+    },
+    {
+      "id": "fd-02",
+      "claim": "Popular lore links baati to Mewar's soldiers, who are said to have left dough in the hot sand to bake; there is no documented source for this.",
+      "kind": "story",
+      "confidence": "low",
+      "sources": [
+        "https://homegrown.co.in/article/806443/dal-baati-churma-the-origin-of-the-iconic-rajasthani-dish",
+        "https://slurrp.com/article/dal-baati-churma--the-time-when-this-quintessential-rajasthani-trio-served-the-warriors-1629364501024"
+      ],
+      "note": "Usable only framed as 'the story goes'."
+    },
+    {
+      "id": "fd-03",
+      "claim": "Baati suits the desert: it needs very little water and keeps for days.",
+      "kind": "food",
+      "confidence": "medium",
+      "sources": [
+        "https://thebetterindia.com/web-stories/history-of-dal-baati-rajasthans-winter-fav-loved-by-soldiers-royals-alike"
+      ]
+    },
+    {
+      "id": "fd-04",
+      "claim": "Gatte ki sabzi is gram-flour dumplings in a yoghurt curry, another desert dish needing no fresh vegetables.",
+      "kind": "food",
+      "confidence": "medium",
+      "sources": [
+        "places/chokhi-dhani/source/original_script.txt"
+      ],
+      "note": "Common knowledge; add a source."
+    },
+    {
+      "id": "fd-05",
+      "claim": "Manuhar (from Marwari 'manvar', to request) is Rajasthani hospitality: lovingly pressing food on a guest.",
+      "kind": "language",
+      "confidence": "medium",
+      "sources": [
+        "https://www.manvar.com/experiences",
+        "https://ruralindiaonline.org/articles/guests-gods-and-gastronomy/"
+      ]
+    }
+  ]
+}

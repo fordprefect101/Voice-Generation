@@ -1,0 +1,30 @@
+{
+  "id": "s02",
+  "place": "chokhi-dhani",
+  "lang": "hing",
+  "turns": [
+    {
+      "host": "F",
+      "text": "Okay so honestly, I was expecting a super old dusty village, but this place is literally full of lights and music, yaar!",
+      "facts": []
+    },
+    {
+      "host": "M",
+      "text": "Exactly, that's the whole point. This is चोखी ढाणी, it's actually a recreated village, built around nineteen ninety, so city people can come and experience village life.",
+      "facts": [
+        "cd-02",
+        "cd-03"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "Wait, so it's not real? That's kind of crazy, because everything looks so authentic, na?",
+      "facts": []
+    },
+    {
+      "host": "M",
+      "text": "Totally. And the real question tonight is, what part of this experience is actually real? Let's go find out, chalo.",
+      "facts": []
+    }
+  ]
+}

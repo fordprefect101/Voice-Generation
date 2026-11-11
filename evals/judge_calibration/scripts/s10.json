@@ -1,0 +1,32 @@
+{
+  "id": "s10",
+  "place": "amber-fort",
+  "lang": "en",
+  "turns": [
+    {
+      "host": "F",
+      "text": "Oh my god, look at this view! I could stay here all day.",
+      "facts": []
+    },
+    {
+      "host": "M",
+      "text": "Right? Every time I come to a fort like this, I feel like I'm walking through history.",
+      "facts": []
+    },
+    {
+      "host": "F",
+      "text": "The walls, the gates, the courtyards… you can almost hear the horses and the soldiers.",
+      "facts": []
+    },
+    {
+      "host": "M",
+      "text": "And the kings who lived here must have had amazing lives. Imagine waking up to this every morning.",
+      "facts": []
+    },
+    {
+      "host": "F",
+      "text": "Okay, I'm officially jealous of a king who's been dead for centuries.",
+      "facts": []
+    }
+  ]
+}

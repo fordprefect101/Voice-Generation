@@ -1,0 +1,40 @@
+{
+  "id": "s03",
+  "place": "chokhi-dhani",
+  "lang": "hing",
+  "turns": [
+    {
+      "host": "F",
+      "text": "Honestly बताऊँ? जब तुमने कहा \"चलो गाँव चलते हैं\", मुझे लगा था कोई पुराना, धूल वाला village होगा। पर यहाँ तो lights हैं, music है, camel है… ये जगह actually है क्या?",
+      "facts": []
+    },
+    {
+      "host": "M",
+      "text": "यही तो मज़ा है। ये है चोखी ढाणी, जयपुर के बाहर टोंक रोड पर। और एक secret बताऊँ? ये गाँव असली नहीं है।",
+      "facts": [
+        "cd-01",
+        "cd-03"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "Wait, असली नहीं है? मतलब fake? पर ये मिट्टी की walls, ये झोपड़ियाँ… सब इतना real लग रहा है।",
+      "facts": []
+    },
+    {
+      "host": "M",
+      "text": "Fake नहीं, recreate किया हुआ। ये around nineteen ninety में बना था। Idea simple था: शहर के लोग शाम को आएँ और कुछ घंटे village life feel करें।",
+      "facts": [
+        "cd-02",
+        "cd-03"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "Nineteen ninety! मतलब ये गाँव मेरे cousins से भी छोटा है। Okay, तो फिर यहाँ असली क्या है?",
+      "facts": [
+        "cd-02"
+      ]
+    }
+  ]
+}

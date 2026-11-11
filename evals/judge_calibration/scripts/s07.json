@@ -1,0 +1,24 @@
+{
+  "id": "s07",
+  "place": "chokhi-dhani",
+  "lang": "en",
+  "turns": [
+    {
+      "host": "M",
+      "text": "Wow! Just take a look around. It feels like we've stepped through a time portal and landed right in the middle of a vibrant, bustling Rajasthani village! This is Chokhi Dhani, and isn't it just spectacular?",
+      "facts": []
+    },
+    {
+      "host": "F",
+      "text": "It's absolutely breathtaking! And you're right, that's precisely the feeling they want to create. It's a magnificent, living recreation designed to give every visitor the most authentic taste of Rajasthan's rich culture and heritage, all in one enchanting place.",
+      "facts": [
+        "cd-03"
+      ]
+    },
+    {
+      "host": "M",
+      "text": "You can feel it in the air! The sound of folk music, the distant beat of a dhol drum, the laughter. As the sun sets, the whole village starts to glow with hundreds of lanterns. It's pure magic.",
+      "facts": []
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "s01": {
+    "source": "c03",
+    "intended": "bookish"
+  },
+  "s02": {
+    "source": "c06",
+    "intended": "too-english"
+  },
+  "s03": {
+    "source": "c01",
+    "intended": "good"
+  },
+  "s04": {
+    "source": "c07",
+    "intended": "good"
+  },
+  "s05": {
+    "source": "c11",
+    "intended": "okay"
+  },
+  "s06": {
+    "source": "c05",
+    "intended": "wrong-fact"
+  },
+  "s07": {
+    "source": "c02",
+    "intended": "brochure"
+  },
+  "s08": {
+    "source": "c04",
+    "intended": "lecture"
+  },
+  "s09": {
+    "source": "c10",
+    "intended": "lecture"
+  },
+  "s10": {
+    "source": "c12",
+    "intended": "generic-chemistry"
+  },
+  "s11": {
+    "source": "c09",
+    "intended": "good"
+  },
+  "s12": {
+    "source": "c08",
+    "intended": "brochure"
+  }
+}

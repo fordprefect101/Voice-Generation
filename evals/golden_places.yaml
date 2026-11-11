@@ -1,0 +1,14 @@
+# Golden set (PLAN.md step 4.6): ten places of different kinds, re-run whenever a
+# prompt, model or rule changes, so results stay comparable. Parth can swap any.
+# Chosen by the model running the plan on 2026-11-11.
+places:
+  - {slug: chokhi-dhani,      name: Chokhi Dhani,          city: Jaipur,     country: India, kind: village resort, langs: [hing, en]}
+  - {slug: amber-fort,        name: Amber Fort,            city: Jaipur,     country: India, kind: fort,           langs: [hing, en, es]}
+  - {slug: meenakshi-temple,  name: Meenakshi Amman Temple, city: Madurai,   country: India, kind: temple,         langs: [hing, en]}
+  - {slug: chandni-chowk,     name: Chandni Chowk,         city: Delhi,      country: India, kind: food street,    langs: [hing, en]}
+  - {slug: mysore-palace,     name: Mysore Palace,         city: Mysuru,     country: India, kind: palace,         langs: [hing, en]}
+  - {slug: humayuns-tomb,     name: Humayun's Tomb,        city: Delhi,      country: India, kind: monument,       langs: [hing, en, es]}
+  - {slug: salar-jung-museum, name: Salar Jung Museum,     city: Hyderabad,  country: India, kind: museum,         langs: [hing, en]}
+  - {slug: kaziranga,         name: Kaziranga National Park, city: Assam,    country: India, kind: natural site,   langs: [hing, en]}
+  - {slug: fort-kochi,        name: Fort Kochi,            city: Kochi,      country: India, kind: neighbourhood,  langs: [hing, en]}
+  - {slug: la-boqueria,       name: Mercado de La Boqueria, city: Barcelona, country: Spain, kind: market,         langs: [es, en]}

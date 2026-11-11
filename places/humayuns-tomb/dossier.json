@@ -1,0 +1,121 @@
+{
+  "place": "Humayun's Tomb",
+  "slug": "humayuns-tomb",
+  "city": "Delhi",
+  "country": "India",
+  "built": "2026-11-11",
+  "method": "in-session research",
+  "facts": [
+    {
+      "id": "ht-01",
+      "claim": "Humayun's Tomb in Delhi holds the grave of the second Mughal emperor, Humayun, who died in 1556 after falling down the stairs of his library.",
+      "kind": "history",
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Humayun%27s_Tomb"
+      ],
+      "note": "The stair fall is widely told; keep it light."
+    },
+    {
+      "id": "ht-02",
+      "claim": "It was commissioned by Humayun's widow, Bega Begum (also called Haji Begum), not by a son or a general.",
+      "kind": "people",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Humayun%27s_Tomb",
+        "https://britannica.com/topic/Humayuns-Tomb"
+      ]
+    },
+    {
+      "id": "ht-03",
+      "claim": "It was designed by the Persian architect Mirak Mirza Ghiyas; his son Sayyid Muhammad finished it after his death.",
+      "kind": "people",
+      "confidence": "high",
+      "sources": [
+        "https://britannica.com/topic/Humayuns-Tomb",
+        "https://vajiramandravi.com/current-affairs/humayuns-tomb/"
+      ]
+    },
+    {
+      "id": "ht-04",
+      "claim": "Construction ran roughly from the mid-1560s to the early 1570s; sources disagree on exact years.",
+      "kind": "history",
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Humayun%27s_Tomb",
+        "https://britannica.com/topic/Humayuns-Tomb"
+      ],
+      "note": "Say 'in the fifteen-sixties'."
+    },
+    {
+      "id": "ht-05",
+      "claim": "It was the first garden tomb on the Indian subcontinent and is often called a forerunner of the Taj Mahal.",
+      "kind": "surprise",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Humayun%27s_Tomb",
+        "https://thenationalnews.com/world/it-inspired-the-taj-mahal-now-humayun-s-tomb-returns-to-its-former-glory-1.307964"
+      ]
+    },
+    {
+      "id": "ht-06",
+      "claim": "The tomb sits in a charbagh: a garden split in four by paths and water channels, standing for the four rivers of paradise.",
+      "kind": "senses",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Humayun%27s_Tomb",
+        "https://vajiramandravi.com/current-affairs/humayuns-tomb/"
+      ]
+    },
+    {
+      "id": "ht-07",
+      "claim": "In 1857 the last Mughal emperor, Bahadur Shah Zafar, took refuge at the tomb with three princes and was captured there by the British officer Hodson.",
+      "kind": "story",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Humayun%27s_Tomb",
+        "https://vajiramandravi.com/current-affairs/humayuns-tomb/"
+      ]
+    },
+    {
+      "id": "ht-08",
+      "claim": "UNESCO inscribed it as a World Heritage Site in 1993.",
+      "kind": "culture",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Humayun%27s_Tomb",
+        "https://unacademy.com/content/humayuns-tomb-1993-delhi/"
+      ]
+    },
+    {
+      "id": "ht-09",
+      "claim": "The Aga Khan Trust for Culture and the Archaeological Survey of India restored the gardens (1999-2003) and then the tomb itself from 2007, removing modern cement.",
+      "kind": "history",
+      "confidence": "high",
+      "sources": [
+        "https://www.nizamuddinrenewal.org/conservation/humayun-tomb",
+        "https://thenationalnews.com/world/it-inspired-the-taj-mahal-now-humayun-s-tomb-returns-to-its-former-glory-1.307964"
+      ]
+    },
+    {
+      "id": "ht-10",
+      "claim": "More than a hundred Mughal family members are said to be buried in the complex.",
+      "kind": "surprise",
+      "confidence": "low",
+      "sources": [
+        "https://vajiramandravi.com/current-affairs/humayuns-tomb/"
+      ],
+      "note": "Number not checked against a strong source."
+    },
+    {
+      "id": "ht-11",
+      "claim": "The tomb is built of red sandstone with white marble outlines, under a double dome.",
+      "kind": "senses",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Humayun%27s_Tomb",
+        "https://britannica.com/topic/Humayuns-Tomb"
+      ]
+    }
+  ]
+}

@@ -1,4 +1,12 @@
-# Speak-forms injected into the dialogue script before TTS (Fish S2).
+# English speak-forms injected into the dialogue script before TTS (Fish S2).
+# One file per language: config/pronunciations/<lang>.yaml (en, hing, es).
+#
+# status per entry (PLAN.md Phase 7):
+#   legacy               from the old single file, tuned by ear before Phase 7
+#   listen_back          passed the automatic check (run_name_check.py)
+#   parth                approved by Parth's ear
+#   failing              still mispronounced after 3 spellings; needs Parth
+# Entries without status are treated as legacy.
 # The model only sees `to` spellings — there is no separate pronunciation channel.
 #
 # Rules:
@@ -8,7 +16,7 @@
 #
 # Future: an LLM pronunciation writer will propose/update `to` values (or emit
 # per-script replacements). Until then, this lexicon is the source of truth.
-# Hook: pipeline.pronounce.resolve_speak_forms / apply_pronunciations.
+# Hook: pipeline.pronounce.resolve_speak_forms / apply_pronunciations (lang='en').
 
 replacements:
   - from: "Chokhi Dhani"

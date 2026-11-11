@@ -1,0 +1,4 @@
+# Hinglish speak-forms. Names are written in Devanagari in the script, which records
+# the sound, so most entries are only needed where the voice engine still says a name
+# wrong. Same status field as en.yaml.
+replacements: []

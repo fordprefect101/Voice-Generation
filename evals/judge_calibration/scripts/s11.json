@@ -1,0 +1,38 @@
+{
+  "id": "s11",
+  "place": "amber-fort",
+  "lang": "en",
+  "turns": [
+    {
+      "host": "F",
+      "text": "Okay, I need to sit down. We just climbed all the way up here and there's a lake down there that looks like a mirror.",
+      "facts": [
+        "af-01"
+      ]
+    },
+    {
+      "host": "M",
+      "text": "That's Maota Lake. And here's the fun part: the lake was part of the defence. Any army had to get past the water before it even reached these walls.",
+      "facts": [
+        "af-01"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "So the pretty view is actually a moat with good PR.",
+      "facts": []
+    },
+    {
+      "host": "M",
+      "text": "Pretty much. And if the walls ever fell, the royal family had a way out. There's a passage, about two kilometres long, running up to Jaigarh Fort on the ridge above us.",
+      "facts": [
+        "af-06"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "An escape tunnel. Now I want to know who needed to escape.",
+      "facts": []
+    }
+  ]
+}

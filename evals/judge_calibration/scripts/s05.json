@@ -1,0 +1,43 @@
+{
+  "id": "s05",
+  "place": "amber-fort",
+  "lang": "hing",
+  "turns": [
+    {
+      "host": "M",
+      "text": "तो ये है आमेर क़िला। जयपुर से करीब ग्यारह किलोमीटर दूर, एक पहाड़ी पर।",
+      "facts": [
+        "af-01"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "काफ़ी बड़ा है। ये किसने बनवाया था?",
+      "facts": []
+    },
+    {
+      "host": "M",
+      "text": "मान सिंह ने, around fifteen ninety-two में। वो अकबर की army में commander थे।",
+      "facts": [
+        "af-02"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "अच्छा। और ये capital कब तक रहा?",
+      "facts": []
+    },
+    {
+      "host": "M",
+      "text": "Seventeen twenty-seven तक। फिर जय सिंह ने नया शहर बसाया, जयपुर, और capital वहाँ चली गई।",
+      "facts": [
+        "af-03"
+      ]
+    },
+    {
+      "host": "F",
+      "text": "Okay, interesting।",
+      "facts": []
+    }
+  ]
+}
