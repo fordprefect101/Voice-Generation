@@ -1,0 +1,147 @@
+clips:
+- clip: say_en_01.wav
+  text: Welcome back. Tonight we are walking through Chokhi Dhani, just outside Jaipur.
+  names:
+  - Chokhi Dhani
+  - Jaipur
+  language: en
+  source: say
+- clip: say_en_02.wav
+  text: Listen to that drum. The Kalbelia dancers are about to start.
+  names:
+  - Kalbelia
+  language: en
+  source: say
+- clip: say_en_03.wav
+  text: The puppet show tells the story of Amar Singh Rathore.
+  names:
+  - Amar Singh Rathore
+  language: en
+  source: say
+- clip: say_en_04.wav
+  text: Dinner is dal baati churma, served on leaf plates.
+  names:
+  - dal baati churma
+  language: en
+  source: say
+- clip: say_en_05.wav
+  text: Ghoomar dancers spin until their skirts open like wheels.
+  names:
+  - Ghoomar
+  language: en
+  source: say
+- clip: say_en_06.wav
+  text: Honestly, I did not expect a camel ride after dinner.
+  names: []
+  language: en
+  source: say
+- clip: ../../voices/refs/male_ref.wav
+  text: You know, this place has a real pull to it. I've been around a few spots like
+    this, but here at Chokhee Dhaanee you can feel why people stay. Let me show you
+    something interesting — take it at an easy pace with me.
+  names: []
+  language: en
+  source: qwen_ref
+- clip: ../../voices/refs/female_ref.wav
+  text: Wait — that's actually fascinating. So this isn't only for show? I love how
+    that changes how you look at Chokhee Dhaanee. Hah, okay, tell me about the Kalbeliya
+    dancers next. I'm genuinely curious.
+  names: []
+  language: en
+  source: qwen_ref
+- clip: ../../voices/refs/hi/male_ref.wav
+  text: अरे वाह, आ गए हम! ये है चोखी ढाणी। पता है, यहाँ की सबसे मज़ेदार बात क्या है?
+    शाम होते ही पूरा गाँव जगमगा उठता है! चलो, आराम से घूमते हैं… कोई जल्दी नहीं।
+  names:
+  - चोखी ढाणी
+  language: hi
+  source: indicf5_ref
+- clip: ../../voices/refs/hi/female_ref.wav
+  text: अरे, रुको रुको! ये तो सच में कमाल है। तो ये सिर्फ़ दिखावा नहीं है? हम्म… अच्छा,
+    अब कालबेलिया डांस के बारे में बताओ ना, मुझे सच में जानना है!
+  names: []
+  language: hi
+  source: indicf5_ref
+- clip: maya_hi_01.wav
+  text: अरे वाह, आ गए हम! ये है चोखी ढाणी। Actually ये कोई पुराना गाँव नहीं है, ये
+    basically एक पूरा experience है।
+  names:
+  - चोखी ढाणी
+  language: hi
+  source: maya
+- clip: maya_hi_02.wav
+  text: रुको रुको! तो ये सिर्फ़ tourist spot नहीं है? मुझे तो लगा था बस photo खिंचवाने
+    की जगह होगी।
+  names: []
+  language: hi
+  source: maya
+- clip: maya_hi_03.wav
+  text: बिल्कुल नहीं। चोखी ढाणी का मतलब ही है "अच्छा गाँव", और ये जयपुर से करीब बीस
+    किलोमीटर दूर, टोंक रोड पर है।
+  names:
+  - चोखी ढाणी
+  - जयपुर
+  - टोंक रोड
+  language: hi
+  source: maya
+- clip: maya_hi_04.wav
+  text: अच्छा, और ये बना कब था? Nineteen ninety में? मतलब ये place मुझसे भी पुरानी
+    है!
+  names: []
+  language: hi
+  source: maya
+- clip: maya_hi_05.wav
+  text: सुनो ज़रा… वो ढोल की आवाज़ आ रही है? वहाँ कालबेलिया dance चल रहा है, और उसके
+    बाद घूमर होगा।
+  names:
+  - ढोल
+  - कालबेलिया
+  - घूमर
+  language: hi
+  source: maya
+- clip: maya_hi_06.wav
+  text: कालबेलिया! वही ना, जिसमें dancers बिल्कुल साँप की तरह move करती हैं? मुझे
+    ये live देखना है, अभी!
+  names:
+  - कालबेलिया
+  language: hi
+  source: maya
+- clip: maya_hi_07.wav
+  text: और खाने की बात करें, तो यहाँ का star है दाल बाटी चूरमा। बाटी को घी में डुबोकर
+    serve करते हैं, और believe me, एक से काम नहीं चलेगा।
+  names:
+  - दाल बाटी चूरमा
+  - बाटी
+  language: hi
+  source: maya
+- clip: maya_hi_08.wav
+  text: मतलब diet आज छुट्टी पर है! और वो गट्टे की सब्ज़ी? सुना है वो भी must-try है।
+  names:
+  - गट्टे की सब्ज़ी
+  language: hi
+  source: maya
+- clip: maya_hi_09.wav
+  text: है ना! और यहाँ एक चीज़ होती है, मनुहार। मतलब serve करने वाले तुम्हें प्यार
+    से ज़बरदस्ती खिलाएँगे। मना करोगे, तो भी एक और रोटी आ जाएगी।
+  names:
+  - मनुहार
+  language: hi
+  source: maya
+- clip: maya_hi_10.wav
+  text: ये तो बिल्कुल मेरी नानी के घर जैसा है। वहाँ भी "बस एक और" कभी एक पर नहीं रुकता।
+  names: []
+  language: hi
+  source: maya
+- clip: maya_hi_11.wav
+  text: शाम होते ही पूरा गाँव सैकड़ों दीयों और लालटेन से जगमगा उठता है। उस time बस
+    रुककर चारों तरफ़ देखना… सच में कुछ अलग ही feel आता है।
+  names: []
+  language: hi
+  source: maya
+- clip: maya_hi_12.wav
+  text: ठीक है, मैं convinced हूँ। पहले कठपुतली का show, फिर camel ride, और फिर सीधा
+    खाना। चलो!
+  names:
+  - कठपुतली
+  language: hi
+  source: maya

@@ -1,0 +1,287 @@
+{
+  "asr": "mlx-community/whisper-large-v3-turbo",
+  "good_min": 0.889,
+  "good_mean": 0.959,
+  "bad_max": 0.34,
+  "bad_mean": 0.148,
+  "separated": true,
+  "real_names_pass_80": 20,
+  "names_total": 20,
+  "fake_names_caught_80": 20,
+  "per_clip": [
+    {
+      "clip": "say_en_01.wav",
+      "source": "say",
+      "clarity": 0.964,
+      "transcript": "Welcome back. Tonight we are walking through Chokidahani, just outside Jaipur."
+    },
+    {
+      "clip": "say_en_02.wav",
+      "source": "say",
+      "clarity": 1.0,
+      "transcript": "Listen to that drum, the Kalbelia dancers are about to start."
+    },
+    {
+      "clip": "say_en_03.wav",
+      "source": "say",
+      "clarity": 0.973,
+      "transcript": "The puppet show tells the story of Amar Singh Rathor."
+    },
+    {
+      "clip": "say_en_04.wav",
+      "source": "say",
+      "clarity": 1.0,
+      "transcript": "Dinner is dalbati churma served on leaf plates."
+    },
+    {
+      "clip": "say_en_05.wav",
+      "source": "say",
+      "clarity": 0.977,
+      "transcript": "Goomer dancers spin until their skirts open like wheels."
+    },
+    {
+      "clip": "say_en_06.wav",
+      "source": "say",
+      "clarity": 1.0,
+      "transcript": "Honestly I did not expect a camel ride after dinner."
+    },
+    {
+      "clip": "../../voices/refs/male_ref.wav",
+      "source": "qwen_ref",
+      "clarity": 0.94,
+      "transcript": "You know, this place has a real pull to it. I've been around a few spots like this, but here you can feel why people stay. Let me show you something interesting. Take it at an easy pace with me."
+    },
+    {
+      "clip": "../../voices/refs/female_ref.wav",
+      "source": "qwen_ref",
+      "clarity": 0.968,
+      "transcript": "Wait, that's actually fascinating. So this isn't only for show? I love how that changes how you look at Chokey Donny. Ha, okay, tell me about the Kalbelia dancers next. I'm genuinely curious."
+    },
+    {
+      "clip": "../../voices/refs/hi/male_ref.wav",
+      "source": "indicf5_ref",
+      "clarity": 0.957,
+      "transcript": "अरे वहाँ आ गए हम, ये है चोखी ढानी, पता है यहाँ की सबसे मजीदार बात क्या है, शाम होते ही पूरा गाउं जगमगा उठता है, चलो, आराम से घुमते हैं कोई जल्दी नहीं।"
+    },
+    {
+      "clip": "../../voices/refs/hi/female_ref.wav",
+      "source": "indicf5_ref",
+      "clarity": 1.0,
+      "transcript": "अरे, रुको रुको, ये तो सच में कमाल है, तो ये सिर्फ दिखावा नहीं है। हम अच्छा, अब कालबेलिया डांस के बारे में बताओ ना, मुझे सच में जानना है।"
+    },
+    {
+      "clip": "maya_hi_01.wav",
+      "source": "maya",
+      "clarity": 0.889,
+      "transcript": "अरे वा, आ गए हम, ये हैं चोखी ढानी, आक्चली ये कोई पुराना गाउ नहीं है, ये बेसिकली एक पूरा experience है।"
+    },
+    {
+      "clip": "maya_hi_02.wav",
+      "source": "maya",
+      "clarity": 0.917,
+      "transcript": "रुको रुको, तो ये सिर्फ टूरिस्स स्पॉर्ट नहीं है। मुझे तो लगा था बस फोटो खिचवाने की जगे होगी।"
+    },
+    {
+      "clip": "maya_hi_03.wav",
+      "source": "maya",
+      "clarity": 0.962,
+      "transcript": "बिलकुल नहीं, चोखी धानी का मतलब ही है अच्छा गाउं और ये जैपुर से करीब 20 किलोमेटर दूर टोंक रोड पर है।"
+    },
+    {
+      "clip": "maya_hi_04.wav",
+      "source": "maya",
+      "clarity": 0.958,
+      "transcript": "अच्छा, और ये बना कब था? 1990 में? मतलब ये प्लेस मुझसे भी पुरानी है।"
+    },
+    {
+      "clip": "maya_hi_05.wav",
+      "source": "maya",
+      "clarity": 0.986,
+      "transcript": "सुनो जरा, वो ढोल की आवाज आ रही है, वहाँ काल बेलिया डान्स चल रहा है और उसके बाद घूमर होगा।"
+    },
+    {
+      "clip": "maya_hi_06.wav",
+      "source": "maya",
+      "clarity": 0.909,
+      "transcript": "ताल बेलिया वही ना जिसमें डांसर्स बिलकुल साप की तरह मूव करती हैं। मुझे ये लाइव देखना है। अभी।"
+    },
+    {
+      "clip": "maya_hi_07.wav",
+      "source": "maya",
+      "clarity": 0.922,
+      "transcript": "और खाने की बात करें तो यहां का star है दाल बाटी चूरमा। बाटी को घी में डुबो कर सर्व करते हैं। और बिलीव मी एक से काम नहीं चलेगा।"
+    },
+    {
+      "clip": "maya_hi_08.wav",
+      "source": "maya",
+      "clarity": 0.904,
+      "transcript": "मतलब डायेट आज छुट्टी पर है और वो गट्टे की सबजी सुना है वो भी मस्ट ट्राई है।"
+    },
+    {
+      "clip": "maya_hi_09.wav",
+      "source": "maya",
+      "clarity": 0.972,
+      "transcript": "है ना, और यहाँ एक चीज होती है, मनुहार, मतलब सर्व करने वाले तुम्हें प्यार से जबरदस्ति खिलाएंगे, मना करोगे तो भी एक और रोटी आ जाएगी।"
+    },
+    {
+      "clip": "maya_hi_10.wav",
+      "source": "maya",
+      "clarity": 0.984,
+      "transcript": "ये तो बिलकुल मेरी नानी के घर जैसा है, वहाँ भी बस एक और कभी एक पर नहीं रुपता।"
+    },
+    {
+      "clip": "maya_hi_11.wav",
+      "source": "maya",
+      "clarity": 0.922,
+      "transcript": "शाम होते ही पूरा गाओं, सैकडों, दीओं और लाल्टेन से जगमगा उठता है। उस टाइम बस रुक कर चारों तरफ देखना सच में कुछ अलग ही फील आता है।"
+    },
+    {
+      "clip": "maya_hi_12.wav",
+      "source": "maya",
+      "clarity": 0.985,
+      "transcript": "ठीक है, मैं convinced हूँ, पहले cut putli का show, फिर camel ride और फिर सीधा खाना, चलो।"
+    }
+  ],
+  "swaps": [
+    {
+      "clip": "say_en_01.wav",
+      "real": "Chokhi Dhani",
+      "fake": "Ghoomar",
+      "real_score": 88.9,
+      "fake_score": 50.0
+    },
+    {
+      "clip": "say_en_01.wav",
+      "real": "Jaipur",
+      "fake": "Ghoomar",
+      "real_score": 100.0,
+      "fake_score": 50.0
+    },
+    {
+      "clip": "say_en_02.wav",
+      "real": "Kalbelia",
+      "fake": "Chokhi Dhani",
+      "real_score": 100.0,
+      "fake_score": 43.5
+    },
+    {
+      "clip": "say_en_03.wav",
+      "real": "Amar Singh Rathore",
+      "fake": "Ghoomar",
+      "real_score": 96.3,
+      "fake_score": 66.7
+    },
+    {
+      "clip": "say_en_04.wav",
+      "real": "dal baati churma",
+      "fake": "Amar Singh Rathore",
+      "real_score": 100.0,
+      "fake_score": 43.8
+    },
+    {
+      "clip": "say_en_05.wav",
+      "real": "Ghoomar",
+      "fake": "dal baati churma",
+      "real_score": 80.0,
+      "fake_score": 32.3
+    },
+    {
+      "clip": "../../voices/refs/hi/male_ref.wav",
+      "real": "चोखी ढाणी",
+      "fake": "दाल बाटी चूरमा",
+      "real_score": 100.0,
+      "fake_score": 56.0
+    },
+    {
+      "clip": "maya_hi_01.wav",
+      "real": "चोखी ढाणी",
+      "fake": "जयपुर",
+      "real_score": 100.0,
+      "fake_score": 72.7
+    },
+    {
+      "clip": "maya_hi_03.wav",
+      "real": "चोखी ढाणी",
+      "fake": "कठपुतली",
+      "real_score": 100.0,
+      "fake_score": 50.0
+    },
+    {
+      "clip": "maya_hi_03.wav",
+      "real": "जयपुर",
+      "fake": "कालबेलिया",
+      "real_score": 100.0,
+      "fake_score": 47.1
+    },
+    {
+      "clip": "maya_hi_03.wav",
+      "real": "टोंक रोड",
+      "fake": "घूमर",
+      "real_score": 100.0,
+      "fake_score": 50.0
+    },
+    {
+      "clip": "maya_hi_05.wav",
+      "real": "ढोल",
+      "fake": "दाल बाटी चूरमा",
+      "real_score": 100.0,
+      "fake_score": 50.0
+    },
+    {
+      "clip": "maya_hi_05.wav",
+      "real": "कालबेलिया",
+      "fake": "कठपुतली",
+      "real_score": 100.0,
+      "fake_score": 54.5
+    },
+    {
+      "clip": "maya_hi_05.wav",
+      "real": "घूमर",
+      "fake": "जयपुर",
+      "real_score": 100.0,
+      "fake_score": 44.4
+    },
+    {
+      "clip": "maya_hi_06.wav",
+      "real": "कालबेलिया",
+      "fake": "कठपुतली",
+      "real_score": 88.9,
+      "fake_score": 61.5
+    },
+    {
+      "clip": "maya_hi_07.wav",
+      "real": "दाल बाटी चूरमा",
+      "fake": "कठपुतली",
+      "real_score": 100.0,
+      "fake_score": 50.0
+    },
+    {
+      "clip": "maya_hi_07.wav",
+      "real": "बाटी",
+      "fake": "मनुहार",
+      "real_score": 100.0,
+      "fake_score": 50.0
+    },
+    {
+      "clip": "maya_hi_08.wav",
+      "real": "गट्टे की सब्ज़ी",
+      "fake": "दाल बाटी चूरमा",
+      "real_score": 100.0,
+      "fake_score": 47.6
+    },
+    {
+      "clip": "maya_hi_09.wav",
+      "real": "मनुहार",
+      "fake": "जयपुर",
+      "real_score": 100.0,
+      "fake_score": 44.4
+    },
+    {
+      "clip": "maya_hi_12.wav",
+      "real": "कठपुतली",
+      "fake": "कालबेलिया",
+      "real_score": 87.5,
+      "fake_score": 57.1
+    }
+  ]
+}

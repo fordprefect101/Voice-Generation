@@ -54,3 +54,8 @@ Thumbs.db
 
 # --- Plan ---
 PLAN.md
+# --- Local MLX environment (PLAN.md) ---
+.venv-mlx/
+output/bakeoff/**/*.wav
+output/bakeoff/**/_takes/
+output/blind/
