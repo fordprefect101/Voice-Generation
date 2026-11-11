@@ -1,0 +1,566 @@
+{
+  "summary": {
+    "turns": 44,
+    "passed": 44,
+    "mean_clarity": 0.994,
+    "mean_tries": 1.05,
+    "names_failed": [],
+    "minutes": 6.3,
+    "engine": "maya_mlx",
+    "voices": {
+      "M": {
+        "builtin": "Siddhant"
+      },
+      "F": {
+        "builtin": "Vaidehi"
+      }
+    },
+    "rescored": "2026-11-12 percent fix"
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "Wow! Just take a look around."
+    },
+    {
+      "turn": 2,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "Rajasthan",
+          "score": 94.1,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "It feels like we've stepped through a time portal and landed right in the middle of a vibrant, bustling Rajasthani village."
+    },
+    {
+      "turn": 3,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "Chokhi Dhani",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "Here we are. That's Chokki Dhani."
+    },
+    {
+      "turn": 4,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "It's absolutely breathtaking. And you're right, that's precisely the feeling they want to create."
+    },
+    {
+      "turn": 5,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "Fine, Hamlet. That's the name."
+    },
+    {
+      "turn": 6,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "Rajasthan",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "It's not an ancient historical village itself, but a magnificent living recreation designed to give every visitor the most authentic taste of Rajasthan's rich culture and heritage, all in one enchanting place."
+    },
+    {
+      "turn": 7,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "You can feel it in the air."
+    },
+    {
+      "turn": 8,
+      "host": "M",
+      "clarity": 0.986,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "dhol",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "Listen to that, the sound of folk music, the distant beat of a dhol drum, the laughter and the smells."
+    },
+    {
+      "turn": 9,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "The earthy aroma from the clay pots mixed with delicious food being cooked somewhere nearby."
+    },
+    {
+      "turn": 10,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "As the sun sets, the whole village starts to glow with hundreds of lanterns and diyas."
+    },
+    {
+      "turn": 11,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "Exactly. The entire concept is to immerse you in a traditional village fair atmosphere. Look over there."
+    },
+    {
+      "turn": 12,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "Rajasthan",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "Those are the famous folk performers of Rajasthan."
+    },
+    {
+      "turn": 13,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "Kalbelia",
+          "score": 94.1,
+          "ok": true
+        },
+        {
+          "name": "Ghoomar",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "ghagra",
+          "score": 90.9,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "You'll see the Kalbeliya dancers with their fluid, snake-like movements and the Ghumar dancers swirling in their stunningly colourful gha-grass."
+    },
+    {
+      "turn": 14,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "Their energy is just infectious."
+    },
+    {
+      "turn": 15,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "Kathputli",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "And the puppet shows the Kathputli."
+    },
+    {
+      "turn": 16,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "I love how they tell ancient tales of kings and queens with those brightly dressed puppets."
+    },
+    {
+      "turn": 17,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "It's not just for kids, it's a mesmerizing art form that's been passed down through generations."
+    },
+    {
+      "turn": 18,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "And speaking of traditions, you absolutely have to try a camel ride or maybe an elephant ride."
+    },
+    {
+      "turn": 19,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "Why not both? The slow swaying gait of a camel gives you a fantastic view of the entire fairground."
+    },
+    {
+      "turn": 20,
+      "host": "F",
+      "clarity": 0.985,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "And there's also the rustic Bulak cart ride for a truly authentic village experience."
+    },
+    {
+      "turn": 21,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "It's a bit bumpy but so much fun. This place is all about participation."
+    },
+    {
+      "turn": 22,
+      "host": "F",
+      "clarity": 0.972,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "You don't just watch, you experience it first hand."
+    },
+    {
+      "turn": 23,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "Oh, for sure, you can get beautiful intricate henna or mehendi designs painted on your hands."
+    },
+    {
+      "turn": 24,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "and look at the artisans at work."
+    },
+    {
+      "turn": 25,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "You can see potters shaping clay on their wheels, weavers creating incredible textiles and painters crafting delicate miniature art."
+    },
+    {
+      "turn": 26,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "Rajasthan",
+          "score": 94.1,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "It's a living museum of Rajasthani craftsmanship."
+    },
+    {
+      "turn": 27,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "It is, and it's the perfect place to find a truly unique souvenir."
+    },
+    {
+      "turn": 28,
+      "host": "F",
+      "clarity": 0.987,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "Chokhi Dhani",
+          "score": 87.5,
+          "ok": true
+        },
+        {
+          "name": "Rajasthan",
+          "score": 94.1,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "But beyond the crafts and rides, Chaukhi Thani is most famous for one thing, its legendary Rajasthani feast."
+    },
+    {
+      "turn": 29,
+      "host": "M",
+      "clarity": 0.953,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "I am already excited. I have heard so much about it. They serve you in the traditional style, right?"
+    },
+    {
+      "turn": 30,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "Sitting on low stools with food served on a leaf platter."
+    },
+    {
+      "turn": 31,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "Rajasthan",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "It's not just a meal, it's an event showcasing Rajasthan's legendary hospitality."
+    },
+    {
+      "turn": 32,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "That's the one. Prepare to be pampered and fed until you can't possibly eat another bite."
+    },
+    {
+      "turn": 33,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "The stars are Bati, Dal and Churma."
+    },
+    {
+      "turn": 34,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "The bati are hard wheat rolls baked to perfection and then broken up and drenched in pure ghee."
+    },
+    {
+      "turn": 35,
+      "host": "F",
+      "clarity": 0.957,
+      "passed": true,
+      "tries": 3,
+      "names": [],
+      "audio": [],
+      "transcript": "You eat them with a spicy dal which is a lentil curry and the sweet chuma a powdered wheat dessert."
+    },
+    {
+      "turn": 36,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "My mouth is watering already. What else can we expect?"
+    },
+    {
+      "turn": 37,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "Oh, the list is endless."
+    },
+    {
+      "turn": 38,
+      "host": "F",
+      "clarity": 0.986,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "gatte ki sabzi",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "bajre ki roti",
+          "score": 90.9,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "There's Gatte ki Sabzi, various types of bread like Bajra ki Roti, delicious chutneys and so much more."
+    },
+    {
+      "turn": 39,
+      "host": "F",
+      "clarity": 0.922,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "The servers will insist you try everything with a bomb. Welcoming smile."
+    },
+    {
+      "turn": 40,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "manuhar",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "It's a gesture called, Manuhar, a loving insistence to eat more. Don't be shy, just enjoy it."
+    },
+    {
+      "turn": 41,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "Chokhi Dhani",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "So, Chaukidani isn't just a tourist spot, is it? It's a celebration."
+    },
+    {
+      "turn": 42,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "Rajasthan",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "It's a way to experience the soul of Rajasthan, its colours, its flavours, its music and its warm-hearted people all in one evening."
+    },
+    {
+      "turn": 43,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "You've said it perfectly. It captures the timeless, vibrant spirit of this incredible state."
+    },
+    {
+      "turn": 44,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "It's a place where memories are made, where you can dance, eat, shop and simply soak in the joyous atmosphere."
+    }
+  ]
+}

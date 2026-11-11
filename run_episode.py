@@ -206,6 +206,8 @@ def main() -> None:
     run_dir.mkdir(parents=True, exist_ok=True)
     start = STAGES.index(args.from_stage) if args.from_stage else 0
     stop = STAGES.index(args.until)
+    from pipeline.runlog import RunLog
+    log = RunLog(run_dir)
     cfg = None
     for k, stage in enumerate(STAGES[: stop + 1]):
         out = OUTPUTS.get(stage)
@@ -220,6 +222,7 @@ def main() -> None:
             print(f"[{stage}] exists, skipped")
             continue
         print(f"[{stage}] running")
+        log.stage_start()
         if stage in ("direct", "voice"):
             cfg = cfg or voice_config(args.lang, args.setup)
             globals()[f"stage_{stage}"](args.place, run_dir, args.lang, cfg)
@@ -227,6 +230,7 @@ def main() -> None:
             stage_assemble(args.place, run_dir, args.lang, with_beds=not args.no_beds)
         else:
             globals()[f"stage_{stage}"](args.place, run_dir, args.lang)
+        log.stage_done(stage)
 
 
 if __name__ == "__main__":

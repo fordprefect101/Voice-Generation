@@ -1,0 +1,39 @@
+{
+  "hard": {
+    "passed": true,
+    "problems": {},
+    "warnings": [
+      "English share 15%, target 20%-35%"
+    ],
+    "stats": {
+      "words": 681,
+      "turns": 34,
+      "facts_used": [
+        "cd-01",
+        "cd-02",
+        "cd-03",
+        "cd-13",
+        "fd-01",
+        "fd-03",
+        "fd-04",
+        "fd-05",
+        "gh-01",
+        "kb-01",
+        "kb-02",
+        "kb-03",
+        "kb-04",
+        "kp-01",
+        "kp-02",
+        "kp-03"
+      ],
+      "english_share": 0.151,
+      "host_words": {
+        "F": 297,
+        "M": 384
+      }
+    }
+  },
+  "judge": {
+    "skipped": "OpenAI key rejected (401). Add a working OPENAI_API_KEY to .env"
+  }
+}

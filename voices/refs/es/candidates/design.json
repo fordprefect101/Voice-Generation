@@ -1,0 +1,222 @@
+[
+  {
+    "host": "male",
+    "seed": 100,
+    "clip": "voices/refs/es/candidates/fish_male_seed100.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 285.2,
+    "pitch_ok_for_host": false,
+    "pitch_range_st": 9.12,
+    "spoken_text": "¡Llegamos! Mira esto, ¿eh? Te cuento un secreto: este pueblo no es tan antiguo como parece. Ven, vamos despacio, que no hay prisa."
+  },
+  {
+    "host": "male",
+    "seed": 101,
+    "clip": "voices/refs/es/candidates/fish_male_seed101.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 198.2,
+    "pitch_ok_for_host": false,
+    "pitch_range_st": 8.01,
+    "spoken_text": "¡Llegamos! Mira esto, ¿eh? Te cuento un secreto: este pueblo no es tan antiguo como parece. Ven, vamos despacio, que no hay prisa."
+  },
+  {
+    "host": "male",
+    "seed": 102,
+    "clip": "voices/refs/es/candidates/fish_male_seed102.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 223.7,
+    "pitch_ok_for_host": false,
+    "pitch_range_st": 7.4,
+    "spoken_text": "¡Llegamos! Mira esto, ¿eh? Te cuento un secreto: este pueblo no es tan antiguo como parece. Ven, vamos despacio, que no hay prisa."
+  },
+  {
+    "host": "male",
+    "seed": 103,
+    "clip": "voices/refs/es/candidates/fish_male_seed103.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 112.2,
+    "pitch_ok_for_host": true,
+    "pitch_range_st": 5.95,
+    "spoken_text": "¡Llegamos! Mira esto, ¿eh? Te cuento un secreto: este pueblo no es tan antiguo como parece. Ven, vamos despacio, que no hay prisa."
+  },
+  {
+    "host": "male",
+    "seed": 104,
+    "clip": "voices/refs/es/candidates/fish_male_seed104.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 238.4,
+    "pitch_ok_for_host": false,
+    "pitch_range_st": 9.2,
+    "spoken_text": "¡Llegamos! Mira esto, ¿eh? Te cuento un secreto: este pueblo no es tan antiguo como parece. Ven, vamos despacio, que no hay prisa."
+  },
+  {
+    "host": "male",
+    "seed": 105,
+    "clip": "voices/refs/es/candidates/fish_male_seed105.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 197.0,
+    "pitch_ok_for_host": false,
+    "pitch_range_st": 10.16,
+    "spoken_text": "¡Llegamos! Mira esto, ¿eh? Te cuento un secreto: este pueblo no es tan antiguo como parece. Ven, vamos despacio, que no hay prisa."
+  },
+  {
+    "host": "female",
+    "seed": 100,
+    "clip": "voices/refs/es/candidates/fish_female_seed100.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 140.1,
+    "pitch_ok_for_host": false,
+    "pitch_range_st": 5.84,
+    "spoken_text": "Espera, espera… ¿en serio no es antiguo? Porque todo aquí parece de hace siglos. Ay, bueno, cuéntame del baile, que de verdad quiero saber."
+  },
+  {
+    "host": "female",
+    "seed": 101,
+    "clip": "voices/refs/es/candidates/fish_female_seed101.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 267.6,
+    "pitch_ok_for_host": true,
+    "pitch_range_st": 6.48,
+    "spoken_text": "Espera, espera… ¿en serio no es antiguo? Porque todo aquí parece de hace siglos. Ay, bueno, cuéntame del baile, que de verdad quiero saber."
+  },
+  {
+    "host": "female",
+    "seed": 102,
+    "clip": "voices/refs/es/candidates/fish_female_seed102.wav",
+    "clarity": 0.941,
+    "passed": true,
+    "mean_f0": 238.4,
+    "pitch_ok_for_host": true,
+    "pitch_range_st": 5.42,
+    "spoken_text": "Espera, espera… ¿en serio no es antiguo? Porque todo aquí parece de hace siglos. Ay, bueno, cuéntame del baile, que de verdad quiero saber."
+  },
+  {
+    "host": "female",
+    "seed": 103,
+    "clip": "voices/refs/es/candidates/fish_female_seed103.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 202.8,
+    "pitch_ok_for_host": true,
+    "pitch_range_st": 4.6,
+    "spoken_text": "Espera, espera… ¿en serio no es antiguo? Porque todo aquí parece de hace siglos. Ay, bueno, cuéntame del baile, que de verdad quiero saber."
+  },
+  {
+    "host": "female",
+    "seed": 104,
+    "clip": "voices/refs/es/candidates/fish_female_seed104.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 194.8,
+    "pitch_ok_for_host": true,
+    "pitch_range_st": 5.2,
+    "spoken_text": "Espera, espera… ¿en serio no es antiguo? Porque todo aquí parece de hace siglos. Ay, bueno, cuéntame del baile, que de verdad quiero saber."
+  },
+  {
+    "host": "female",
+    "seed": 105,
+    "clip": "voices/refs/es/candidates/fish_female_seed105.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 245.4,
+    "pitch_ok_for_host": true,
+    "pitch_range_st": 7.29,
+    "spoken_text": "Espera, espera… ¿en serio no es antiguo? Porque todo aquí parece de hace siglos. Ay, bueno, cuéntame del baile, que de verdad quiero saber."
+  },
+  {
+    "host": "male",
+    "seed": 200,
+    "clip": "voices/refs/es/candidates/fish_male_seed200.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 124.8,
+    "pitch_ok_for_host": true,
+    "pitch_range_st": 7.6,
+    "spoken_text": "¡Llegamos! Yo estoy encantado, ¿eh? Te cuento un secreto: este pueblo no es tan antiguo como parece. Ven, vamos despacio, que no hay prisa."
+  },
+  {
+    "host": "male",
+    "seed": 201,
+    "clip": "voices/refs/es/candidates/fish_male_seed201.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 214.9,
+    "pitch_ok_for_host": false,
+    "pitch_range_st": 8.0,
+    "spoken_text": "¡Llegamos! Yo estoy encantado, ¿eh? Te cuento un secreto: este pueblo no es tan antiguo como parece. Ven, vamos despacio, que no hay prisa."
+  },
+  {
+    "host": "male",
+    "seed": 202,
+    "clip": "voices/refs/es/candidates/fish_male_seed202.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 238.4,
+    "pitch_ok_for_host": false,
+    "pitch_range_st": 5.78,
+    "spoken_text": "¡Llegamos! Yo estoy encantado, ¿eh? Te cuento un secreto: este pueblo no es tan antiguo como parece. Ven, vamos despacio, que no hay prisa."
+  },
+  {
+    "host": "male",
+    "seed": 203,
+    "clip": "voices/refs/es/candidates/fish_male_seed203.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 168.6,
+    "pitch_ok_for_host": false,
+    "pitch_range_st": 9.56,
+    "spoken_text": "¡Llegamos! Yo estoy encantado, ¿eh? Te cuento un secreto: este pueblo no es tan antiguo como parece. Ven, vamos despacio, que no hay prisa."
+  },
+  {
+    "host": "male",
+    "seed": 204,
+    "clip": "voices/refs/es/candidates/fish_male_seed204.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 176.6,
+    "pitch_ok_for_host": false,
+    "pitch_range_st": 7.65,
+    "spoken_text": "¡Llegamos! Yo estoy encantado, ¿eh? Te cuento un secreto: este pueblo no es tan antiguo como parece. Ven, vamos despacio, que no hay prisa."
+  },
+  {
+    "host": "male",
+    "seed": 205,
+    "clip": "voices/refs/es/candidates/fish_male_seed205.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 204.0,
+    "pitch_ok_for_host": false,
+    "pitch_range_st": 6.4,
+    "spoken_text": "¡Llegamos! Yo estoy encantado, ¿eh? Te cuento un secreto: este pueblo no es tan antiguo como parece. Ven, vamos despacio, que no hay prisa."
+  },
+  {
+    "host": "male",
+    "seed": 206,
+    "clip": "voices/refs/es/candidates/fish_male_seed206.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 130.8,
+    "pitch_ok_for_host": true,
+    "pitch_range_st": 9.6,
+    "spoken_text": "¡Llegamos! Yo estoy encantado, ¿eh? Te cuento un secreto: este pueblo no es tan antiguo como parece. Ven, vamos despacio, que no hay prisa."
+  },
+  {
+    "host": "male",
+    "seed": 207,
+    "clip": "voices/refs/es/candidates/fish_male_seed207.wav",
+    "clarity": 1.0,
+    "passed": true,
+    "mean_f0": 229.0,
+    "pitch_ok_for_host": false,
+    "pitch_range_st": 12.23,
+    "spoken_text": "¡Llegamos! Yo estoy encantado, ¿eh? Te cuento un secreto: este pueblo no es tan antiguo como parece. Ven, vamos despacio, que no hay prisa."
+  }
+]

@@ -1,0 +1,465 @@
+{
+  "summary": {
+    "turns": 34,
+    "passed": 34,
+    "mean_clarity": 0.943,
+    "mean_tries": 1.03,
+    "names_failed": [],
+    "minutes": 6.0,
+    "engine": "maya_mlx",
+    "voices": {
+      "M": {
+        "builtin": "Abhay"
+      },
+      "F": {
+        "builtin": "Vrinda"
+      }
+    },
+    "rescored": "2026-11-12 percent fix"
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "host": "F",
+      "clarity": 0.852,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "अनेसली बताऊं, जब तुमने कहा चलो गाउं चलते हैं। मुझे लगा था कोई पुराना धूल वाला विलेज होगा, पर यहां तो लाइट्स है, म्यूजिक है, कैमल है। ये जगा एक्चली है क्या।"
+    },
+    {
+      "turn": 2,
+      "host": "M",
+      "clarity": 0.924,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "चोखी ढाणी",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "जयपुर",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "टोंक रोड",
+          "score": 92.3,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "यही तो मज़ा है, ये है चोखी धानी, जैपुर के बाहर टॉक रोड पर, और एक सीक्रेट बताओं, ये गाउं असली नहीं है।"
+    },
+    {
+      "turn": 3,
+      "host": "F",
+      "clarity": 0.971,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "Wait, असली नहीं है? मतलब fake? पर ये मिट्टी की walls, ये जुपडियां सब इतना real लग रहा है।"
+    },
+    {
+      "turn": 4,
+      "host": "M",
+      "clarity": 0.917,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "फेक नहीं, recreate किया हुआ, ये around 1990 में बना था। आइडिया सिंपल था, शहर के लोग शाम को आएं और कुछ घंटे village life feel करें।"
+    },
+    {
+      "turn": 5,
+      "host": "F",
+      "clarity": 0.873,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "1990, पतलब ये गाउं मेरे कजन से भी छोटा है। ओके, तो फिर यहां असली क्या है?"
+    },
+    {
+      "turn": 6,
+      "host": "M",
+      "clarity": 0.875,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "ढोल",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "परफेक्क क्वेस्चन, ये ही आज का मिशन है, सुनो जरा, वो ढोल सुनाई दे रहा है, चलो उधर चलते हैं।"
+    },
+    {
+      "turn": 7,
+      "host": "F",
+      "clarity": 0.912,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "वो ब्लाक कपडों में डैंसर्स, वो बॉडी को ऐसे मोड कैसे रही हैं। ऐसा लग रहा है जैसे कोई साप मूव कर रहा हो।"
+    },
+    {
+      "turn": 8,
+      "host": "M",
+      "clarity": 0.981,
+      "passed": true,
+      "tries": 2,
+      "names": [
+        {
+          "name": "कालबेलिया",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "बिलकुल सही पकड़ा, ये कालबेलिया डान्स है, कालबेलिया लोग पहले एक जगह से दूसरी जगह घूमते रहते थे, और उनका काम था साप पकड़ना।"
+    },
+    {
+      "turn": 9,
+      "host": "F",
+      "clarity": 0.898,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "Seriously, साप पकड़ना, फिर पैसे कैसे कमाते थे, साप दिखा कर,"
+    },
+    {
+      "turn": 10,
+      "host": "M",
+      "clarity": 0.923,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "कानीपाव",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "साप का जहर और जड़ी बूटियां बेच कर भी। और ये लोग अपनी शुरुवात एक नात गुरू कानी पाव से जोडते हैं, जिन्होंने उन्हें सापों पर पावर दी थी।"
+    },
+    {
+      "turn": 11,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "और मैंने कहीं पढ़ा था ना, UNESCO ने इसे लिस्ट किया है।"
+    },
+    {
+      "turn": 12,
+      "host": "M",
+      "clarity": 0.952,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "हाँ, 2010 में अपनी heritage लिस्ट में पर यहीं twist है, एक researcher का कहना है कि आज वाला stage version जादा तर 1980s में बना, जब साप पकड़ने पर रोक लग गई।"
+    },
+    {
+      "turn": 13,
+      "host": "F",
+      "clarity": 0.952,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "रुखो, मतलब dance भी इस गाउं की तरह नया है। मेरा पूरा theory ही confused हो गया।"
+    },
+    {
+      "turn": 14,
+      "host": "M",
+      "clarity": 0.978,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "पर सोचो जरा, जब साप वाला काम छिन गया, तो इन लोगों ने अपनी पहचान को ही डांस बना दिया, वो पार्ट पूरी तरह असली है।"
+    },
+    {
+      "turn": 15,
+      "host": "F",
+      "clarity": 0.862,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "ओके, ये सुनकर तो गूसबाम्स आ गए, और वो दूसरी साइड पर रेड घागरे वाली लेडीज।"
+    },
+    {
+      "turn": 16,
+      "host": "M",
+      "clarity": 0.985,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "घूमर",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "घाघरा",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "वो घूमर है, नामी घूमना से आया है। देखो, जैसे ही वो स्पिन करती हैं, घागरा पूरा खुल जाता है।"
+    },
+    {
+      "turn": 17,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "बिलकुल रंगों का एक पहिया, मुझे भी एक बार ऐसे घूमना है, बस बाद में चक्कर ना आए।"
+    },
+    {
+      "turn": 18,
+      "host": "M",
+      "clarity": 0.939,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "कठपुतली",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "पहले कट पुतली देख लो, फिर स्पिन करना, उधर छोटे से स्टेज पर शोर शुरू होने वाला है।"
+    },
+    {
+      "turn": 19,
+      "host": "F",
+      "clarity": 0.944,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "कठपुतली",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "पपिट्स, बचपन के बाद पहली बार देख रही हूँ, और कटपुतली का मतलब तो लकडी की गुडिया है ना।"
+    },
+    {
+      "turn": 20,
+      "host": "M",
+      "clarity": 0.933,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "भाट",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "इग्जाक्टली और इन्हें चलाते हैं भाट कम्यूनिटी के लोग। पहले ये अपने patrons की पूरी family history भी याद रखते थे।"
+    },
+    {
+      "turn": 21,
+      "host": "F",
+      "clarity": 0.974,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "इंट्रेस्टिंग, और स्टोरी क्या है, कोई राजारानी वाली?"
+    },
+    {
+      "turn": 22,
+      "host": "M",
+      "clarity": 0.871,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "अमर सिंह राठौड़",
+          "score": 84.6,
+          "ok": true
+        },
+        {
+          "name": "शाहजहाँ",
+          "score": 80.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "सबसे famous story है अमर सिंग राठोड की, जो 70 सदी में शाह जहां के दर्बार में थे। पहले ये पूरा show करीब 3 घंटे चलता था।"
+    },
+    {
+      "turn": 23,
+      "host": "F",
+      "clarity": 0.964,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "तीन घंटे, आजकल लोग तीन मिनिट की रील पूरी नहीं देखते। अच्छा, अब असली टेस्ट खाना।"
+    },
+    {
+      "turn": 24,
+      "host": "M",
+      "clarity": 0.949,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "दाल बाटी चूरमा",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "पत्तल",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "Finally, हाँ, यहाँ नीचे बैठ कर पत्तल में खाते हैं। और ये देखो, दाल बाटी चूरमा।"
+    },
+    {
+      "turn": 25,
+      "host": "F",
+      "clarity": 0.986,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "ये बाती तो एक round सी ball है, और ये लोग इसे सीधा घी में डुबो रहे हैं। डायेट आज officially छुट्टी पर है।"
+    },
+    {
+      "turn": 26,
+      "host": "M",
+      "clarity": 0.962,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "हाँ, येहूं की बेक की हुई बाती, घी में, साथ में दाल और वो मीठा चूर्मा और बाती रेगिस्तान के लिए perfect है, ना जादा पानी चाहिए और कई दिन चल जाती है।"
+    },
+    {
+      "turn": 27,
+      "host": "F",
+      "clarity": 0.878,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "स्मार्ट और ये येलो ग्रेवी वाली डिश, बेसिकली कोई करी,"
+    },
+    {
+      "turn": 28,
+      "host": "M",
+      "clarity": 0.963,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "गट्टे की सब्ज़ी",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "गटे की सबजी, बेसन के गटे, दही की ग्रेवी में, ये भी डेजर्ट वाली डिश है, फ्रेश सबजी की जरूरत ही नहीं।"
+    },
+    {
+      "turn": 29,
+      "host": "F",
+      "clarity": 0.981,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "अरे, मैंने मना किया था, फिर भी उन्होंने एक और बाटी रख दी, ये क्या सिस्टम है?"
+    },
+    {
+      "turn": 30,
+      "host": "M",
+      "clarity": 0.966,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "मनुहार",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "यही है मनुहार, मारवाडी में मनवार का मतलब है request करना, यहां महमान को प्यार से जिद करके खिलाते हैं।"
+    },
+    {
+      "turn": 31,
+      "host": "F",
+      "clarity": 0.965,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "मनुहार",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "तो आज का answer मिल गया, गाउं नया है, stage वाला dance भी नया है, पर ये मनुहार?"
+    },
+    {
+      "turn": 32,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "वो 100% असली है। और शायद इसी लिए लोग यहां बार-बार लौटते हैं।"
+    },
+    {
+      "turn": 33,
+      "host": "F",
+      "clarity": 0.928,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "नेक्स टाइम हम कहां चल रहे हैं और प्लीज पहले से बता देना वो जगह असली है या नहीं।"
+    },
+    {
+      "turn": 34,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "दील, अगली बार भी यही सवाल पूछेंगे, इसमें असली क्या है, तब तक एक और बाती।"
+    }
+  ]
+}

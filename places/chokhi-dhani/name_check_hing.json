@@ -1,0 +1,439 @@
+[
+  {
+    "name": "Chokhi Dhani",
+    "what": "the place",
+    "status": "listen_back",
+    "best": {
+      "spelling": "चोखी ढाणी",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं चोखी ढानी की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/01_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "चोखी ढाणी",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं चोखी ढानी की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/01_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "Jaipur",
+    "what": "city",
+    "status": "listen_back",
+    "best": {
+      "spelling": "जयपुर",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं जैपुर की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/02_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "जयपुर",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं जैपुर की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/02_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "Tonk Road",
+    "what": "road the village is on",
+    "status": "listen_back",
+    "best": {
+      "spelling": "टोंक रोड",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं टॉंक रोड की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/03_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "टोंक रोड",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं टॉंक रोड की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/03_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "Rajasthan",
+    "what": "state",
+    "status": "listen_back",
+    "best": {
+      "spelling": "राजस्थान",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं राजस्थान की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/04_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "राजस्थान",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं राजस्थान की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/04_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "Kalbelia",
+    "what": "dance and community",
+    "status": "listen_back",
+    "best": {
+      "spelling": "कालबेलिया",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं कालबेलिया की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/05_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "कालबेलिया",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं कालबेलिया की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/05_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "Ghoomar",
+    "what": "dance",
+    "status": "listen_back",
+    "best": {
+      "spelling": "घूमर",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं घूमर की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/06_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "घूमर",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं घूमर की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/06_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "Kathputli",
+    "what": "string puppets",
+    "status": "listen_back",
+    "best": {
+      "spelling": "कठपुतली",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं कटपुतली की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/07_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "कठपुतली",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं कटपुतली की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/07_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "Bhat",
+    "what": "puppeteer community",
+    "status": "listen_back",
+    "best": {
+      "spelling": "भाट",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं भाट की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/08_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "भाट",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं भाट की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/08_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "Amar Singh Rathore",
+    "what": "hero of the puppet story",
+    "status": "listen_back",
+    "best": {
+      "spelling": "अमर सिंह राठौड़",
+      "score": 85.7,
+      "heard": "अच्छा, तो अब हम चलते हैं, अमर सिंगरा ठोड की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/09_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "अमर सिंह राठौड़",
+        "score": 85.7,
+        "heard": "अच्छा, तो अब हम चलते हैं, अमर सिंगरा ठोड की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/09_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "Shah Jahan",
+    "what": "Mughal emperor",
+    "status": "listen_back",
+    "best": {
+      "spelling": "शाहजहाँ",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं शाह जहां की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/10_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "शाहजहाँ",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं शाह जहां की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/10_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "Gulabo Sapera",
+    "what": "Kalbelia dancer",
+    "status": "listen_back",
+    "best": {
+      "spelling": "गुलाबो सपेरा",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं गुलाबो सपेरा की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/11_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "गुलाबो सपेरा",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं गुलाबो सपेरा की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/11_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "Kanipa",
+    "what": "Nath guru in Kalbelia origin story",
+    "status": "listen_back",
+    "best": {
+      "spelling": "कानीपाव",
+      "score": 85.7,
+      "heard": "अच्छा, तो अब हम चलते हैं कानिबाव की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/12_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "कानीपाव",
+        "score": 85.7,
+        "heard": "अच्छा, तो अब हम चलते हैं कानिबाव की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/12_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "dal baati churma",
+    "what": "dish",
+    "status": "listen_back",
+    "best": {
+      "spelling": "दाल बाटी चूरमा",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं दाल बाटी चूर्मा की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/13_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "दाल बाटी चूरमा",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं दाल बाटी चूर्मा की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/13_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "gatte ki sabzi",
+    "what": "dish",
+    "status": "listen_back",
+    "best": {
+      "spelling": "गट्टे की सब्ज़ी",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं गट्टे की सबजी की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/14_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "गट्टे की सब्ज़ी",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं गट्टे की सबजी की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/14_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "bajre ki roti",
+    "what": "millet bread",
+    "status": "listen_back",
+    "best": {
+      "spelling": "बाजरे की रोटी",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं बाजरे की रोटी की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/15_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "बाजरे की रोटी",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं बाजरे की रोटी की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/15_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "manuhar",
+    "what": "hospitality custom",
+    "status": "listen_back",
+    "best": {
+      "spelling": "मनुहार",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं मनुहार की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/16_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "मनुहार",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं मनुहार की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/16_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "ghagra",
+    "what": "long skirt",
+    "status": "listen_back",
+    "best": {
+      "spelling": "घाघरा",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं गागरा की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/17_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "घाघरा",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं गागरा की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/17_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "pattal",
+    "what": "leaf plate",
+    "status": "listen_back",
+    "best": {
+      "spelling": "पत्तल",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं पतल की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/18_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "पत्तल",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं पतल की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/18_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "tonga",
+    "what": "horse cart",
+    "status": "listen_back",
+    "best": {
+      "spelling": "तांगा",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं तांगा की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/19_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "तांगा",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं तांगा की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/19_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "Mewar",
+    "what": "historic kingdom",
+    "status": "listen_back",
+    "best": {
+      "spelling": "मेवाड़",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं मेवार की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/20_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "मेवाड़",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं मेवार की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/20_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "dhol",
+    "what": "drum",
+    "status": "listen_back",
+    "best": {
+      "spelling": "ढोल",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं ढोल की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/21_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "ढोल",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं ढोल की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/21_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "mehendi",
+    "what": "henna",
+    "status": "listen_back",
+    "best": {
+      "spelling": "मेहंदी",
+      "score": 85.7,
+      "heard": "अच्छा, तो अब हम चलते हैं महंदी की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/22_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "मेहंदी",
+        "score": 85.7,
+        "heard": "अच्छा, तो अब हम चलते हैं महंदी की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/22_0.wav"
+      }
+    ]
+  },
+  {
+    "name": "Vaswani",
+    "what": "founding family",
+    "status": "listen_back",
+    "best": {
+      "spelling": "वासवानी",
+      "score": 100.0,
+      "heard": "अच्छा, तो अब हम चलते हैं वासवानी की तरफ।",
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/23_0.wav"
+    },
+    "tries": [
+      {
+        "spelling": "वासवानी",
+        "score": 100.0,
+        "heard": "अच्छा, तो अब हम चलते हैं वासवानी की तरफ।",
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/name_check/chokhi-dhani/hing/23_0.wav"
+      }
+    ]
+  }
+]

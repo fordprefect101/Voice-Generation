@@ -8,15 +8,15 @@ Started 2026-11-11.
 | Phase | State | Notes |
 |---|---|---|
 | 1 Listen-back | done | trial passed, see Scores |
-| 2 Hinglish voice test | in progress | audition, refs, Fish smoke test, Round A done; Round B running; Round C episodes queued |
+| 2 Hinglish voice test | waiting on Parth (H1+H3) | Rounds A, B, C done; review pages built; ADR-002 drafted |
 | 4 Research | in progress | Chokhi Dhani + Amber Fort fact sheets and names done in-session; golden set chosen; research.py written, blocked on API key |
 | 5 Writer | in progress | angle/writer/critic code written (blocked on key); Hinglish Chokhi Dhani script written in-session, passes hard checks |
 | 6 Script evals | in progress | hard checks + judge + calibration code; 12 calibration scripts + H4 rating page built |
-| 7 Names | in progress | pronunciations split per language; run_name_check.py written |
-| 8 Delivery | not started | |
-| 3 English on Mac | not started | |
-| 9 Spanish | not started | |
-| 10 Batch | in progress | run_episode.py (all stages, skip/resume) written |
+| 7 Names | in progress | per-language lists; Chokhi Dhani Hinglish 23/23 names pass (Maya Abhay); English 'dhol' fails on Fish |
+| 8 Delivery | in progress | delivery_metrics.py + drift; tag effect measured (step 8.2); limits wait for ratings |
+| 3 English on Mac | waiting on Parth (H5) | Fish and Maya English episodes made on the Mac |
+| 9 Spanish | waiting on Parth | style + 12 lines + names; 3 male / 5 female Fish-designed voices to pick |
+| 10 Batch | in progress | run_episode (with cost.json), run_batch, run_regression, README written |
 
 ## Incidents
 
@@ -100,11 +100,44 @@ Started 2026-11-11.
   script (bookish translated Hindi). Parth's ears decide at H1.
 - Round B took one setup per engine (A1, A4), since listen-back could not separate them.
 
+### Round B (written form, tags; lines 1,4,6,12 / 1,5,8,11)
+Scored against one common reference (the mixed text), since each form's own spelling biases the tool:
+| | mixed | roman | devanagari |
+|---|---|---|---|
+| Maya (A1/B1/B2) | 0.942 | 0.898 | 0.904 |
+| Fish (A4/B4/B5) | 0.903 | 0.886 | 0.915 |
+- Tags are not read aloud. Clarity slightly lower with tags (Maya 0.953 -> 0.925, Fish 0.947 -> 0.915), one take each.
+- Delivery (step 8.2): Maya tags change delivery measurably ([excited] pitch movement 0.66 -> 0.90;
+  [whispers] pitch range 10.9 -> 7.7 st, slower). Fish effect smaller except the chuckle line.
+
+### Round C: full episodes (same Hinglish script; English = existing Fish-directed script)
+| Run | Turns passed | Clarity | Tries | Generation | Length |
+|---|---|---|---|---|---|
+| Hinglish, Maya A1 | 34/34 | 0.943 | 1.03 | 6 min | 4.4 min |
+| Hinglish, Fish A4 | 34/34 | 0.932 | 1.18 | 54 min | 4.2 min |
+| English, Fish on Mac | 43/44 | 0.996 | 1.07 | 60 min | 3.8 min |
+| English, Maya Siddhant+Vaidehi | 44/44 | 0.994 | 1.05 | 6 min | 4.3 min |
+- English Fish turn 8: "dhol" (respelled "dhohl") heard as "dull" on all 3 tries. Maya passed it.
+- Listen-back false fail found and fixed: "hundred percent" vs Whisper "100%". "%" now folds to
+  "percent". Trial re-run: unchanged (separated, 20/20 names). All episode reports re-scored.
+- The only rented-machine English audio in the repo is a 45 s sample (episode.wav, Aug 2026); no full
+  rented-machine episode exists to compare against. It is on the review page as "English episode Z".
+
+### Spanish voices (step 9.3)
+- Fish invents a voice per seed with no reference. Female line: 5/6 female-pitched. Male line: 1/6
+  male-pitched on the first pass; after adding "encantado" and a "[a warm adult male voice]" tag, 2/8 more.
+  Candidates for Parth: male seeds 103, 200, 206; female 101-105. All clarity >= 0.94.
+
+### Name check (Phase 7)
+- Chokhi Dhani Hinglish, Maya Abhay: 23/23 names pass listen-back on the first spelling.
+
 ## Spend estimate (OpenAI)
 
 USD 0.00
 
 ## Open questions for Parth
+
+0. The listening session: output/blind/review/index.html (links to the clip page and script page).
 
 1. The OpenAI key in `.env` is rejected (401 "Incorrect API key"). Code that calls an LLM
    (research.py, writer, judge) cannot run automatically until a working key is added. Until then

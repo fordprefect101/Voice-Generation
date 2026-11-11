@@ -150,6 +150,7 @@ _FOLD_RULES: list[tuple[str, str]] = [
 def fold(text: str) -> str:
     """Comparison key: tags removed, Devanagari transliterated, spelling folded."""
     t = strip_tags(text)
+    t = t.replace("%", " percent ").replace("&", " and ")
     t = devanagari_to_latin(t)
     t = unicodedata.normalize("NFKD", t)
     t = "".join(c for c in t if not unicodedata.combining(c))

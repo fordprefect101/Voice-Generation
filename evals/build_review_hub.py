@@ -26,6 +26,8 @@ EPISODES = {
     "en": ["2026-11-11-en-fish-mac", "2026-11-11-en-maya-mac"],
 }
 LANG_NAME = {"hing": "Hinglish", "en": "English"}
+# Extra audio that is not a run folder: the 45-second English sample made on the rented machine (Aug 2026).
+EXTRA = {"en": [("rented-machine-sample", "episode.wav")]}
 
 
 def build(seed: int = 5) -> Path:
@@ -34,14 +36,14 @@ def build(seed: int = 5) -> Path:
     (out / "audio").mkdir(parents=True, exist_ok=True)
     key, eps = {}, []
     for lang, runs in EPISODES.items():
-        runs = runs[:]
-        rng.shuffle(runs)
-        for n, run in enumerate(runs):
-            mp3 = ROOT / "places" / "chokhi-dhani" / "runs" / run / "episode.mp3"
+        items = [(r, ROOT / "places" / "chokhi-dhani" / "runs" / r / "episode.mp3") for r in runs]
+        items += [(name, ROOT / path) for name, path in EXTRA.get(lang, [])]
+        rng.shuffle(items)
+        for n, (run, mp3) in enumerate(items):
             if not mp3.exists():
                 continue
-            label = f"{LANG_NAME[lang]} episode {'XY'[n]}"
-            fname = f"{lang}_{'XY'[n]}.mp3"
+            label = f"{LANG_NAME[lang]} episode {'XYZ'[n]}"
+            fname = f"{lang}_{'XYZ'[n]}{mp3.suffix}"
             shutil.copy(mp3, out / "audio" / fname)
             key[label] = run
             eps.append({"label": label, "file": f"audio/{fname}", "lang": lang})
@@ -79,7 +81,7 @@ button {{ font:inherit; padding:8px 16px; border-radius:8px; border:0; backgroun
 <div class="card">Open <a href="../h4_scripts/index.html">the script page</a>. Read 12 short pieces and rate them. Press its own <b>Save ratings</b> button.</div>
 
 <h2>3. Full episodes (about 20 minutes)</h2>
-<p class="muted">The same Chokhi Dhani episode made by different voice setups. You are not told which is which.</p>
+<p class="muted">The same Chokhi Dhani episode made by different voice setups. You are not told which is which. One English item is only a 45-second sample.</p>
 <div id="eps"></div>
 
 <h2>4. Spanish host voices (5 minutes)</h2>

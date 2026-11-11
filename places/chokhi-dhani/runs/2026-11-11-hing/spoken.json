@@ -1,0 +1,295 @@
+{
+  "place": "chokhi-dhani",
+  "lang": "hing",
+  "angle": {
+    "title": "What here is staged, and what is real",
+    "hook": "F expected an old dusty village; M reveals it isn't real",
+    "surprise": "kb-04: the staged Kalbelia dance largely took shape in the 1980s",
+    "close": "manuhar is the real thing; next episode asks the same question"
+  },
+  "written_by": "in-session (OpenAI key rejected)",
+  "turns": [
+    {
+      "host": "F",
+      "text": "Honestly बताऊँ? जब तुमने कहा \"चलो गाँव चलते हैं\", मुझे लगा था कोई पुराना, धूल वाला village होगा। पर यहाँ तो lights हैं, music है, camel है… ये जगह actually है क्या?",
+      "facts": [],
+      "pause_after_ms": 520,
+      "spoken": "Honestly बताऊँ? जब तुमने कहा \"चलो गाँव चलते हैं\", मुझे लगा था कोई पुराना, धूल वाला village होगा। पर यहाँ तो lights हैं, music है, camel है… ये जगह actually है क्या?"
+    },
+    {
+      "host": "M",
+      "text": "यही तो मज़ा है। ये है चोखी ढाणी, जयपुर के बाहर टोंक रोड पर। और एक secret बताऊँ? ये गाँव असली नहीं है।",
+      "facts": [
+        "cd-01",
+        "cd-03"
+      ],
+      "pause_after_ms": 400,
+      "spoken": "यही तो मज़ा है। ये है चोखी ढाणी, जयपुर के बाहर टोंक रोड पर। और एक secret बताऊँ? ये गाँव असली नहीं है।"
+    },
+    {
+      "host": "F",
+      "text": "Wait, असली नहीं है? मतलब fake? पर ये मिट्टी की walls, ये झोपड़ियाँ… सब इतना real लग रहा है।",
+      "facts": [],
+      "pause_after_ms": 420,
+      "spoken": "Wait, असली नहीं है? मतलब fake? पर ये मिट्टी की walls, ये झोपड़ियाँ… सब इतना real लग रहा है।"
+    },
+    {
+      "host": "M",
+      "text": "Fake नहीं, recreate किया हुआ। ये around nineteen ninety में बना था। Idea simple था: शहर के लोग शाम को आएँ और कुछ घंटे village life feel करें।",
+      "facts": [
+        "cd-02",
+        "cd-03"
+      ],
+      "pause_after_ms": 480,
+      "spoken": "Fake नहीं, recreate किया हुआ। ये around nineteen ninety में बना था। Idea simple था: शहर के लोग शाम को आएँ और कुछ घंटे village life feel करें।"
+    },
+    {
+      "host": "F",
+      "text": "Nineteen ninety! मतलब ये गाँव मेरे cousins से भी छोटा है। Okay, तो फिर यहाँ असली क्या है?",
+      "facts": [
+        "cd-02"
+      ],
+      "pause_after_ms": 520,
+      "spoken": "Nineteen ninety! मतलब ये गाँव मेरे cousins से भी छोटा है। Okay, तो फिर यहाँ असली क्या है?"
+    },
+    {
+      "host": "M",
+      "text": "Perfect question. यही आज का mission है। सुनो ज़रा… वो ढोल सुनाई दे रहा है? चलो, उधर चलते हैं।",
+      "facts": [],
+      "pause_after_ms": 420,
+      "spoken": "Perfect question. यही आज का mission है। सुनो ज़रा… वो ढोल सुनाई दे रहा है? चलो, उधर चलते हैं।"
+    },
+    {
+      "host": "F",
+      "text": "वो black कपड़ों में dancers… वो body को ऐसे मोड़ कैसे रही हैं? ऐसा लग रहा है जैसे कोई साँप move कर रहा हो।",
+      "facts": [],
+      "pause_after_ms": 420,
+      "spoken": "वो black कपड़ों में dancers… वो body को ऐसे मोड़ कैसे रही हैं? ऐसा लग रहा है जैसे कोई साँप move कर रहा हो।"
+    },
+    {
+      "host": "M",
+      "text": "बिल्कुल सही पकड़ा। ये कालबेलिया dance है। कालबेलिया लोग पहले एक जगह से दूसरी जगह घूमते रहते थे, और उनका काम था साँप पकड़ना।",
+      "facts": [
+        "kb-02"
+      ],
+      "pause_after_ms": 480,
+      "spoken": "बिल्कुल सही पकड़ा। ये कालबेलिया dance है। कालबेलिया लोग पहले एक जगह से दूसरी जगह घूमते रहते थे, और उनका काम था साँप पकड़ना।"
+    },
+    {
+      "host": "F",
+      "text": "Seriously? साँप पकड़ना? फिर पैसे कैसे कमाते थे, साँप दिखाकर?",
+      "facts": [],
+      "pause_after_ms": 520,
+      "spoken": "Seriously? साँप पकड़ना? फिर पैसे कैसे कमाते थे, साँप दिखाकर?"
+    },
+    {
+      "host": "M",
+      "text": "साँप का ज़हर और जड़ी-बूटियाँ बेचकर भी। और ये लोग अपनी शुरुआत एक नाथ गुरु, कानीपाव से जोड़ते हैं, जिन्होंने उन्हें साँपों पर power दी थी।",
+      "facts": [
+        "kb-02",
+        "kb-03"
+      ],
+      "pause_after_ms": 400,
+      "spoken": "साँप का ज़हर और जड़ी-बूटियाँ बेचकर भी। और ये लोग अपनी शुरुआत एक नाथ गुरु, कानीपाव से जोड़ते हैं, जिन्होंने उन्हें साँपों पर power दी थी।"
+    },
+    {
+      "host": "F",
+      "text": "और मैंने कहीं पढ़ा था ना, UNESCO ने इसे list किया है?",
+      "facts": [
+        "kb-01"
+      ],
+      "pause_after_ms": 520,
+      "spoken": "और मैंने कहीं पढ़ा था ना, UNESCO ने इसे list किया है?"
+    },
+    {
+      "host": "M",
+      "text": "हाँ, twenty ten में, अपनी heritage list में। पर यहीं twist है। एक researcher का कहना है कि आज वाला stage version ज़्यादातर nineteen eighties में बना, जब साँप पकड़ने पर रोक लग गई।",
+      "facts": [
+        "kb-01",
+        "kb-04"
+      ],
+      "pause_after_ms": 480,
+      "spoken": "हाँ, twenty ten में, अपनी heritage list में। पर यहीं twist है। एक researcher का कहना है कि आज वाला stage version ज़्यादातर nineteen eighties में बना, जब साँप पकड़ने पर रोक लग गई।"
+    },
+    {
+      "host": "F",
+      "text": "रुको… मतलब dance भी इस गाँव की तरह नया है? मेरा पूरा theory ही confuse हो गया।",
+      "facts": [],
+      "pause_after_ms": 420,
+      "spoken": "रुको… मतलब dance भी इस गाँव की तरह नया है? मेरा पूरा theory ही confuse हो गया।"
+    },
+    {
+      "host": "M",
+      "text": "पर सोचो ज़रा। जब साँप वाला काम छिन गया, तो इन लोगों ने अपनी पहचान को ही dance बना दिया। वो part पूरी तरह असली है।",
+      "facts": [
+        "kb-04"
+      ],
+      "pause_after_ms": 400,
+      "spoken": "पर सोचो ज़रा। जब साँप वाला काम छिन गया, तो इन लोगों ने अपनी पहचान को ही dance बना दिया। वो part पूरी तरह असली है।"
+    },
+    {
+      "host": "F",
+      "text": "Okay, ये सुनकर तो goosebumps आ गए। और वो दूसरी side पर red घाघरे वाली ladies?",
+      "facts": [],
+      "pause_after_ms": 520,
+      "spoken": "Okay, ये सुनकर तो goosebumps आ गए। और वो दूसरी side पर red घाघरे वाली ladies?"
+    },
+    {
+      "host": "M",
+      "text": "वो घूमर है। नाम ही \"घूमना\" से आया है। देखो, जैसे ही वो spin करती हैं, घाघरा पूरा खुल जाता है।",
+      "facts": [
+        "gh-01"
+      ],
+      "pause_after_ms": 480,
+      "spoken": "वो घूमर है। नाम ही \"घूमना\" से आया है। देखो, जैसे ही वो spin करती हैं, घाघरा पूरा खुल जाता है।"
+    },
+    {
+      "host": "F",
+      "text": "बिल्कुल रंगों का एक पहिया! मुझे भी एक बार ऐसे घूमना है। बस बाद में चक्कर ना आए।",
+      "facts": [
+        "gh-01"
+      ],
+      "pause_after_ms": 360,
+      "spoken": "बिल्कुल रंगों का एक पहिया! मुझे भी एक बार ऐसे घूमना है। बस बाद में चक्कर ना आए।"
+    },
+    {
+      "host": "M",
+      "text": "पहले कठपुतली देख लो, फिर spin करना। उधर छोटे से stage पर show शुरू होने वाला है।",
+      "facts": [],
+      "pause_after_ms": 400,
+      "spoken": "पहले कठपुतली देख लो, फिर spin करना। उधर छोटे से stage पर show शुरू होने वाला है।"
+    },
+    {
+      "host": "F",
+      "text": "Puppets! बचपन के बाद पहली बार देख रही हूँ। और कठपुतली का मतलब तो लकड़ी की गुड़िया है ना?",
+      "facts": [
+        "kp-03"
+      ],
+      "pause_after_ms": 520,
+      "spoken": "Puppets! बचपन के बाद पहली बार देख रही हूँ। और कठपुतली का मतलब तो लकड़ी की गुड़िया है ना?"
+    },
+    {
+      "host": "M",
+      "text": "Exactly. और इन्हें चलाते हैं भाट community के लोग। पहले ये अपने patrons की पूरी family history भी याद रखते थे।",
+      "facts": [
+        "kp-01"
+      ],
+      "pause_after_ms": 480,
+      "spoken": "Exactly. और इन्हें चलाते हैं भाट community के लोग। पहले ये अपने patrons की पूरी family history भी याद रखते थे।"
+    },
+    {
+      "host": "F",
+      "text": "Interesting. और story क्या है? कोई राजा-रानी वाली?",
+      "facts": [],
+      "pause_after_ms": 520,
+      "spoken": "Interesting. और story क्या है? कोई राजा-रानी वाली?"
+    },
+    {
+      "host": "M",
+      "text": "सबसे famous story है अमर सिंह राठौड़ की, जो सत्रहवीं सदी में शाहजहाँ के दरबार में थे। पहले ये पूरा show करीब तीन घंटे चलता था।",
+      "facts": [
+        "kp-02"
+      ],
+      "pause_after_ms": 400,
+      "spoken": "सबसे famous story है अमर सिंह राठौड़ की, जो सत्रहवीं सदी में शाहजहाँ के दरबार में थे। पहले ये पूरा show करीब तीन घंटे चलता था।"
+    },
+    {
+      "host": "F",
+      "text": "तीन घंटे! आजकल लोग तीन minute की reel पूरी नहीं देखते। अच्छा, अब असली test… खाना?",
+      "facts": [],
+      "pause_after_ms": 520,
+      "spoken": "तीन घंटे! आजकल लोग तीन minute की reel पूरी नहीं देखते। अच्छा, अब असली test… खाना?"
+    },
+    {
+      "host": "M",
+      "text": "Finally, हाँ। यहाँ नीचे बैठकर पत्तल में खाते हैं। और ये देखो… दाल बाटी चूरमा।",
+      "facts": [
+        "cd-13",
+        "fd-01"
+      ],
+      "pause_after_ms": 420,
+      "spoken": "Finally, हाँ। यहाँ नीचे बैठकर पत्तल में खाते हैं। और ये देखो… दाल बाटी चूरमा।"
+    },
+    {
+      "host": "F",
+      "text": "ये बाटी तो एक round सी ball है। और ये लोग इसे सीधा घी में डुबो रहे हैं? Diet आज officially छुट्टी पर है।",
+      "facts": [
+        "fd-01"
+      ],
+      "pause_after_ms": 360,
+      "spoken": "ये बाटी तो एक round सी ball है। और ये लोग इसे सीधा घी में डुबो रहे हैं? Diet आज officially छुट्टी पर है।"
+    },
+    {
+      "host": "M",
+      "text": "हाँ, गेहूँ की bake की हुई बाटी, घी में। साथ में दाल, और वो मीठा चूरमा। और बाटी रेगिस्तान के लिए perfect है, ना ज़्यादा पानी चाहिए, और कई दिन चल जाती है।",
+      "facts": [
+        "fd-01",
+        "fd-03"
+      ],
+      "pause_after_ms": 400,
+      "spoken": "हाँ, गेहूँ की bake की हुई बाटी, घी में। साथ में दाल, और वो मीठा चूरमा। और बाटी रेगिस्तान के लिए perfect है, ना ज़्यादा पानी चाहिए, और कई दिन चल जाती है।"
+    },
+    {
+      "host": "F",
+      "text": "Smart! और ये yellow gravy वाली dish? Basically कोई curry?",
+      "facts": [],
+      "pause_after_ms": 520,
+      "spoken": "Smart! और ये yellow gravy वाली dish? Basically कोई curry?"
+    },
+    {
+      "host": "M",
+      "text": "गट्टे की सब्ज़ी। बेसन के गट्टे, दही की gravy में। ये भी desert वाली dish है, fresh सब्ज़ी की ज़रूरत ही नहीं।",
+      "facts": [
+        "fd-04"
+      ],
+      "pause_after_ms": 480,
+      "spoken": "गट्टे की सब्ज़ी। बेसन के गट्टे, दही की gravy में। ये भी desert वाली dish है, fresh सब्ज़ी की ज़रूरत ही नहीं।"
+    },
+    {
+      "host": "F",
+      "text": "अरे! मैंने मना किया था, फिर भी उन्होंने एक और बाटी रख दी! ये क्या system है?",
+      "facts": [],
+      "pause_after_ms": 520,
+      "spoken": "अरे! मैंने मना किया था, फिर भी उन्होंने एक और बाटी रख दी! ये क्या system है?"
+    },
+    {
+      "host": "M",
+      "text": "यही है मनुहार। मारवाड़ी में \"मनवार\" का मतलब है request करना। यहाँ मेहमान को प्यार से, ज़िद करके खिलाते हैं।",
+      "facts": [
+        "fd-05"
+      ],
+      "pause_after_ms": 400,
+      "spoken": "यही है मनुहार। मारवाड़ी में \"मनवार\" का मतलब है request करना। यहाँ मेहमान को प्यार से, ज़िद करके खिलाते हैं।"
+    },
+    {
+      "host": "F",
+      "text": "तो आज का answer मिल गया। गाँव नया है, stage वाला dance भी नया है… पर ये मनुहार?",
+      "facts": [],
+      "pause_after_ms": 520,
+      "spoken": "तो आज का answer मिल गया। गाँव नया है, stage वाला dance भी नया है… पर ये मनुहार?"
+    },
+    {
+      "host": "M",
+      "text": "वो hundred percent असली है। और शायद इसीलिए लोग यहाँ बार-बार लौटते हैं।",
+      "facts": [
+        "fd-05"
+      ],
+      "pause_after_ms": 480,
+      "spoken": "वो hundred percent असली है। और शायद इसीलिए लोग यहाँ बार-बार लौटते हैं।"
+    },
+    {
+      "host": "F",
+      "text": "Next time हम कहाँ चल रहे हैं? और please पहले से बता देना, वो जगह असली है या नहीं।",
+      "facts": [],
+      "pause_after_ms": 360,
+      "spoken": "Next time हम कहाँ चल रहे हैं? और please पहले से बता देना, वो जगह असली है या नहीं।"
+    },
+    {
+      "host": "M",
+      "text": "Deal. अगली बार भी यही सवाल पूछेंगे: इसमें असली क्या है? तब तक… एक और बाटी?",
+      "facts": [],
+      "pause_after_ms": 600,
+      "spoken": "Deal. अगली बार भी यही सवाल पूछेंगे: इसमें असली क्या है? तब तक… एक और बाटी?"
+    }
+  ]
+}

@@ -280,37 +280,42 @@ def make_refs(male: str, female: str, takes: int = 4) -> None:
 
 DESIGN_LINES = {
     "es": {
-        "male": "[excited] ¡Llegamos! Mira esto, ¿eh? Te cuento un secreto: este pueblo no es tan antiguo como parece. "
-                "Ven, vamos despacio, que no hay prisa.",
+        "male": "[a warm adult male voice, excited] ¡Llegamos! Yo estoy encantado, ¿eh? Te cuento un secreto: este pueblo "
+                "no es tan antiguo como parece. Ven, vamos despacio, que no hay prisa.",
         "female": "[curious] Espera, espera… ¿en serio no es antiguo? Porque todo aquí parece de hace siglos. "
                   "Ay, bueno, cuéntame del baile, que de verdad quiero saber.",
     },
 }
 
 
-def design(lang: str, tries: int = 6) -> None:
+def design(lang: str, tries: int = 6, hosts: list[str] | None = None, first_seed: int = 100) -> None:
     """Phase 9.3: Fish invents voices (no reference). Keep clear tries with the right pitch
     range per host; Parth picks one male and one female by ear."""
     from evals.delivery_metrics import measure
     from evals.text_normalize import strip_tags
     engine = get_engine("fish_mlx")
     out = ROOT / "voices" / "refs" / lang / "candidates"
-    rows = []
+    design_file = out / "design.json"
+    rows = json.loads(design_file.read_text(encoding="utf-8")) if design_file.exists() else []
     for host, text in DESIGN_LINES[lang].items():
-        for seed in range(tries):
-            wav = out / f"fish_{host}_try{seed:02d}.wav"
+        if hosts and host not in hosts:
+            continue
+        for k in range(tries):
+            seed = first_seed + k
+            wav = out / f"fish_{host}_seed{seed}.wav"
             if not wav.exists():
-                engine.write(engine.synthesize(text, Voice(), lang=lang, seed=100 + seed), wav)
+                engine.write(engine.synthesize(text, Voice(), lang=lang, seed=seed), wav)
             r = score_clip(wav, text, language=lang)
             m = measure(wav)
             f0 = m.get("mean_f0") or 0
             gender_ok = (f0 < 165) if host == "male" else (f0 > 165)
-            rows.append({"host": host, "seed": 100 + seed, "clip": str(wav.relative_to(ROOT)), "clarity": r["clarity"],
+            rows = [r for r in rows if not (r["host"] == host and r["seed"] == seed)]
+            rows.append({"host": host, "seed": seed, "clip": str(wav.relative_to(ROOT)), "clarity": r["clarity"],
                          "passed": r["passed"], "mean_f0": f0, "pitch_ok_for_host": gender_ok,
                          "pitch_range_st": m["pitch_range_st"], "spoken_text": strip_tags(text)})
-            print(f"  {host} seed {100 + seed}: clarity={r['clarity']:.2f} f0={f0} ok={gender_ok}", flush=True)
+            print(f"  {host} seed {seed}: clarity={r['clarity']:.2f} f0={f0} ok={gender_ok}", flush=True)
     engine.unload()
-    (out / "design.json").write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    design_file.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def main() -> None:
@@ -319,6 +324,8 @@ def main() -> None:
     dz = sub.add_parser("design")
     dz.add_argument("--lang", default="es")
     dz.add_argument("--tries", type=int, default=6)
+    dz.add_argument("--hosts", default="", help="comma list: male,female")
+    dz.add_argument("--first-seed", type=int, default=100)
     rf = sub.add_parser("refs")
     rf.add_argument("--male", required=True)
     rf.add_argument("--female", required=True)
@@ -331,7 +338,7 @@ def main() -> None:
     r.add_argument("--only", default="")
     args = ap.parse_args()
     if args.mode == "design":
-        design(args.lang, args.tries)
+        design(args.lang, args.tries, [h for h in args.hosts.split(",") if h] or None, args.first_seed)
     elif args.mode == "refs":
         make_refs(args.male, args.female)
     elif args.mode == "audition":

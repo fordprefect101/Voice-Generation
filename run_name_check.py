@@ -55,12 +55,13 @@ def main() -> None:
     ap.add_argument("place")
     ap.add_argument("--lang", default="hing", choices=list(CARRIER))
     ap.add_argument("--engine", default=None, help="default: from config/languages/<lang>.yaml")
+    ap.add_argument("--voice", default=None, help="built-in voice name (overrides the language config)")
     args = ap.parse_args()
 
     cfg_path = ROOT / "config" / "languages" / f"{args.lang}.yaml"
     cfg = yaml.safe_load(cfg_path.read_text(encoding="utf-8")) if cfg_path.exists() else {}
     engine_name = args.engine or cfg.get("engine", "maya_mlx")
-    voice_spec = (cfg.get("voices") or {}).get("M") or {"builtin": "Ritvik"}
+    voice_spec = {"builtin": args.voice} if args.voice else ((cfg.get("voices") or {}).get("M") or {"builtin": "Abhay"})
     engine = get_engine(engine_name, cfg.get("model"))
     voice = voice_from(voice_spec)
     tts_lang = cfg.get("tts_lang", "hi" if args.lang == "hing" else args.lang)
