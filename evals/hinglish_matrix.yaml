@@ -1,0 +1,78 @@
+# Hinglish bake-off setups (PLAN.md Phase 2). Used by run_bakeoff.py.
+
+# Step 2.3: Maya built-in voices listed on the model card as Hindi-capable.
+audition:
+  maya_mlx:
+    M: [Ritvik, Abhay, Shaunak, Akshat, Sreekar, Anirban, Nakul, Vasant, Siddhant, Satvik]
+    F: [Ishwari, Vrinda, Nivedita, Tanushree, Ahana, Vaidehi, Malini, Charvi, Jahnavi]
+
+rounds:
+  # Round A: which engine and which reference clips. Mixed form, no tags.
+  # Built-in pairs from the audition (step 2.3): output/bakeoff/audition/maya_mlx/summary.md.
+  # Third shortlisted pair (Siddhant + Nivedita) is heard via audition clips on the H1 page.
+  A:
+    form: mixed
+    tags: false
+    setups:
+      A1:
+        label: Maya on Mac, Abhay + Vrinda (top clarity in audition)
+        engine: maya_mlx
+        voices: {M: {builtin: Abhay}, F: {builtin: Vrinda}}
+      A2:
+        label: Maya on Mac, Shaunak + Tanushree (second in audition)
+        engine: maya_mlx
+        voices: {M: {builtin: Shaunak}, F: {builtin: Tanushree}}
+      A3:
+        label: Fish on Mac, current Hindi reference clips (IndicF5, Marathi/Punjabi seeds)
+        engine: fish_mlx
+        voices:
+          M: {ref_audio: voices/refs/hi/male_ref.wav, ref_text_file: voices/refs/hi/ref_texts.json, ref_text_key: male}
+          F: {ref_audio: voices/refs/hi/female_ref.wav, ref_text_file: voices/refs/hi/ref_texts.json, ref_text_key: female}
+      A4:
+        label: Fish on Mac, new Hindi-accented reference clips made by Maya
+        engine: fish_mlx
+        voices:
+          M: {ref_audio: voices/refs/hinglish/male_ref.wav, ref_text_file: voices/refs/hinglish/ref_texts.json, ref_text_key: male}
+          F: {ref_audio: voices/refs/hinglish/female_ref.wav, ref_text_file: voices/refs/hinglish/ref_texts.json, ref_text_key: female}
+
+  # Phase 3: English on the Mac. The existing Fish-directed Chokhi Dhani episode.
+  E:
+    form: mixed
+    tags: true
+    setups:
+      E1:
+        label: Fish on Mac, current English reference clips
+        engine: fish_mlx
+        lang: en
+        voices:
+          M: {ref_audio: voices/refs/male_ref.wav, ref_text_file: voices/refs/ref_texts.json, ref_text_key: male}
+          F: {ref_audio: voices/refs/female_ref.wav, ref_text_file: voices/refs/ref_texts.json, ref_text_key: female}
+      E2:
+        label: Maya on Mac, Siddhant + Vaidehi (12-language voices), English
+        engine: maya_mlx
+        lang: en
+        voices: {M: {builtin: Siddhant}, F: {builtin: Vaidehi}}
+
+  # Round B: written form and tags. Listen-back could not separate Round A setups
+  # (all 12/12, clarity 0.945-0.959), so one per engine is taken: A1 (Maya) and A4 (Fish).
+  # Forms on the four lines with the most English; tags on four lines with a clear mood.
+  B:
+    form: mixed
+    tags: false
+    setups:
+      B1: {label: "A1 Maya, roman form", engine: maya_mlx, form: roman, lines: [1, 4, 6, 12],
+           voices: {M: {builtin: Abhay}, F: {builtin: Vrinda}}}
+      B2: {label: "A1 Maya, devanagari form", engine: maya_mlx, form: devanagari, lines: [1, 4, 6, 12],
+           voices: {M: {builtin: Abhay}, F: {builtin: Vrinda}}}
+      B3: {label: "A1 Maya, mixed form + tags", engine: maya_mlx, tags: true, lines: [1, 5, 8, 11],
+           voices: {M: {builtin: Abhay}, F: {builtin: Vrinda}}}
+      B4:
+        label: "A4 Fish, roman form"
+        engine: fish_mlx
+        form: roman
+        lines: [1, 4, 6, 12]
+        voices: &a4
+          M: {ref_audio: voices/refs/hinglish/male_ref.wav, ref_text_file: voices/refs/hinglish/ref_texts.json, ref_text_key: male}
+          F: {ref_audio: voices/refs/hinglish/female_ref.wav, ref_text_file: voices/refs/hinglish/ref_texts.json, ref_text_key: female}
+      B5: {label: "A4 Fish, devanagari form", engine: fish_mlx, form: devanagari, lines: [1, 4, 6, 12], voices: *a4}
+      B6: {label: "A4 Fish, mixed form + tags", engine: fish_mlx, tags: true, lines: [1, 5, 8, 11], voices: *a4}

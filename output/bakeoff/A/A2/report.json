@@ -1,0 +1,635 @@
+{
+  "summary": {
+    "title": "A2: Maya on Mac, Shaunak + Tanushree (second in audition)",
+    "clips": 12,
+    "passed": 12,
+    "mean_clarity": 0.959,
+    "names_failed": [],
+    "mean_tries": 1.08,
+    "mean_x_realtime": 1.72,
+    "max_drift": 0.151,
+    "drifted": []
+  },
+  "rows": [
+    {
+      "clarity": 0.901,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "चोखी ढाणी",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/A/A2/line_01_M.wav",
+      "script": "अरे वाह, आ गए हम! ये है चोखी ढाणी। Actually ये कोई पुराना गाँव नहीं है, ये basically एक पूरा experience है।",
+      "transcript": "अरे वाह, आ गए हम, ये है चोखी ढानी, एक्चली ये कोई पुराना गाउ नहीं है, ये बेसिकली एक पूरा experience है।",
+      "audio": {
+        "duration_s": 7.68,
+        "rms": 0.1628,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.001,
+        "sec_per_word": 0.349,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 13.4,
+      "x_realtime": 1.74,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.901,
+          "passed": true,
+          "transcript": "अरे वाह, आ गए हम, ये है चोखी ढानी, एक्चली ये कोई पुराना गाउ नहीं है, ये बेसिकली एक पूरा experience है।",
+          "gen_s": 13.4
+        }
+      ],
+      "line_id": 1,
+      "host": "M",
+      "setup": "A2",
+      "delivery": {
+        "duration_s": 7.68,
+        "pitch_range_st": 15.19,
+        "pitch_move_st": 0.674,
+        "mean_f0": 133.0,
+        "loudness_range_db": 22.6,
+        "pause_share": 0.265,
+        "words_per_min": 171.9
+      },
+      "drift": 0.075
+    },
+    {
+      "clarity": 0.972,
+      "clarity_ok": true,
+      "names": [],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/A/A2/line_02_F.wav",
+      "script": "रुको रुको! तो ये सिर्फ़ tourist spot नहीं है? मुझे तो लगा था बस photo खिंचवाने की जगह होगी।",
+      "transcript": "रुको रुको, तो ये सिर्फ tourist spot नहीं है। मुझे तो लगा था बस photo खिचवाने की जगह होगी।",
+      "audio": {
+        "duration_s": 6.24,
+        "rms": 0.1964,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.001,
+        "sec_per_word": 0.328,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 10.6,
+      "x_realtime": 1.7,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.972,
+          "passed": true,
+          "transcript": "रुको रुको, तो ये सिर्फ tourist spot नहीं है। मुझे तो लगा था बस photo खिचवाने की जगह होगी।",
+          "gen_s": 10.6
+        }
+      ],
+      "line_id": 2,
+      "host": "F",
+      "setup": "A2",
+      "delivery": {
+        "duration_s": 6.24,
+        "pitch_range_st": 8.84,
+        "pitch_move_st": 0.622,
+        "mean_f0": 288.5,
+        "loudness_range_db": 22.01,
+        "pause_share": 0.242,
+        "words_per_min": 182.7
+      },
+      "drift": 0.151
+    },
+    {
+      "clarity": 0.975,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "चोखी ढाणी",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "जयपुर",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "टोंक रोड",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/A/A2/line_03_M.wav",
+      "script": "बिल्कुल नहीं। चोखी ढाणी का मतलब ही है \"अच्छा गाँव\", और ये जयपुर से करीब बीस किलोमीटर दूर, टोंक रोड पर है।",
+      "transcript": "बिलकुल नहीं, चोखी ढानी का मतलब ही है अच्छा गाउं। और ये जैपूर से करीब 20 किलोमीटर दूर, टोंक रोड पर है।",
+      "audio": {
+        "duration_s": 8.0,
+        "rms": 0.1619,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.001,
+        "sec_per_word": 0.364,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 13.4,
+      "x_realtime": 1.67,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.975,
+          "passed": true,
+          "transcript": "बिलकुल नहीं, चोखी ढानी का मतलब ही है अच्छा गाउं। और ये जैपूर से करीब 20 किलोमीटर दूर, टोंक रोड पर है।",
+          "gen_s": 13.4
+        }
+      ],
+      "line_id": 3,
+      "host": "M",
+      "setup": "A2",
+      "delivery": {
+        "duration_s": 8.0,
+        "pitch_range_st": 13.32,
+        "pitch_move_st": 0.708,
+        "mean_f0": 142.6,
+        "loudness_range_db": 20.76,
+        "pause_share": 0.277,
+        "words_per_min": 165.0
+      },
+      "drift": 0.05
+    },
+    {
+      "clarity": 0.958,
+      "clarity_ok": true,
+      "names": [],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/A/A2/line_04_F.wav",
+      "script": "अच्छा, और ये बना कब था? Nineteen ninety में? मतलब ये place मुझसे भी पुरानी है!",
+      "transcript": "अच्छा, और ये बना कब था, 1990 में, मतलब ये प्लेस मुझसे भी पुरानी है।",
+      "audio": {
+        "duration_s": 6.4,
+        "rms": 0.2133,
+        "clipped_fraction": 3e-05,
+        "tail_ratio": 0.002,
+        "sec_per_word": 0.4,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 10.9,
+      "x_realtime": 1.7,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.958,
+          "passed": true,
+          "transcript": "अच्छा, और ये बना कब था, 1990 में, मतलब ये प्लेस मुझसे भी पुरानी है।",
+          "gen_s": 10.9
+        }
+      ],
+      "line_id": 4,
+      "host": "F",
+      "setup": "A2",
+      "delivery": {
+        "duration_s": 6.4,
+        "pitch_range_st": 11.96,
+        "pitch_move_st": 0.78,
+        "mean_f0": 264.5,
+        "loudness_range_db": 19.25,
+        "pause_share": 0.275,
+        "words_per_min": 150.0
+      },
+      "drift": 0.085
+    },
+    {
+      "clarity": 0.972,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "ढोल",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "कालबेलिया",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "घूमर",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/A/A2/line_05_M.wav",
+      "script": "सुनो ज़रा… वो ढोल की आवाज़ आ रही है? वहाँ कालबेलिया dance चल रहा है, और उसके बाद घूमर होगा।",
+      "transcript": "सुनो जरा, वो ढोल की आवाज आ रही है, वहाँ काल बेलिया डैंस चल रहा है और उसके बाद घूमर होगा।",
+      "audio": {
+        "duration_s": 6.16,
+        "rms": 0.1743,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.001,
+        "sec_per_word": 0.308,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 11.2,
+      "x_realtime": 1.82,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.972,
+          "passed": true,
+          "transcript": "सुनो जरा, वो ढोल की आवाज आ रही है, वहाँ काल बेलिया डैंस चल रहा है और उसके बाद घूमर होगा।",
+          "gen_s": 11.2
+        }
+      ],
+      "line_id": 5,
+      "host": "M",
+      "setup": "A2",
+      "delivery": {
+        "duration_s": 6.16,
+        "pitch_range_st": 10.18,
+        "pitch_move_st": 0.596,
+        "mean_f0": 156.8,
+        "loudness_range_db": 18.49,
+        "pause_share": 0.163,
+        "words_per_min": 194.8
+      },
+      "drift": 0.084
+    },
+    {
+      "clarity": 0.909,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "कालबेलिया",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/A/A2/line_06_F.wav",
+      "script": "कालबेलिया! वही ना, जिसमें dancers बिल्कुल साँप की तरह move करती हैं? मुझे ये live देखना है, अभी!",
+      "transcript": "काल बेलिया, वही ना जिसमें डैंसर्स बिलकुल साप की तरह मूव करती हैं। मुझे ये लाइव देखना है अभी।",
+      "audio": {
+        "duration_s": 7.36,
+        "rms": 0.2094,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.002,
+        "sec_per_word": 0.409,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 1,
+      "gen_s": 13.4,
+      "x_realtime": 1.82,
+      "tries": 2,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.883,
+          "passed": false,
+          "transcript": "काल बेलिया, वही न, जिसमें इस डैंसर्स बिलकुल सांप की तरह मूव करती हैं। मुझे ये लाइव देखना है अभी।",
+          "gen_s": 12.8
+        },
+        {
+          "seed": 1,
+          "clarity": 0.909,
+          "passed": true,
+          "transcript": "काल बेलिया, वही ना जिसमें डैंसर्स बिलकुल साप की तरह मूव करती हैं। मुझे ये लाइव देखना है अभी।",
+          "gen_s": 13.4
+        }
+      ],
+      "line_id": 6,
+      "host": "F",
+      "setup": "A2",
+      "delivery": {
+        "duration_s": 7.36,
+        "pitch_range_st": 13.66,
+        "pitch_move_st": 0.627,
+        "mean_f0": 230.3,
+        "loudness_range_db": 21.58,
+        "pause_share": 0.198,
+        "words_per_min": 146.7
+      },
+      "drift": 0.144
+    },
+    {
+      "clarity": 0.951,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "दाल बाटी चूरमा",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "बाटी",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/A/A2/line_07_M.wav",
+      "script": "और खाने की बात करें, तो यहाँ का star है दाल बाटी चूरमा। बाटी को घी में डुबोकर serve करते हैं, और believe me, एक से काम नहीं चलेगा।",
+      "transcript": "और खाने की बात करें, तो यहां का star है दाल बाटी चूर्मा। बाटी को घी में डुबो कर सर्व करते हैं। और believe me, एक से काम नहीं चलेगा।",
+      "audio": {
+        "duration_s": 8.8,
+        "rms": 0.1666,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.001,
+        "sec_per_word": 0.303,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 15.4,
+      "x_realtime": 1.75,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.951,
+          "passed": true,
+          "transcript": "और खाने की बात करें, तो यहां का star है दाल बाटी चूर्मा। बाटी को घी में डुबो कर सर्व करते हैं। और believe me, एक से काम नहीं चलेगा।",
+          "gen_s": 15.4
+        }
+      ],
+      "line_id": 7,
+      "host": "M",
+      "setup": "A2",
+      "delivery": {
+        "duration_s": 8.8,
+        "pitch_range_st": 15.5,
+        "pitch_move_st": 0.736,
+        "mean_f0": 142.6,
+        "loudness_range_db": 22.3,
+        "pause_share": 0.187,
+        "words_per_min": 197.7
+      },
+      "drift": 0.066
+    },
+    {
+      "clarity": 0.981,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "गट्टे की सब्ज़ी",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/A/A2/line_08_F.wav",
+      "script": "मतलब diet आज छुट्टी पर है! और वो गट्टे की सब्ज़ी? सुना है वो भी must-try है।",
+      "transcript": "मतलब डायेट आज छुट्टी पर है, और वो गट्टे की सबजी, सुना है वो भी must try है।",
+      "audio": {
+        "duration_s": 5.76,
+        "rms": 0.1755,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.001,
+        "sec_per_word": 0.339,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 10.1,
+      "x_realtime": 1.76,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.981,
+          "passed": true,
+          "transcript": "मतलब डायेट आज छुट्टी पर है, और वो गट्टे की सबजी, सुना है वो भी must try है।",
+          "gen_s": 10.1
+        }
+      ],
+      "line_id": 8,
+      "host": "F",
+      "setup": "A2",
+      "delivery": {
+        "duration_s": 5.76,
+        "pitch_range_st": 12.9,
+        "pitch_move_st": 0.753,
+        "mean_f0": 249.7,
+        "loudness_range_db": 22.55,
+        "pause_share": 0.262,
+        "words_per_min": 177.1
+      },
+      "drift": 0.1
+    },
+    {
+      "clarity": 0.962,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "मनुहार",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/A/A2/line_09_M.wav",
+      "script": "है ना! और यहाँ एक चीज़ होती है, मनुहार। मतलब serve करने वाले तुम्हें प्यार से ज़बरदस्ती खिलाएँगे। मना करोगे, तो भी एक और रोटी आ जाएगी।",
+      "transcript": "है ना? और यहाँ एक चीज होती है, मनुहार. मतलब सर्फ करने वाले तुम्हें प्यार से जबरदस्ति खिलाएंगे. मना करोगे, तो भी एक और रोटी आ जाएगी.",
+      "audio": {
+        "duration_s": 9.12,
+        "rms": 0.1681,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.001,
+        "sec_per_word": 0.338,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 14.8,
+      "x_realtime": 1.62,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.962,
+          "passed": true,
+          "transcript": "है ना? और यहाँ एक चीज होती है, मनुहार. मतलब सर्फ करने वाले तुम्हें प्यार से जबरदस्ति खिलाएंगे. मना करोगे, तो भी एक और रोटी आ जाएगी.",
+          "gen_s": 14.8
+        }
+      ],
+      "line_id": 9,
+      "host": "M",
+      "setup": "A2",
+      "delivery": {
+        "duration_s": 9.12,
+        "pitch_range_st": 15.0,
+        "pitch_move_st": 0.646,
+        "mean_f0": 156.4,
+        "loudness_range_db": 23.54,
+        "pause_share": 0.224,
+        "words_per_min": 177.6
+      },
+      "drift": 0.038
+    },
+    {
+      "clarity": 1.0,
+      "clarity_ok": true,
+      "names": [],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/A/A2/line_10_F.wav",
+      "script": "ये तो बिल्कुल मेरी नानी के घर जैसा है। वहाँ भी \"बस एक और\" कभी एक पर नहीं रुकता।",
+      "transcript": "ये तो बिलकुल मेरी नानी के घर जैसा है, वहाँ भी बस एक और कभी एक पर नहीं रुखता।",
+      "audio": {
+        "duration_s": 6.56,
+        "rms": 0.1918,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.001,
+        "sec_per_word": 0.345,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 11.2,
+      "x_realtime": 1.7,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 1.0,
+          "passed": true,
+          "transcript": "ये तो बिलकुल मेरी नानी के घर जैसा है, वहाँ भी बस एक और कभी एक पर नहीं रुखता।",
+          "gen_s": 11.2
+        }
+      ],
+      "line_id": 10,
+      "host": "F",
+      "setup": "A2",
+      "delivery": {
+        "duration_s": 6.56,
+        "pitch_range_st": 9.6,
+        "pitch_move_st": 0.57,
+        "mean_f0": 219.9,
+        "loudness_range_db": 20.35,
+        "pause_share": 0.233,
+        "words_per_min": 173.8
+      },
+      "drift": 0.099
+    },
+    {
+      "clarity": 0.922,
+      "clarity_ok": true,
+      "names": [],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/A/A2/line_11_M.wav",
+      "script": "शाम होते ही पूरा गाँव सैकड़ों दीयों और लालटेन से जगमगा उठता है। उस time बस रुककर चारों तरफ़ देखना… सच में कुछ अलग ही feel आता है।",
+      "transcript": "शाम होते ही पूरा गाउं, सैकडों, दियों और लाल्टेन से जगमगा उठता है। उस टाइम बस रुक कर चारो तरफ देखना। सच में कुछ अलग ही फील आता है।",
+      "audio": {
+        "duration_s": 9.6,
+        "rms": 0.184,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.001,
+        "sec_per_word": 0.343,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 16.5,
+      "x_realtime": 1.71,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.922,
+          "passed": true,
+          "transcript": "शाम होते ही पूरा गाउं, सैकडों, दियों और लाल्टेन से जगमगा उठता है। उस टाइम बस रुक कर चारो तरफ देखना। सच में कुछ अलग ही फील आता है।",
+          "gen_s": 16.5
+        }
+      ],
+      "line_id": 11,
+      "host": "M",
+      "setup": "A2",
+      "delivery": {
+        "duration_s": 9.6,
+        "pitch_range_st": 10.48,
+        "pitch_move_st": 0.606,
+        "mean_f0": 135.4,
+        "loudness_range_db": 24.11,
+        "pause_share": 0.204,
+        "words_per_min": 175.0
+      },
+      "drift": 0.048
+    },
+    {
+      "clarity": 1.0,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "कठपुतली",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/A/A2/line_12_F.wav",
+      "script": "ठीक है, मैं convinced हूँ। पहले कठपुतली का show, फिर camel ride, और फिर सीधा खाना। चलो!",
+      "transcript": "ठीक है, मैं convinced हूँ। पहले कटपुतली का show, फिर camel ride और फिर सीधा खाना। चलो।",
+      "audio": {
+        "duration_s": 7.28,
+        "rms": 0.1572,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.001,
+        "sec_per_word": 0.428,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 12.5,
+      "x_realtime": 1.71,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 1.0,
+          "passed": true,
+          "transcript": "ठीक है, मैं convinced हूँ। पहले कटपुतली का show, फिर camel ride और फिर सीधा खाना। चलो।",
+          "gen_s": 12.5
+        }
+      ],
+      "line_id": 12,
+      "host": "F",
+      "setup": "A2",
+      "delivery": {
+        "duration_s": 7.28,
+        "pitch_range_st": 10.68,
+        "pitch_move_st": 0.642,
+        "mean_f0": 214.3,
+        "loudness_range_db": 23.74,
+        "pause_share": 0.291,
+        "words_per_min": 140.1
+      },
+      "drift": 0.085
+    }
+  ]
+}

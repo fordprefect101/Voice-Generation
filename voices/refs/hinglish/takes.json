@@ -1,0 +1,92 @@
+{
+  "male": {
+    "voice": "Abhay",
+    "best": {
+      "seed": 0,
+      "clip": "voices/refs/hinglish/candidates/Abhay_take00.wav",
+      "clarity": 0.972,
+      "passed": true,
+      "duration_s": 13.2,
+      "transcript": "अरे वाह, आ गय हम, ये है चोखी ढानी, पता है यहां की बेस्ट बात क्या है, शाम होते ही पूरा गाउं जगमगा उठता है, चलो, आराम से घूमते हैं, कोई हरी नहीं।"
+    },
+    "takes": [
+      {
+        "seed": 0,
+        "clip": "voices/refs/hinglish/candidates/Abhay_take00.wav",
+        "clarity": 0.972,
+        "passed": true,
+        "duration_s": 13.2,
+        "transcript": "अरे वाह, आ गय हम, ये है चोखी ढानी, पता है यहां की बेस्ट बात क्या है, शाम होते ही पूरा गाउं जगमगा उठता है, चलो, आराम से घूमते हैं, कोई हरी नहीं।"
+      },
+      {
+        "seed": 1,
+        "clip": "voices/refs/hinglish/candidates/Abhay_take01.wav",
+        "clarity": 0.972,
+        "passed": true,
+        "duration_s": 13.04,
+        "transcript": "अरे वाह, आ गए हम, ये है चोखी ढानी, पता है यहां की बेस्ट बात क्या है, शाम होते ही पूरा गाउं जगमगा उठता है, चलो आराम से घूमते हैं, कोई हरी नहीं।"
+      },
+      {
+        "seed": 2,
+        "clip": "voices/refs/hinglish/candidates/Abhay_take02.wav",
+        "clarity": 0.917,
+        "passed": true,
+        "duration_s": 12.72,
+        "transcript": "अरे वाह, आ गए हम, ये है चोखी ढानी, पता है यहां की बेस्ट बात क्या है, शाम होते ही पुरा गाउं जब मगा उठता है, चलो आराम से घूंगते हैं, कोई हरी नहीं।"
+      },
+      {
+        "seed": 3,
+        "clip": "voices/refs/hinglish/candidates/Abhay_take03.wav",
+        "clarity": 0.963,
+        "passed": true,
+        "duration_s": 13.04,
+        "transcript": "अरे वा, आ गय हम, ये है चोखी ढानी, पता है यहां की बेस्ट बात क्या है, शाम होते ही पूरा गाउं जगमगा उठता है, चलो अराम से घूमते हैं, कोई हरी नहीं।"
+      }
+    ]
+  },
+  "female": {
+    "voice": "Vrinda",
+    "best": {
+      "seed": 2,
+      "clip": "voices/refs/hinglish/candidates/Vrinda_take02.wav",
+      "clarity": 0.962,
+      "passed": true,
+      "duration_s": 11.12,
+      "transcript": "अरे, रुको रुको, ये तो सच में कमाल है, तो ये सिर्फ शो के लिए नहीं है? हम? ओके, अब काल बेलिया डान्स के बारे में बताओ ना, मुझे सच में जानना है।"
+    },
+    "takes": [
+      {
+        "seed": 0,
+        "clip": "voices/refs/hinglish/candidates/Vrinda_take00.wav",
+        "clarity": 0.885,
+        "passed": true,
+        "duration_s": 11.76,
+        "transcript": "अरे, रुको रुको, ये तो सच में कमाल है, तो ये सिर्फ शो के लिए नहीं है। अब काल बेलिया डैंस के बारे में बताओ न, मुझे सच में जानना है।"
+      },
+      {
+        "seed": 1,
+        "clip": "voices/refs/hinglish/candidates/Vrinda_take01.wav",
+        "clarity": 0.904,
+        "passed": true,
+        "duration_s": 13.84,
+        "transcript": "अरे, रुको रुको, ये तो सच में कमाल है, तो ये सिर्फ शो के लिए नहीं है। अब काल बेलिया डान्स के बारे में बताओ ना, मुझे सच में जानना है।"
+      },
+      {
+        "seed": 2,
+        "clip": "voices/refs/hinglish/candidates/Vrinda_take02.wav",
+        "clarity": 0.962,
+        "passed": true,
+        "duration_s": 11.12,
+        "transcript": "अरे, रुको रुको, ये तो सच में कमाल है, तो ये सिर्फ शो के लिए नहीं है? हम? ओके, अब काल बेलिया डान्स के बारे में बताओ ना, मुझे सच में जानना है।"
+      },
+      {
+        "seed": 3,
+        "clip": "voices/refs/hinglish/candidates/Vrinda_take03.wav",
+        "clarity": 0.904,
+        "passed": true,
+        "duration_s": 12.08,
+        "transcript": "अरे, रुको रुको, ये तो सच में कमाल है। तो ये सिर्फ शो के लिए नहीं है। अब काल बेलिया डान्स के बारे में बताओ ना, मुझे सच में जानना है।"
+      }
+    ]
+  }
+}

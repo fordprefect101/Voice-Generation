@@ -9,6 +9,11 @@ male:
     Rohit speaks in a very expressive and animated tone, like chatting with a close friend,
     with lots of pitch variation, at a slightly fast, lively pace. His voice is warm.
     Very clear audio, recorded very close up, with no background noise.
+  # Hinglish reference line (PLAN.md step 2.4): spoken by a native-Hindi Maya voice,
+  # saved to voices/refs/hinglish/, then copied by Fish. Includes English words on purpose.
+  hinglish_ref_sample: >
+    अरे वाह, आ गए हम! ये है चोखी ढाणी। पता है, यहाँ की best बात क्या है? शाम होते ही
+    पूरा गाँव जगमगा उठता है। चलो, आराम से घूमते हैं… कोई hurry नहीं।
   ref_sample: >
     अरे वाह, आ गए हम! ये है चोखी ढाणी। पता है, यहाँ की सबसे मज़ेदार बात क्या है?
     शाम होते ही पूरा गाँव जगमगा उठता है! चलो, आराम से घूमते हैं… कोई जल्दी नहीं।
@@ -19,6 +24,9 @@ female:
     Divya speaks in a very expressive and animated tone, curious and delighted,
     with lots of pitch variation and a rising pitch on questions, at a slightly fast,
     lively pace. Very clear audio, recorded very close up, with no background noise.
+  hinglish_ref_sample: >
+    अरे, रुको रुको! ये तो सच में कमाल है। तो ये सिर्फ़ show के लिए नहीं है? हम्म… okay,
+    अब कालबेलिया dance के बारे में बताओ ना, मुझे सच में जानना है!
   ref_sample: >
     अरे, रुको रुको! ये तो सच में कमाल है। तो ये सिर्फ़ दिखावा नहीं है?
     हम्म… अच्छा, अब कालबेलिया डांस के बारे में बताओ ना, मुझे सच में जानना है!

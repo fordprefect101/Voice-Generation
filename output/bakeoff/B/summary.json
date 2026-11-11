@@ -1,0 +1,68 @@
+{
+  "B4": {
+    "title": "B4: A4 Fish, roman form",
+    "clips": 4,
+    "passed": 4,
+    "mean_clarity": 0.886,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 9.86,
+    "max_drift": 0.094,
+    "drifted": []
+  },
+  "B5": {
+    "title": "B5: A4 Fish, devanagari form",
+    "clips": 4,
+    "passed": 4,
+    "mean_clarity": 0.95,
+    "names_failed": [],
+    "mean_tries": 1.25,
+    "mean_x_realtime": 8.95,
+    "max_drift": 0.085,
+    "drifted": []
+  },
+  "B6": {
+    "title": "B6: A4 Fish, mixed form + tags",
+    "clips": 4,
+    "passed": 4,
+    "mean_clarity": 0.915,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 9.3,
+    "max_drift": 0.094,
+    "drifted": []
+  },
+  "B1": {
+    "title": "B1: A1 Maya, roman form",
+    "clips": 4,
+    "passed": 3,
+    "mean_clarity": 0.891,
+    "names_failed": [],
+    "mean_tries": 1.5,
+    "mean_x_realtime": 1.81,
+    "max_drift": 0.146,
+    "drifted": []
+  },
+  "B2": {
+    "title": "B2: A1 Maya, devanagari form",
+    "clips": 4,
+    "passed": 4,
+    "mean_clarity": 0.961,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 1.64,
+    "max_drift": 0.073,
+    "drifted": []
+  },
+  "B3": {
+    "title": "B3: A1 Maya, mixed form + tags",
+    "clips": 4,
+    "passed": 4,
+    "mean_clarity": 0.925,
+    "names_failed": [],
+    "mean_tries": 1.25,
+    "mean_x_realtime": 1.66,
+    "max_drift": 0.088,
+    "drifted": []
+  }
+}

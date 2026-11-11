@@ -1,0 +1,194 @@
+{
+  "summary": {
+    "title": "B3: A1 Maya, mixed form + tags",
+    "clips": 4,
+    "passed": 4,
+    "mean_clarity": 0.925,
+    "names_failed": [],
+    "mean_tries": 1.25,
+    "mean_x_realtime": 1.66,
+    "max_drift": 0.088,
+    "drifted": []
+  },
+  "rows": [
+    {
+      "clarity": 0.864,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "चोखी ढाणी",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/B/B3/line_01_M.wav",
+      "script": "अरे वाह, आ गए हम! ये है चोखी ढाणी। Actually ये कोई पुराना गाँव नहीं है, ये basically एक पूरा experience है।",
+      "transcript": "अरे वाँ, आ गए हम, ये है चोखी ढानी, एक्चली ये कोई पूराना गाउ नहीं है, ये बेसिकली पूरा experience है।",
+      "audio": {
+        "duration_s": 10.24,
+        "rms": 0.0507,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.225,
+        "sec_per_word": 0.465,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 16.6,
+      "x_realtime": 1.62,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.864,
+          "passed": true,
+          "transcript": "अरे वाँ, आ गए हम, ये है चोखी ढानी, एक्चली ये कोई पूराना गाउ नहीं है, ये बेसिकली पूरा experience है।",
+          "gen_s": 16.6
+        }
+      ],
+      "line_id": 1,
+      "host": "M",
+      "setup": "B3",
+      "drift": 0.088
+    },
+    {
+      "clarity": 0.972,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "ढोल",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "कालबेलिया",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "घूमर",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/B/B3/line_05_M.wav",
+      "script": "सुनो ज़रा… वो ढोल की आवाज़ आ रही है? वहाँ कालबेलिया dance चल रहा है, और उसके बाद घूमर होगा।",
+      "transcript": "सुनो सरा, वो ढोल की आवाज आ रही है, वहां काल बेलिया डांस चल रहा है और उसके बाद घूमर होगा।",
+      "audio": {
+        "duration_s": 9.2,
+        "rms": 0.0373,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.18,
+        "sec_per_word": 0.46,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 15.7,
+      "x_realtime": 1.71,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.972,
+          "passed": true,
+          "transcript": "सुनो सरा, वो ढोल की आवाज आ रही है, वहां काल बेलिया डांस चल रहा है और उसके बाद घूमर होगा।",
+          "gen_s": 15.7
+        }
+      ],
+      "line_id": 5,
+      "host": "M",
+      "setup": "B3",
+      "drift": 0.07
+    },
+    {
+      "clarity": 0.923,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "गट्टे की सब्ज़ी",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/B/B3/line_08_F.wav",
+      "script": "मतलब diet आज छुट्टी पर है! और वो गट्टे की सब्ज़ी? सुना है वो भी must-try है।",
+      "transcript": "मतलब डायेट आज छुट्ती पर है और वो गट्टे की सबजी सुना है वो भी मस्ट राई है।",
+      "audio": {
+        "duration_s": 7.52,
+        "rms": 0.0767,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.138,
+        "sec_per_word": 0.442,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 1,
+      "gen_s": 12.2,
+      "x_realtime": 1.62,
+      "tries": 2,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.0,
+          "passed": false,
+          "transcript": "हम जोस्त Hindi और बात करते हैं। जोस्त Hindi और बात करते हैं। जोस्त Hindi और बात करते हैं। जोस्त Hindi और बात करते हैं। जोस्त Hindi और बात करते हैं। जोस्त Hindi और बात करते हैं। जोस्त Hindi और बात करते हैं। जोस्त Hindi और बात करते हैं। जोस्त Hindi और बात करते हैं। जोस्तित जोस्त",
+          "gen_s": 1.4
+        },
+        {
+          "seed": 1,
+          "clarity": 0.923,
+          "passed": true,
+          "transcript": "मतलब डायेट आज छुट्ती पर है और वो गट्टे की सबजी सुना है वो भी मस्ट राई है।",
+          "gen_s": 12.2
+        }
+      ],
+      "line_id": 8,
+      "host": "F",
+      "setup": "B3",
+      "drift": 0.0
+    },
+    {
+      "clarity": 0.942,
+      "clarity_ok": true,
+      "names": [],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/B/B3/line_11_M.wav",
+      "script": "शाम होते ही पूरा गाँव सैकड़ों दीयों और लालटेन से जगमगा उठता है। उस time बस रुककर चारों तरफ़ देखना… सच में कुछ अलग ही feel आता है।",
+      "transcript": "शाम होते ही पूरा गाउं सैकड़ों दियों और लाल्टेन से जगमगा उठता है। उस टाइम बस रुक कर चारों तरफ देखना, सच में कुछ अलग ही फील आता है।",
+      "audio": {
+        "duration_s": 12.4,
+        "rms": 0.0424,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.005,
+        "sec_per_word": 0.443,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 20.8,
+      "x_realtime": 1.68,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.942,
+          "passed": true,
+          "transcript": "शाम होते ही पूरा गाउं सैकड़ों दियों और लाल्टेन से जगमगा उठता है। उस टाइम बस रुक कर चारों तरफ देखना, सच में कुछ अलग ही फील आता है।",
+          "gen_s": 20.8
+        }
+      ],
+      "line_id": 11,
+      "host": "M",
+      "setup": "B3",
+      "drift": 0.058
+    }
+  ]
+}

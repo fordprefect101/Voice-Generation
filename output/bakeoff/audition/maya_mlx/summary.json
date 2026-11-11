@@ -1,0 +1,211 @@
+[
+  {
+    "voice": "Vrinda",
+    "host": "F",
+    "title": "Vrinda: Vrinda (F)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.963,
+    "names_failed": [],
+    "mean_tries": 1.33,
+    "mean_x_realtime": 2.06
+  },
+  {
+    "voice": "Tanushree",
+    "host": "F",
+    "title": "Tanushree: Tanushree (F)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.954,
+    "names_failed": [],
+    "mean_tries": 1.33,
+    "mean_x_realtime": 1.6
+  },
+  {
+    "voice": "Nivedita",
+    "host": "F",
+    "title": "Nivedita: Nivedita (F)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.945,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 1.82
+  },
+  {
+    "voice": "Charvi",
+    "host": "F",
+    "title": "Charvi: Charvi (F)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.945,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 1.68
+  },
+  {
+    "voice": "Ahana",
+    "host": "F",
+    "title": "Ahana: Ahana (F)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.932,
+    "names_failed": [],
+    "mean_tries": 1.33,
+    "mean_x_realtime": 1.6
+  },
+  {
+    "voice": "Malini",
+    "host": "F",
+    "title": "Malini: Malini (F)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.925,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 101.15
+  },
+  {
+    "voice": "Vaidehi",
+    "host": "F",
+    "title": "Vaidehi: Vaidehi (F)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.924,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 1.58
+  },
+  {
+    "voice": "Ishwari",
+    "host": "F",
+    "title": "Ishwari: Ishwari (F)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.91,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 1.99
+  },
+  {
+    "voice": "Jahnavi",
+    "host": "F",
+    "title": "Jahnavi: Jahnavi (F)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.902,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 1.7
+  },
+  {
+    "voice": "Abhay",
+    "host": "M",
+    "title": "Abhay: Abhay (M)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.941,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 1.77
+  },
+  {
+    "voice": "Shaunak",
+    "host": "M",
+    "title": "Shaunak: Shaunak (M)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.941,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 1.94
+  },
+  {
+    "voice": "Vasant",
+    "host": "M",
+    "title": "Vasant: Vasant (M)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.941,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 2.01
+  },
+  {
+    "voice": "Satvik",
+    "host": "M",
+    "title": "Satvik: Satvik (M)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.941,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 1.89
+  },
+  {
+    "voice": "Siddhant",
+    "host": "M",
+    "title": "Siddhant: Siddhant (M)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.936,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 1.9
+  },
+  {
+    "voice": "Akshat",
+    "host": "M",
+    "title": "Akshat: Akshat (M)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.933,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 1.89
+  },
+  {
+    "voice": "Ritvik",
+    "host": "M",
+    "title": "Ritvik: Ritvik (M)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.932,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 2.08
+  },
+  {
+    "voice": "Sreekar",
+    "host": "M",
+    "title": "Sreekar: Sreekar (M)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.929,
+    "names_failed": [],
+    "mean_tries": 1.67,
+    "mean_x_realtime": 2.16
+  },
+  {
+    "voice": "Nakul",
+    "host": "M",
+    "title": "Nakul: Nakul (M)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.923,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 1.8
+  },
+  {
+    "voice": "Anirban",
+    "host": "M",
+    "title": "Anirban: Anirban (M)",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.921,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 1.83
+  }
+]

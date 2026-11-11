@@ -1,0 +1,119 @@
+# Hinglish voice test lines (PLAN.md Phase 2). For testing voices only:
+# the facts here are not checked and this is not episode content.
+#
+# Three written forms per line:
+#   mixed       Hindi in Devanagari, English words in Latin letters
+#   devanagari  everything in Devanagari, English respelled as Hindi speakers say it
+#   roman       everything in Latin letters, the way people type Hinglish
+#
+# start_tag: delivery tag for Round B (Fish vocabulary; run_bakeoff.py maps it per engine).
+# names: what listen-back must find in the audio (any script; it folds both sides).
+
+lines:
+  - id: 1
+    host: M
+    start_tag: excited
+    tests: opening energy, place name, English fillers
+    names: [चोखी ढाणी]
+    mixed: "अरे वाह, आ गए हम! ये है चोखी ढाणी। Actually ये कोई पुराना गाँव नहीं है, ये basically एक पूरा experience है।"
+    devanagari: "अरे वाह, आ गए हम! ये है चोखी ढाणी। एक्चुअली ये कोई पुराना गाँव नहीं है, ये बेसिकली एक पूरा एक्सपीरियंस है।"
+    roman: "Arey waah, aa gaye hum! Ye hai Chokhi Dhani. Actually ye koi purana gaon nahi hai, ye basically ek poora experience hai."
+
+  - id: 2
+    host: F
+    start_tag: curious
+    tests: interruption, rising question
+    names: []
+    mixed: "रुको रुको! तो ये सिर्फ़ tourist spot नहीं है? मुझे तो लगा था बस photo खिंचवाने की जगह होगी।"
+    devanagari: "रुको रुको! तो ये सिर्फ़ टूरिस्ट स्पॉट नहीं है? मुझे तो लगा था बस फ़ोटो खिंचवाने की जगह होगी।"
+    roman: "Ruko ruko! Toh ye sirf tourist spot nahi hai? Mujhe toh laga tha bas photo khinchwane ki jagah hogi."
+
+  - id: 3
+    host: M
+    start_tag: null
+    tests: calm explaining, Hindi number, road name
+    names: [चोखी ढाणी, जयपुर, टोंक रोड]
+    mixed: "बिल्कुल नहीं। चोखी ढाणी का मतलब ही है \"अच्छा गाँव\", और ये जयपुर से करीब बीस किलोमीटर दूर, टोंक रोड पर है।"
+    devanagari: "बिल्कुल नहीं। चोखी ढाणी का मतलब ही है \"अच्छा गाँव\", और ये जयपुर से करीब बीस किलोमीटर दूर, टोंक रोड पर है।"
+    roman: "Bilkul nahi. Chokhi Dhani ka matlab hi hai \"achha gaon\", aur ye Jaipur se kareeb bees kilometre door, Tonk Road par hai."
+
+  - id: 4
+    host: F
+    start_tag: curious
+    tests: year spoken in English, playful surprise
+    names: []
+    mixed: "अच्छा, और ये बना कब था? Nineteen ninety में? मतलब ये place मुझसे भी पुरानी है!"
+    devanagari: "अच्छा, और ये बना कब था? नाइंटीन नाइंटी में? मतलब ये प्लेस मुझसे भी पुरानी है!"
+    roman: "Achha, aur ye bana kab tha? Nineteen ninety mein? Matlab ye place mujhse bhi purani hai!"
+
+  - id: 5
+    host: M
+    start_tag: low voice
+    tests: pause, two dance names
+    names: [ढोल, कालबेलिया, घूमर]
+    mixed: "सुनो ज़रा… वो ढोल की आवाज़ आ रही है? वहाँ कालबेलिया dance चल रहा है, और उसके बाद घूमर होगा।"
+    devanagari: "सुनो ज़रा… वो ढोल की आवाज़ आ रही है? वहाँ कालबेलिया डांस चल रहा है, और उसके बाद घूमर होगा।"
+    roman: "Suno zara… wo dhol ki awaaz aa rahi hai? Wahan Kalbeliya dance chal raha hai, aur uske baad Ghoomar hoga."
+
+  - id: 6
+    host: F
+    start_tag: excited
+    tests: excitement, English verbs inside Hindi
+    names: [कालबेलिया]
+    mixed: "कालबेलिया! वही ना, जिसमें dancers बिल्कुल साँप की तरह move करती हैं? मुझे ये live देखना है, अभी!"
+    devanagari: "कालबेलिया! वही ना, जिसमें डांसर्स बिल्कुल साँप की तरह मूव करती हैं? मुझे ये लाइव देखना है, अभी!"
+    roman: "Kalbeliya! Wahi na, jismein dancers bilkul saanp ki tarah move karti hain? Mujhe ye live dekhna hai, abhi!"
+
+  - id: 7
+    host: M
+    start_tag: null
+    tests: dish name, emphasis
+    names: [दाल बाटी चूरमा, बाटी]
+    mixed: "और खाने की बात करें, तो यहाँ का star है दाल बाटी चूरमा। बाटी को घी में डुबोकर serve करते हैं, और believe me, एक से काम नहीं चलेगा।"
+    devanagari: "और खाने की बात करें, तो यहाँ का स्टार है दाल बाटी चूरमा। बाटी को घी में डुबोकर सर्व करते हैं, और बिलीव मी, एक से काम नहीं चलेगा।"
+    roman: "Aur khaane ki baat karein, toh yahan ka star hai daal baati choorma. Baati ko ghee mein dubokar serve karte hain, aur believe me, ek se kaam nahi chalega."
+
+  - id: 8
+    host: F
+    start_tag: chuckle
+    tests: humour, second dish name
+    names: [गट्टे की सब्ज़ी]
+    mixed: "मतलब diet आज छुट्टी पर है! और वो गट्टे की सब्ज़ी? सुना है वो भी must-try है।"
+    devanagari: "मतलब डाइट आज छुट्टी पर है! और वो गट्टे की सब्ज़ी? सुना है वो भी मस्ट-ट्राई है।"
+    roman: "Matlab diet aaj chhutti par hai! Aur wo gatte ki sabzi? Suna hai wo bhi must-try hai."
+
+  - id: 9
+    host: M
+    start_tag: null
+    tests: explaining a local word, warmth
+    names: [मनुहार]
+    mixed: "है ना! और यहाँ एक चीज़ होती है, मनुहार। मतलब serve करने वाले तुम्हें प्यार से ज़बरदस्ती खिलाएँगे। मना करोगे, तो भी एक और रोटी आ जाएगी।"
+    devanagari: "है ना! और यहाँ एक चीज़ होती है, मनुहार। मतलब सर्व करने वाले तुम्हें प्यार से ज़बरदस्ती खिलाएँगे। मना करोगे, तो भी एक और रोटी आ जाएगी।"
+    roman: "Hai na! Aur yahan ek cheez hoti hai, manuhaar. Matlab serve karne waale tumhe pyaar se zabardasti khilayenge. Mana karoge, toh bhi ek aur roti aa jayegi."
+
+  - id: 10
+    host: F
+    start_tag: null
+    tests: soft, personal, no English
+    names: []
+    mixed: "ये तो बिल्कुल मेरी नानी के घर जैसा है। वहाँ भी \"बस एक और\" कभी एक पर नहीं रुकता।"
+    devanagari: "ये तो बिल्कुल मेरी नानी के घर जैसा है। वहाँ भी \"बस एक और\" कभी एक पर नहीं रुकता।"
+    roman: "Ye toh bilkul meri naani ke ghar jaisa hai. Wahan bhi \"bas ek aur\" kabhi ek par nahi rukta."
+
+  - id: 11
+    host: M
+    start_tag: soft awe
+    tests: quiet wonder, long sentence
+    names: []
+    mixed: "शाम होते ही पूरा गाँव सैकड़ों दीयों और लालटेन से जगमगा उठता है। उस time बस रुककर चारों तरफ़ देखना… सच में कुछ अलग ही feel आता है।"
+    devanagari: "शाम होते ही पूरा गाँव सैकड़ों दीयों और लालटेन से जगमगा उठता है। उस टाइम बस रुककर चारों तरफ़ देखना… सच में कुछ अलग ही फ़ील आता है।"
+    roman: "Shaam hote hi poora gaon saikdon diyon aur laaltein se jagmaga uthta hai. Us time bas rukkar chaaron taraf dekhna… sach mein kuch alag hi feel aata hai."
+
+  - id: 12
+    host: F
+    start_tag: excited
+    tests: list rhythm, closing energy
+    names: [कठपुतली]
+    mixed: "ठीक है, मैं convinced हूँ। पहले कठपुतली का show, फिर camel ride, और फिर सीधा खाना। चलो!"
+    devanagari: "ठीक है, मैं कन्विंस्ड हूँ। पहले कठपुतली का शो, फिर कैमल राइड, और फिर सीधा खाना। चलो!"
+    roman: "Theek hai, main convinced hoon. Pehle kathputli ka show, phir camel ride, aur phir seedha khaana. Chalo!"

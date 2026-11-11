@@ -1,0 +1,359 @@
+{
+  "place": "chokhi-dhani",
+  "lang": "en",
+  "source": "output/chokhi_dhani_fish.txt (existing Fish-directed English episode)",
+  "turns": [
+    {
+      "host": "M",
+      "text": "Wow! Just take a look around.",
+      "spoken": "Wow! Just take a look around.",
+      "facts": [],
+      "pause_after_ms": 2200,
+      "section": "arrival"
+    },
+    {
+      "host": "M",
+      "text": "It feels like we've stepped through a time portal and landed right in the middle of a vibrant, bustling Rajasthani village!",
+      "spoken": "It feels like we've stepped through a time portal and landed right in the middle of a vibrant, bustling Rajasthani village!",
+      "facts": [],
+      "pause_after_ms": 200,
+      "section": "arrival"
+    },
+    {
+      "host": "M",
+      "text": "Here we are. That's [emphasis] Chokhee Dhaanee.",
+      "spoken": "Here we are. That's [emphasis] Chokhee Dhaanee.",
+      "facts": [],
+      "pause_after_ms": 440,
+      "section": "arrival"
+    },
+    {
+      "host": "F",
+      "text": "It's absolutely breathtaking! And you're right, that's precisely the feeling they want to create.",
+      "spoken": "It's absolutely breathtaking! And you're right, that's precisely the feeling they want to create.",
+      "facts": [],
+      "pause_after_ms": 160,
+      "section": "arrival"
+    },
+    {
+      "host": "F",
+      "text": "[curious] Fine Hamlet — that's the name?",
+      "spoken": "[curious] Fine Hamlet — that's the name?",
+      "facts": [],
+      "pause_after_ms": 380,
+      "section": "arrival"
+    },
+    {
+      "host": "F",
+      "text": "It’s not an ancient, historical village itself, but a magnificent, living recreation designed to give every visitor the most authentic taste of Rajasthan's rich culture and heritage, all in one enchanting place.",
+      "spoken": "It’s not an ancient, historical village itself, but a magnificent, living recreation designed to give every visitor the most authentic taste of Rajasthan's rich culture and heritage, all in one enchanting place.",
+      "facts": [],
+      "pause_after_ms": 400,
+      "section": "arrival"
+    },
+    {
+      "host": "M",
+      "text": "You can feel it in the air!",
+      "spoken": "You can feel it in the air!",
+      "facts": [],
+      "pause_after_ms": 200,
+      "section": "arrival"
+    },
+    {
+      "host": "M",
+      "text": "Listen to that… the sound of folk music, the distant beat of a [emphasis] dhohl drum, the laughter. And the smells!",
+      "spoken": "Listen to that… the sound of folk music, the distant beat of a [emphasis] dhohl drum, the laughter. And the smells!",
+      "facts": [],
+      "pause_after_ms": 200,
+      "section": "arrival"
+    },
+    {
+      "host": "M",
+      "text": "The earthy aroma from the clay pots mixed with delicious food being cooked somewhere nearby.",
+      "spoken": "The earthy aroma from the clay pots mixed with delicious food being cooked somewhere nearby.",
+      "facts": [],
+      "pause_after_ms": 240,
+      "section": "arrival"
+    },
+    {
+      "host": "M",
+      "text": "As the sun sets, the whole village starts to glow with hundreds of lanterns and [emphasis] diyas.",
+      "spoken": "As the sun sets, the whole village starts to glow with hundreds of lanterns and [emphasis] diyas.",
+      "facts": [],
+      "pause_after_ms": 400,
+      "section": "arrival"
+    },
+    {
+      "host": "F",
+      "text": "Exactly! The entire concept is to immerse you in a traditional village fair atmosphere. Look over there!",
+      "spoken": "Exactly! The entire concept is to immerse you in a traditional village fair atmosphere. Look over there!",
+      "facts": [],
+      "pause_after_ms": 200,
+      "section": "culture"
+    },
+    {
+      "host": "F",
+      "text": "Those are the famous folk performers of Rajasthan.",
+      "spoken": "Those are the famous folk performers of Rajasthan.",
+      "facts": [],
+      "pause_after_ms": 240,
+      "section": "culture"
+    },
+    {
+      "host": "F",
+      "text": "You’ll see the Kalbeliya dancers, with their fluid, snake-like movements, and the Ghumar dancers, swirling in their stunningly colourful ghaagraas.",
+      "spoken": "You’ll see the Kalbeliya dancers, with their fluid, snake-like movements, and the Ghumar dancers, swirling in their stunningly colourful ghaagraas.",
+      "facts": [],
+      "pause_after_ms": 160,
+      "section": "culture"
+    },
+    {
+      "host": "F",
+      "text": "Their energy is just infectious!",
+      "spoken": "Their energy is just infectious!",
+      "facts": [],
+      "pause_after_ms": 280,
+      "section": "culture"
+    },
+    {
+      "host": "M",
+      "text": "And the puppet shows! The [emphasis] Kathputlee!",
+      "spoken": "And the puppet shows! The [emphasis] Kathputlee!",
+      "facts": [],
+      "pause_after_ms": 200,
+      "section": "performance"
+    },
+    {
+      "host": "M",
+      "text": "I love how they tell ancient tales of kings and queens with those brightly dressed puppets.",
+      "spoken": "I love how they tell ancient tales of kings and queens with those brightly dressed puppets.",
+      "facts": [],
+      "pause_after_ms": 160,
+      "section": "performance"
+    },
+    {
+      "host": "M",
+      "text": "It’s not just for kids; it’s a mesmerizing art form that’s been passed down through generations.",
+      "spoken": "It’s not just for kids; it’s a mesmerizing art form that’s been passed down through generations.",
+      "facts": [],
+      "pause_after_ms": 200,
+      "section": "performance"
+    },
+    {
+      "host": "M",
+      "text": "And speaking of traditions, you absolutely have to try a camel ride! Or maybe an elephant ride?",
+      "spoken": "And speaking of traditions, you absolutely have to try a camel ride! Or maybe an elephant ride?",
+      "facts": [],
+      "pause_after_ms": 520,
+      "section": "performance"
+    },
+    {
+      "host": "F",
+      "text": "[chuckle] Why not both? The slow, swaying gait of a camel gives you a fantastic view of the entire fairground.",
+      "spoken": "[chuckle] Why not both? The slow, swaying gait of a camel gives you a fantastic view of the entire fairground.",
+      "facts": [],
+      "pause_after_ms": 160,
+      "section": "performance"
+    },
+    {
+      "host": "F",
+      "text": "And there’s also the rustic bullock cart ride for a truly authentic village experience.",
+      "spoken": "And there’s also the rustic bullock cart ride for a truly authentic village experience.",
+      "facts": [],
+      "pause_after_ms": 200,
+      "section": "performance"
+    },
+    {
+      "host": "F",
+      "text": "It's a bit bumpy, but so much fun! This place is all about participation.",
+      "spoken": "It's a bit bumpy, but so much fun! This place is all about participation.",
+      "facts": [],
+      "pause_after_ms": 240,
+      "section": "performance"
+    },
+    {
+      "host": "F",
+      "text": "You don't just watch, you experience it firsthand.",
+      "spoken": "You don't just watch, you experience it firsthand.",
+      "facts": [],
+      "pause_after_ms": 400,
+      "section": "performance"
+    },
+    {
+      "host": "M",
+      "text": "Oh, for sure! You can get beautiful, intricate henna, or Mehendi, designs painted on your hands.",
+      "spoken": "Oh, for sure! You can get beautiful, intricate henna, or Mehendi, designs painted on your hands.",
+      "facts": [],
+      "pause_after_ms": 200,
+      "section": "craft"
+    },
+    {
+      "host": "M",
+      "text": "And look at the artisans at work!",
+      "spoken": "And look at the artisans at work!",
+      "facts": [],
+      "pause_after_ms": 200,
+      "section": "craft"
+    },
+    {
+      "host": "M",
+      "text": "You can see potters shaping clay on their wheels, weavers creating incredible textiles, and painters crafting delicate miniature art.",
+      "spoken": "You can see potters shaping clay on their wheels, weavers creating incredible textiles, and painters crafting delicate miniature art.",
+      "facts": [],
+      "pause_after_ms": 160,
+      "section": "craft"
+    },
+    {
+      "host": "M",
+      "text": "It’s a living museum of Rajasthani craftsmanship.",
+      "spoken": "It’s a living museum of Rajasthani craftsmanship.",
+      "facts": [],
+      "pause_after_ms": 400,
+      "section": "craft"
+    },
+    {
+      "host": "F",
+      "text": "It is. And it’s the perfect place to find a truly unique souvenir.",
+      "spoken": "It is. And it’s the perfect place to find a truly unique souvenir.",
+      "facts": [],
+      "pause_after_ms": 240,
+      "section": "craft"
+    },
+    {
+      "host": "F",
+      "text": "But beyond the crafts and rides, Chokhee Dhaanee is most famous for one thing: its legendary Rajasthani feast.",
+      "spoken": "But beyond the crafts and rides, Chokhee Dhaanee is most famous for one thing: its legendary Rajasthani feast.",
+      "facts": [],
+      "pause_after_ms": 480,
+      "section": "food"
+    },
+    {
+      "host": "M",
+      "text": "I'm already excited! I've heard so much about it. They serve you in the traditional style, right?",
+      "spoken": "I'm already excited! I've heard so much about it. They serve you in the traditional style, right?",
+      "facts": [],
+      "pause_after_ms": 380,
+      "section": "food"
+    },
+    {
+      "host": "M",
+      "text": "Sitting on low stools, with food served on a leaf platter.",
+      "spoken": "Sitting on low stools, with food served on a leaf platter.",
+      "facts": [],
+      "pause_after_ms": 240,
+      "section": "food"
+    },
+    {
+      "host": "M",
+      "text": "It's not just a meal; it's an event showcasing Rajasthan’s legendary hospitality.",
+      "spoken": "It's not just a meal; it's an event showcasing Rajasthan’s legendary hospitality.",
+      "facts": [],
+      "pause_after_ms": 440,
+      "section": "food"
+    },
+    {
+      "host": "F",
+      "text": "That’s the one. Prepare to be pampered and fed until you can't possibly eat another bite!",
+      "spoken": "That’s the one. Prepare to be pampered and fed until you can't possibly eat another bite!",
+      "facts": [],
+      "pause_after_ms": 200,
+      "section": "food"
+    },
+    {
+      "host": "F",
+      "text": "The stars are [emphasis] baati, daal, and choorma.",
+      "spoken": "The stars are [emphasis] baati, daal, and choorma.",
+      "facts": [],
+      "pause_after_ms": 240,
+      "section": "food"
+    },
+    {
+      "host": "F",
+      "text": "The [emphasis] baati are hard wheat rolls, baked to perfection and then broken up and drenched in pure ghee.",
+      "spoken": "The [emphasis] baati are hard wheat rolls, baked to perfection and then broken up and drenched in pure ghee.",
+      "facts": [],
+      "pause_after_ms": 160,
+      "section": "food"
+    },
+    {
+      "host": "F",
+      "text": "You eat them with the spicy [emphasis] dal, which is a lentil curry, and the sweet [emphasis] churma, a powdered wheat dessert.",
+      "spoken": "You eat them with the spicy [emphasis] dal, which is a lentil curry, and the sweet [emphasis] churma, a powdered wheat dessert.",
+      "facts": [],
+      "pause_after_ms": 440,
+      "section": "food"
+    },
+    {
+      "host": "M",
+      "text": "My mouth is watering already! What else can we expect?",
+      "spoken": "My mouth is watering already! What else can we expect?",
+      "facts": [],
+      "pause_after_ms": 520,
+      "section": "food"
+    },
+    {
+      "host": "F",
+      "text": "Oh, the list is endless!",
+      "spoken": "Oh, the list is endless!",
+      "facts": [],
+      "pause_after_ms": 200,
+      "section": "food"
+    },
+    {
+      "host": "F",
+      "text": "There's gutte ki sabzi, various types of bread like bajra ki roti, delicious chutneys, and so much more.",
+      "spoken": "There's gutte ki sabzi, various types of bread like bajra ki roti, delicious chutneys, and so much more.",
+      "facts": [],
+      "pause_after_ms": 200,
+      "section": "food"
+    },
+    {
+      "host": "F",
+      "text": "The servers will insist you try everything with a warm, welcoming smile.",
+      "spoken": "The servers will insist you try everything with a warm, welcoming smile.",
+      "facts": [],
+      "pause_after_ms": 240,
+      "section": "food"
+    },
+    {
+      "host": "F",
+      "text": "It’s a gesture called [emphasis] manuhaar, a loving insistence to eat more. Don’t be shy, just enjoy it!",
+      "spoken": "It’s a gesture called [emphasis] manuhaar, a loving insistence to eat more. Don’t be shy, just enjoy it!",
+      "facts": [],
+      "pause_after_ms": 280,
+      "section": "food"
+    },
+    {
+      "host": "M",
+      "text": "So, Chokhee Dhaanee isn’t just a tourist spot, is it? It’s a celebration.",
+      "spoken": "So, Chokhee Dhaanee isn’t just a tourist spot, is it? It’s a celebration.",
+      "facts": [],
+      "pause_after_ms": 200,
+      "section": "close"
+    },
+    {
+      "host": "M",
+      "text": "It’s a way to experience the soul of Rajasthan, its colours, its flavours, its music, and its warm-hearted people, all in one evening.",
+      "spoken": "It’s a way to experience the soul of Rajasthan, its colours, its flavours, its music, and its warm-hearted people, all in one evening.",
+      "facts": [],
+      "pause_after_ms": 400,
+      "section": "close"
+    },
+    {
+      "host": "F",
+      "text": "You've said it perfectly. It captures the timeless, vibrant spirit of this incredible state.",
+      "spoken": "You've said it perfectly. It captures the timeless, vibrant spirit of this incredible state.",
+      "facts": [],
+      "pause_after_ms": 160,
+      "section": "close"
+    },
+    {
+      "host": "F",
+      "text": "It’s a place where memories are made, where you can dance, eat, shop, and simply soak in the joyous atmosphere.",
+      "spoken": "It’s a place where memories are made, where you can dance, eat, shop, and simply soak in the joyous atmosphere.",
+      "facts": [],
+      "pause_after_ms": 600,
+      "section": "close"
+    }
+  ]
+}

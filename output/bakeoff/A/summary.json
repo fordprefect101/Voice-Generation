@@ -1,0 +1,38 @@
+{
+  "A3": {
+    "title": "A3: Fish on Mac, current Hindi reference clips (IndicF5, Marathi/Punjabi seeds)",
+    "clips": 12,
+    "passed": 12,
+    "mean_clarity": 0.959,
+    "names_failed": [],
+    "mean_tries": 1.17,
+    "mean_x_realtime": 10.3
+  },
+  "A4": {
+    "title": "A4: Fish on Mac, new Hindi-accented reference clips made by Maya",
+    "clips": 12,
+    "passed": 12,
+    "mean_clarity": 0.945,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 10.06
+  },
+  "A1": {
+    "title": "A1: Maya on Mac, Abhay + Vrinda (top clarity in audition)",
+    "clips": 12,
+    "passed": 12,
+    "mean_clarity": 0.957,
+    "names_failed": [],
+    "mean_tries": 1.08,
+    "mean_x_realtime": 1.7
+  },
+  "A2": {
+    "title": "A2: Maya on Mac, Shaunak + Tanushree (second in audition)",
+    "clips": 12,
+    "passed": 12,
+    "mean_clarity": 0.959,
+    "names_failed": [],
+    "mean_tries": 1.08,
+    "mean_x_realtime": 1.72
+  }
+}

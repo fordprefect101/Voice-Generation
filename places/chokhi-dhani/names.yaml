@@ -1,27 +1,28 @@
 # Every name likely to be spoken in a Chokhi Dhani episode.
 # latin: normal English spelling. devanagari: true Hindi spelling (Hinglish scripts use this).
+# es_speak: respelling for a Spanish-reading voice (Spanish j = kh, h is silent).
 # en_speak: respelling for the English voice (from config/pronunciations.yaml where it exists).
 names:
-  - {latin: Chokhi Dhani, devanagari: चोखी ढाणी, en_speak: Chokhee Dhaanee, what: the place}
-  - {latin: Jaipur, devanagari: जयपुर, en_speak: Jaipur, what: city}
-  - {latin: Tonk Road, devanagari: टोंक रोड, en_speak: Tonk Road, what: road the village is on}
-  - {latin: Rajasthan, devanagari: राजस्थान, en_speak: Rajasthan, what: state}
-  - {latin: Kalbelia, devanagari: कालबेलिया, en_speak: Kalbeliya, what: dance and community}
-  - {latin: Ghoomar, devanagari: घूमर, en_speak: Ghumar, what: dance}
-  - {latin: Kathputli, devanagari: कठपुतली, en_speak: Kathputlee, what: string puppets}
-  - {latin: Bhat, devanagari: भाट, en_speak: Bhaat, what: puppeteer community}
-  - {latin: Amar Singh Rathore, devanagari: अमर सिंह राठौड़, en_speak: Amar Singh Raathore, what: hero of the puppet story}
-  - {latin: Shah Jahan, devanagari: शाहजहाँ, en_speak: Shah Jahaan, what: Mughal emperor}
-  - {latin: Gulabo Sapera, devanagari: गुलाबो सपेरा, en_speak: Gulaabo Sapera, what: Kalbelia dancer}
-  - {latin: Kanipa, devanagari: कानीपाव, en_speak: Kaaneepaav, what: Nath guru in Kalbelia origin story}
-  - {latin: dal baati churma, devanagari: दाल बाटी चूरमा, en_speak: daal baati choorma, what: dish}
-  - {latin: gatte ki sabzi, devanagari: गट्टे की सब्ज़ी, en_speak: gutte ki sabzi, what: dish}
-  - {latin: bajre ki roti, devanagari: बाजरे की रोटी, en_speak: bajra ki roti, what: millet bread}
-  - {latin: manuhar, devanagari: मनुहार, en_speak: manuhaar, what: hospitality custom}
-  - {latin: ghagra, devanagari: घाघरा, en_speak: ghaagra, what: long skirt}
-  - {latin: pattal, devanagari: पत्तल, en_speak: pattal, what: leaf plate}
-  - {latin: tonga, devanagari: तांगा, en_speak: taanga, what: horse cart}
-  - {latin: Mewar, devanagari: मेवाड़, en_speak: Mewaar, what: historic kingdom}
-  - {latin: dhol, devanagari: ढोल, en_speak: dhohl, what: drum}
-  - {latin: mehendi, devanagari: मेहंदी, en_speak: mehendi, what: henna}
-  - {latin: Vaswani, devanagari: वासवानी, en_speak: Vaaswaani, what: founding family}
+  - {latin: Chokhi Dhani, devanagari: चोखी ढाणी, en_speak: Chokhee Dhaanee, es_speak: Chóki Dáni, what: the place}
+  - {latin: Jaipur, devanagari: जयपुर, en_speak: Jaipur, es_speak: Yáipur, what: city}
+  - {latin: Tonk Road, devanagari: टोंक रोड, en_speak: Tonk Road, es_speak: Tonk Roud, what: road the village is on}
+  - {latin: Rajasthan, devanagari: राजस्थान, en_speak: Rajasthan, es_speak: Rayastán, what: state}
+  - {latin: Kalbelia, devanagari: कालबेलिया, en_speak: Kalbeliya, es_speak: Kalbélia, what: dance and community}
+  - {latin: Ghoomar, devanagari: घूमर, en_speak: Ghumar, es_speak: Gúmar, what: dance}
+  - {latin: Kathputli, devanagari: कठपुतली, en_speak: Kathputlee, es_speak: Katputli, what: string puppets}
+  - {latin: Bhat, devanagari: भाट, en_speak: Bhaat, es_speak: Bat, what: puppeteer community}
+  - {latin: Amar Singh Rathore, devanagari: अमर सिंह राठौड़, en_speak: Amar Singh Raathore, es_speak: Ámar Sing Ratór, what: hero of the puppet story}
+  - {latin: Shah Jahan, devanagari: शाहजहाँ, en_speak: Shah Jahaan, es_speak: Sha Yaján, what: Mughal emperor}
+  - {latin: Gulabo Sapera, devanagari: गुलाबो सपेरा, en_speak: Gulaabo Sapera, es_speak: Gulábo Sapéra, what: Kalbelia dancer}
+  - {latin: Kanipa, devanagari: कानीपाव, en_speak: Kaaneepaav, es_speak: Kanípa, what: Nath guru in Kalbelia origin story}
+  - {latin: dal baati churma, devanagari: दाल बाटी चूरमा, en_speak: daal baati choorma, es_speak: dal báti chúrma, what: dish}
+  - {latin: gatte ki sabzi, devanagari: गट्टे की सब्ज़ी, en_speak: gutte ki sabzi, es_speak: gáte ki sábsi, what: dish}
+  - {latin: bajre ki roti, devanagari: बाजरे की रोटी, en_speak: bajra ki roti, es_speak: báyre ki róti, what: millet bread}
+  - {latin: manuhar, devanagari: मनुहार, en_speak: manuhaar, es_speak: manujár, what: hospitality custom}
+  - {latin: ghagra, devanagari: घाघरा, en_speak: ghaagra, es_speak: gágra, what: long skirt}
+  - {latin: pattal, devanagari: पत्तल, en_speak: pattal, es_speak: pátal, what: leaf plate}
+  - {latin: tonga, devanagari: तांगा, en_speak: taanga, es_speak: tónga, what: horse cart}
+  - {latin: Mewar, devanagari: मेवाड़, en_speak: Mewaar, es_speak: Meuár, what: historic kingdom}
+  - {latin: dhol, devanagari: ढोल, en_speak: dhohl, es_speak: dol, what: drum}
+  - {latin: mehendi, devanagari: मेहंदी, en_speak: mehendi, es_speak: meéndi, what: henna}
+  - {latin: Vaswani, devanagari: वासवानी, en_speak: Vaaswaani, es_speak: Vasuáni, what: founding family}

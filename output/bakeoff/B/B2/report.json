@@ -1,0 +1,177 @@
+{
+  "summary": {
+    "title": "B2: A1 Maya, devanagari form",
+    "clips": 4,
+    "passed": 4,
+    "mean_clarity": 0.961,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 1.64,
+    "max_drift": 0.073,
+    "drifted": []
+  },
+  "rows": [
+    {
+      "clarity": 0.889,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "चोखी ढाणी",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/B/B2/line_01_M.wav",
+      "script": "अरे वाह, आ गए हम! ये है चोखी ढाणी। एक्चुअली ये कोई पुराना गाँव नहीं है, ये बेसिकली एक पूरा एक्सपीरियंस है।",
+      "transcript": "अरे वाह, आ गए हम, ये है चोखी ढानी, एक्चली ये कोई पुराना गाउ नहीं है, ये बेसिकली एक पूरा experience है।",
+      "audio": {
+        "duration_s": 8.72,
+        "rms": 0.0556,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.003,
+        "sec_per_word": 0.396,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 14.6,
+      "x_realtime": 1.68,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.889,
+          "passed": true,
+          "transcript": "अरे वाह, आ गए हम, ये है चोखी ढानी, एक्चली ये कोई पुराना गाउ नहीं है, ये बेसिकली एक पूरा experience है।",
+          "gen_s": 14.6
+        }
+      ],
+      "line_id": 1,
+      "host": "M",
+      "setup": "B2",
+      "drift": 0.0
+    },
+    {
+      "clarity": 1.0,
+      "clarity_ok": true,
+      "names": [],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/B/B2/line_04_F.wav",
+      "script": "अच्छा, और ये बना कब था? नाइंटीन नाइंटी में? मतलब ये प्लेस मुझसे भी पुरानी है!",
+      "transcript": "अच्छा और ये बना कब था? 1990 में, मतलब ये प्लेस मुझसे भी पुरानी है।",
+      "audio": {
+        "duration_s": 6.4,
+        "rms": 0.0817,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.005,
+        "sec_per_word": 0.4,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 10.5,
+      "x_realtime": 1.65,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 1.0,
+          "passed": true,
+          "transcript": "अच्छा और ये बना कब था? 1990 में, मतलब ये प्लेस मुझसे भी पुरानी है।",
+          "gen_s": 10.5
+        }
+      ],
+      "line_id": 4,
+      "host": "F",
+      "setup": "B2",
+      "drift": 0.062
+    },
+    {
+      "clarity": 0.987,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "कालबेलिया",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/B/B2/line_06_F.wav",
+      "script": "कालबेलिया! वही ना, जिसमें डांसर्स बिल्कुल साँप की तरह मूव करती हैं? मुझे ये लाइव देखना है, अभी!",
+      "transcript": "काल बेलिया, वही ना, जिसमें डांसर्स बिलकुल साप की तरह मूव करती हैं। मुझे ये लाइव देखना है अभी।",
+      "audio": {
+        "duration_s": 7.76,
+        "rms": 0.0844,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.276,
+        "sec_per_word": 0.431,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 12.4,
+      "x_realtime": 1.59,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.987,
+          "passed": true,
+          "transcript": "काल बेलिया, वही ना, जिसमें डांसर्स बिलकुल साप की तरह मूव करती हैं। मुझे ये लाइव देखना है अभी।",
+          "gen_s": 12.4
+        }
+      ],
+      "line_id": 6,
+      "host": "F",
+      "setup": "B2",
+      "drift": 0.052
+    },
+    {
+      "clarity": 0.968,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "कठपुतली",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/B/B2/line_12_F.wav",
+      "script": "ठीक है, मैं कन्विंस्ड हूँ। पहले कठपुतली का शो, फिर कैमल राइड, और फिर सीधा खाना। चलो!",
+      "transcript": "ठीक है, मैं कन्मिन्स्ट हूँ। पहले कटपुतली का शो, फिर कैमल राइड और फिर सीधा खाना। चलो।",
+      "audio": {
+        "duration_s": 7.36,
+        "rms": 0.0827,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.126,
+        "sec_per_word": 0.433,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 12.0,
+      "x_realtime": 1.63,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.968,
+          "passed": true,
+          "transcript": "ठीक है, मैं कन्मिन्स्ट हूँ। पहले कटपुतली का शो, फिर कैमल राइड और फिर सीधा खाना। चलो।",
+          "gen_s": 12.0
+        }
+      ],
+      "line_id": 12,
+      "host": "F",
+      "setup": "B2",
+      "drift": 0.073
+    }
+  ]
+}
