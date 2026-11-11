@@ -59,3 +59,13 @@ PLAN.md
 output/bakeoff/**/*.wav
 output/bakeoff/**/_takes/
 output/blind/
+output/bakeoff/**/line_*.json
+output/bakeoff/audition/*/*/
+!output/bakeoff/audition/*/*/report.*
+output/name_check/
+output/*.log
+places/*/runs/*/clips/
+places/*/runs/*/episode.*
+voices/refs/*/candidates/*.wav
+voices/refs/hinglish/candidates/
+output/llm_spend.json
