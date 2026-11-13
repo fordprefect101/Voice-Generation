@@ -139,13 +139,40 @@ Scored against one common reference (the mixed text), since each form's own spel
   share 11% (warning). Judge 3.57/5 - exactly the same as the hand-written script, so the judge does not
   separate them yet; calibration (H4) is needed before trusting it.
 
+### Expressiveness (Parth 2026-11-13: both Hinglish episodes "fail in expressiveness"; plan approved)
+- Cause found: in Round C every expressiveness lever was off - no tags (setups had tags: false and the
+  direct stage stripped them), references picked for clarity only, default (cautious) sampling.
+- Average pitch range per turn (semitones), first 14 turns: Hinglish Fish 7.6, Hinglish Maya 10.0,
+  English Fish 10.7 (kept its tags), English Maya 13.0.
+- Picking voices by clarity picked the flattest ones: of 9 female Maya voices Vrinda is the least
+  lively (pitch range 8.5); Abhay is 8th of 10 males. Liveliest adults: Vaidehi (14.5), Anirban (13.9).
+- New: pipeline/hinglish_director.py tags each line (emotion, intensity, [emphasis], pauses) without
+  changing words; 12/12 test lines directed with no fallback. Mapped per engine (Fish free-form tags,
+  Maya [excited]/[laughs]/[whispers]/[pause], Rumik description + <laugh>/<chuckle>).
+- Lively Fish references (voices/refs/hinglish_lively/, picked by pitch movement among clear takes):
+  Anirban 16.6 st (old Abhay ref 10.9), Vaidehi 15.9 st (old Vrinda ref 9.1).
+- Rumik OSS-1 downloaded (7.2 GB); total new downloads now ~18.8 GB of the 20 GB budget.
+- Round D (lines 1, 2, 5, 6, 8, 11), all clips pass listen-back:
+| Setup | Clips | Pitch range | Pitch move | Loud range | x real time |
+|---|---|---|---|---|---|
+| A1 Maya Abhay/Vrinda, no tags (baseline) | 6 | 9.8 | 0.54 | 20.8 | 1.7 |
+| A4 Fish clarity refs, no tags (baseline) | 6 | 8.0 | 0.52 | 20.0 | 10.4 |
+| D1 Fish lively refs + director tags + temp 0.9 | 6 | 11.8 | 0.74 | 21.0 | 14.1 |
+| D2 Maya Anirban/Vaidehi + director tags | 6 | 10.3 | 0.66 | 20.7 | 1.7 |
+| D3 Rumik Ira (female lines) | 3 | 11.9 | 0.69 | 23.5 | 16.9 |
+| D4 Rumik Siya (female lines) | 3 | 8.5 | 0.60 | 24.2 | 19.7 |
+- Measurement only; Parth judges on output/blind/h2_expressive/index.html (30 clips, blind).
+- Rumik on the Mac: ~1.5-2.5 min per clip (17-20x real time); female voices only.
+
 ## Spend estimate (OpenAI)
 
-USD 1.17 (output/llm_spend.json; high fallback prices)
+USD 1.21 (output/llm_spend.json; high fallback prices)
 
 ## Open questions for Parth
 
 0. The listening session: output/blind/review/index.html (links to the clip page and script page).
+0b. Expressiveness page (shorter, newer): output/blind/h2_expressive/index.html. Also wanted: the
+    Gemini audio Parth likes, as the measurable target.
 
 1. RESOLVED 2026-11-12: the key in `.env` is valid. `~/.zshrc` exports an older OPENAI_API_KEY
    (84 chars, not "sk-") that overrode it. pipeline/llm.py and director_common.py now let `.env` win.

@@ -33,12 +33,14 @@ class FishMLX(VoiceEngine):
             self._ref_cache[path] = load_audio(path, sample_rate=self.sample_rate)
         return self._ref_cache[path]
 
-    def synthesize(self, text: str, voice: Voice, *, lang: str = "hi", seed: int = 0) -> np.ndarray:
+    def synthesize(self, text: str, voice: Voice, *, lang: str = "hi", seed: int = 0, **gen) -> np.ndarray:
         """With a reference clip: copy that voice. Without one: Fish invents a voice
         (voice design; each seed gives a different voice)."""
         self.load()
         seed_everything(seed)
+        gen.pop("description", None)
         kw = {"ref_audio": self._ref(voice.ref_audio), "ref_text": voice.ref_text} if voice.ref_audio else {}
+        kw.update(gen)
         results = self._model.generate(text=text, verbose=False, **kw)
         return collect_audio(results)
 

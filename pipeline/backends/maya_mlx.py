@@ -32,10 +32,11 @@ class MayaMLX(VoiceEngine):
         v = getattr(self._model, "voices", [])
         return list(v.keys()) if isinstance(v, dict) else list(v)
 
-    def synthesize(self, text: str, voice: Voice, *, lang: str = "hi", seed: int = 0) -> np.ndarray:
+    def synthesize(self, text: str, voice: Voice, *, lang: str = "hi", seed: int = 0, **gen) -> np.ndarray:
         self.load()
         seed_everything(seed)
-        kw: dict = {"lang_code": lang}
+        gen.pop("description", None)
+        kw: dict = {"lang_code": lang, **gen}
         if voice.ref_audio:
             kw.update(ref_audio=voice.ref_audio, ref_text=voice.ref_text,
                       ref_lang=voice.ref_lang or lang)

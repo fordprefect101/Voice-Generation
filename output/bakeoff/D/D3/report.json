@@ -1,0 +1,135 @@
+{
+  "summary": {
+    "title": "D3: Rumik, Ira (female lines only), emotion description per line",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.918,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 16.86,
+    "max_drift": 0.119,
+    "drifted": []
+  },
+  "rows": [
+    {
+      "clarity": 0.889,
+      "clarity_ok": true,
+      "names": [],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/D/D3/line_02_F.wav",
+      "script": "रुको रुको! तो ये सिर्फ़ tourist spot नहीं है? मुझे तो लगा था बस photo खिंचवाने की जगह होगी।",
+      "transcript": "रुको रुको तो ये सिर्फ टूरिस्पॉट नहीं है, मुझे तो लगा था बस फोडो खिचवाने की ज़िदा होगी।",
+      "audio": {
+        "duration_s": 6.48,
+        "rms": 0.1351,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.009,
+        "sec_per_word": 0.341,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 89.3,
+      "x_realtime": 13.78,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.889,
+          "passed": true,
+          "transcript": "रुको रुको तो ये सिर्फ टूरिस्पॉट नहीं है, मुझे तो लगा था बस फोडो खिचवाने की ज़िदा होगी।",
+          "gen_s": 89.3
+        }
+      ],
+      "line_id": 2,
+      "host": "F",
+      "setup": "D3",
+      "drift": 0.119
+    },
+    {
+      "clarity": 0.883,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "कालबेलिया",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/D/D3/line_06_F.wav",
+      "script": "कालबेलिया! वही ना, जिसमें dancers बिल्कुल साँप की तरह move करती हैं? मुझे ये live देखना है, अभी!",
+      "transcript": "काल बेलिया, वही न, जिसमें डांसर्स बिलकुल साप की तरह मूव करती हैं। मुझे लाइव देखना है अभी।",
+      "audio": {
+        "duration_s": 7.52,
+        "rms": 0.1058,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.002,
+        "sec_per_word": 0.418,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 148.7,
+      "x_realtime": 19.77,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.883,
+          "passed": true,
+          "transcript": "काल बेलिया, वही न, जिसमें डांसर्स बिलकुल साप की तरह मूव करती हैं। मुझे लाइव देखना है अभी।",
+          "gen_s": 148.7
+        }
+      ],
+      "line_id": 6,
+      "host": "F",
+      "setup": "D3",
+      "drift": 0.079
+    },
+    {
+      "clarity": 0.981,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "गट्टे की सब्ज़ी",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/D/D3/line_08_F.wav",
+      "script": "मतलब diet आज छुट्टी पर है! और वो गट्टे की सब्ज़ी? सुना है वो भी must-try है।",
+      "transcript": "मतलब डायेट आज छुट्टी पर है और वो गट्टे की सबजी, सुना है वो भी must try है।",
+      "audio": {
+        "duration_s": 8.08,
+        "rms": 0.1079,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.002,
+        "sec_per_word": 0.475,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 137.7,
+      "x_realtime": 17.04,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.981,
+          "passed": true,
+          "transcript": "मतलब डायेट आज छुट्टी पर है और वो गट्टे की सबजी, सुना है वो भी must try है।",
+          "gen_s": 137.7
+        }
+      ],
+      "line_id": 8,
+      "host": "F",
+      "setup": "D3",
+      "drift": 0.093
+    }
+  ]
+}

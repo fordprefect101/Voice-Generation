@@ -25,8 +25,8 @@ class RumikMLX(VoiceEngine):
             from mlx_audio.tts.utils import load
             self._model = load(self.model_id)
 
-    def synthesize(self, text: str, voice: Voice, *, lang: str = "hi", seed: int = 0) -> np.ndarray:
+    def synthesize(self, text: str, voice: Voice, *, lang: str = "hi", seed: int = 0, **gen) -> np.ndarray:
         self.load()
         seed_everything(seed)
-        return collect_audio(self._model.generate(
-            text, voice=voice.builtin, description=voice.description))
+        description = gen.pop("description", None) or voice.description
+        return collect_audio(self._model.generate(text, voice=voice.builtin, description=description, **gen))

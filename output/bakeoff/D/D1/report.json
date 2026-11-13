@@ -1,0 +1,265 @@
+{
+  "summary": {
+    "title": "D1: Fish, lively refs (Anirban/Vaidehi via Maya), director tags, temperature 0.9",
+    "clips": 6,
+    "passed": 6,
+    "mean_clarity": 0.939,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 14.11,
+    "max_drift": 0.105,
+    "drifted": []
+  },
+  "rows": [
+    {
+      "clarity": 0.926,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "चोखी ढाणी",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/D/D1/line_01_M.wav",
+      "script": "अरे वाह, आ गए हम! ये है चोखी ढाणी। Actually ये कोई पुराना गाँव नहीं है, ये basically एक पूरा experience है।",
+      "transcript": "अरे वा, आ गए हम, ये है चोखी ढानी, एक्चली ये कोई पुराना गाउं नहीं है, ये basically एक पूरा experience है।",
+      "audio": {
+        "duration_s": 8.13,
+        "rms": 0.0227,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.006,
+        "sec_per_word": 0.369,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 106.2,
+      "x_realtime": 13.06,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.926,
+          "passed": true,
+          "transcript": "अरे वा, आ गए हम, ये है चोखी ढानी, एक्चली ये कोई पुराना गाउं नहीं है, ये basically एक पूरा experience है।",
+          "gen_s": 106.2
+        }
+      ],
+      "line_id": 1,
+      "host": "M",
+      "setup": "D1",
+      "drift": 0.078
+    },
+    {
+      "clarity": 0.972,
+      "clarity_ok": true,
+      "names": [],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/D/D1/line_02_F.wav",
+      "script": "रुको रुको! तो ये सिर्फ़ tourist spot नहीं है? मुझे तो लगा था बस photo खिंचवाने की जगह होगी।",
+      "transcript": "रुको रुको, तो ये सिफ टूरिस्ट स्पॉट नहीं है, मुझे तो लगा था बस फोटो खिंचवाने की जगा होगी।",
+      "audio": {
+        "duration_s": 5.9,
+        "rms": 0.0476,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.002,
+        "sec_per_word": 0.31,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 105.1,
+      "x_realtime": 17.82,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.972,
+          "passed": true,
+          "transcript": "रुको रुको, तो ये सिफ टूरिस्ट स्पॉट नहीं है, मुझे तो लगा था बस फोटो खिंचवाने की जगा होगी।",
+          "gen_s": 105.1
+        }
+      ],
+      "line_id": 2,
+      "host": "F",
+      "setup": "D1",
+      "drift": 0.059
+    },
+    {
+      "clarity": 0.972,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "ढोल",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "कालबेलिया",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "घूमर",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/D/D1/line_05_M.wav",
+      "script": "सुनो ज़रा… वो ढोल की आवाज़ आ रही है? वहाँ कालबेलिया dance चल रहा है, और उसके बाद घूमर होगा।",
+      "transcript": "सुनो जरा, वो ढोल की आवाज आ रही है, वहां कालबे लिया डैंस चल रहा है और उसके बाद घूमर होगा।",
+      "audio": {
+        "duration_s": 7.11,
+        "rms": 0.0255,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.002,
+        "sec_per_word": 0.355,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 99.5,
+      "x_realtime": 14.01,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.972,
+          "passed": true,
+          "transcript": "सुनो जरा, वो ढोल की आवाज आ रही है, वहां कालबे लिया डैंस चल रहा है और उसके बाद घूमर होगा।",
+          "gen_s": 99.5
+        }
+      ],
+      "line_id": 5,
+      "host": "M",
+      "setup": "D1",
+      "drift": 0.105
+    },
+    {
+      "clarity": 0.909,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "कालबेलिया",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/D/D1/line_06_F.wav",
+      "script": "कालबेलिया! वही ना, जिसमें dancers बिल्कुल साँप की तरह move करती हैं? मुझे ये live देखना है, अभी!",
+      "transcript": "काल बेलिया, वही ना जिसमें डांसर्स बिलकुल साम की तरह मूव करती हैं। मुझे ये लाइव देखना है अभी।",
+      "audio": {
+        "duration_s": 6.46,
+        "rms": 0.0575,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.002,
+        "sec_per_word": 0.359,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 94.8,
+      "x_realtime": 14.68,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.909,
+          "passed": true,
+          "transcript": "काल बेलिया, वही ना जिसमें डांसर्स बिलकुल साम की तरह मूव करती हैं। मुझे ये लाइव देखना है अभी।",
+          "gen_s": 94.8
+        }
+      ],
+      "line_id": 6,
+      "host": "F",
+      "setup": "D1",
+      "drift": 0.057
+    },
+    {
+      "clarity": 0.942,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "गट्टे की सब्ज़ी",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/D/D1/line_08_F.wav",
+      "script": "मतलब diet आज छुट्टी पर है! और वो गट्टे की सब्ज़ी? सुना है वो भी must-try है।",
+      "transcript": "मतलब डायेट आज चुट्टी पेर है और वो गट्टे की सबजी सुना है वो भी must try है।",
+      "audio": {
+        "duration_s": 6.78,
+        "rms": 0.0456,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.001,
+        "sec_per_word": 0.399,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 94.4,
+      "x_realtime": 13.92,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.942,
+          "passed": true,
+          "transcript": "मतलब डायेट आज चुट्टी पेर है और वो गट्टे की सबजी सुना है वो भी must try है।",
+          "gen_s": 94.4
+        }
+      ],
+      "line_id": 8,
+      "host": "F",
+      "setup": "D1",
+      "drift": 0.052
+    },
+    {
+      "clarity": 0.913,
+      "clarity_ok": true,
+      "names": [],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/D/D1/line_11_M.wav",
+      "script": "शाम होते ही पूरा गाँव सैकड़ों दीयों और लालटेन से जगमगा उठता है। उस time बस रुककर चारों तरफ़ देखना… सच में कुछ अलग ही feel आता है।",
+      "transcript": "शाम होते ही पूरा गाउं, सैक्रों दियों और लालतिन से जगमगा उठता है। उस टाइम बस रुक कर चारों तरफ देखना। सच में कुछ अलगी फील आता है।",
+      "audio": {
+        "duration_s": 8.59,
+        "rms": 0.0353,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.002,
+        "sec_per_word": 0.307,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 95.9,
+      "x_realtime": 11.16,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.913,
+          "passed": true,
+          "transcript": "शाम होते ही पूरा गाउं, सैक्रों दियों और लालतिन से जगमगा उठता है। उस टाइम बस रुक कर चारों तरफ देखना। सच में कुछ अलगी फील आता है।",
+          "gen_s": 95.9
+        }
+      ],
+      "line_id": 11,
+      "host": "M",
+      "setup": "D1",
+      "drift": 0.07
+    }
+  ]
+}

@@ -64,7 +64,7 @@ def _rank(row: dict) -> tuple:
 
 
 def run_line(engine, voice: Voice, text: str, names: list[str], out_wav: Path, *,
-             lang: str = "hi", asr_lang: str = "hi", tries: int = MAX_TRIES) -> dict:
+             lang: str = "hi", asr_lang: str = "hi", tries: int = MAX_TRIES, gen: dict | None = None) -> dict:
     """Generate up to `tries` takes; keep the best by listen-back."""
     report_path = out_wav.with_suffix(".json")
     if out_wav.exists() and report_path.exists():
@@ -75,7 +75,7 @@ def run_line(engine, voice: Voice, text: str, names: list[str], out_wav: Path, *
     best = None
     for seed in range(tries):
         t0 = time.time()
-        audio = engine.synthesize(text, voice, lang=lang, seed=seed)
+        audio = engine.synthesize(text, voice, lang=lang, seed=seed, **(gen or {}))
         gen_s = time.time() - t0
         take = engine.write(audio, tmp_dir / f"{out_wav.stem}_seed{seed}.wav")
         row = score_clip(take, text, names=names, language=asr_lang)
@@ -163,16 +163,26 @@ def run_setup(name: str, setup: dict, lines: list[dict], out_dir: Path, *,
     own = engine is None
     engine = engine or get_engine(setup["engine"], setup.get("model"))
     voices = {h: voice_from(v) for h, v in setup["voices"].items()}
+    directed = {}
+    if setup.get("directed"):
+        from pipeline.hinglish_director import for_engine
+        directed = {d["id"]: d for d in json.loads((ROOT / "evals" / "hinglish_lines_directed.json").read_text(encoding="utf-8"))}
     rows = []
     only_lines = set(setup.get("lines") or [])
     for line in lines:
         host = line["host"]
         if host not in voices or (only_lines and line["id"] not in only_lines):
             continue
-        text = line_text(line, setup.get("form", form), setup.get("tags", tags), setup["engine"])
+        gen = dict(setup.get("gen") or {})
+        if directed:
+            text, desc = for_engine(directed[line["id"]], setup["engine"])
+            if desc:
+                gen["description"] = desc
+        else:
+            text = line_text(line, setup.get("form", form), setup.get("tags", tags), setup["engine"])
         r = run_line(engine, voices[host], text, line.get("names") or [],
                      out_dir / f"line_{line['id']:02d}_{host}.wav",
-                     lang=setup.get("lang", "hi"))
+                     lang=setup.get("lang", "hi"), gen=gen)
         r.update({"line_id": line["id"], "host": host, "setup": name})
         rows.append(r)
         print(f"  [{name}] line {line['id']:>2} {host}: clarity={r['clarity']:.2f} "
@@ -246,36 +256,48 @@ def run_round(round_id: str, only: list[str] | None) -> None:
 REF_DIR = ROOT / "voices" / "refs" / "hinglish"
 
 
-def make_refs(male: str, female: str, takes: int = 4) -> None:
+def make_refs(male: str, female: str, takes: int = 4, lively: bool = False) -> None:
     """Step 2.4: native-Hindi Maya voices speak the Hinglish reference lines.
 
     The take with the best listen-back clarity becomes voices/refs/hinglish/<host>_ref.wav,
     with its exact text in ref_texts.json (Fish needs the transcript next to the clip).
     """
+    """lively=True: an [excited] tag on the line, and among takes that pass listen-back the one
+    with the widest pitch range wins (expressiveness plan, step 3). Saved to voices/refs/hinglish_lively/."""
+    from evals.delivery_metrics import measure
+    ref_dir = ROOT / "voices" / "refs" / ("hinglish_lively" if lively else "hinglish")
     hosts = yaml.safe_load((ROOT / "config" / "hindi_hosts.yaml").read_text(encoding="utf-8"))
     engine = get_engine("maya_mlx")
-    REF_DIR.mkdir(parents=True, exist_ok=True)
+    ref_dir.mkdir(parents=True, exist_ok=True)
     texts, report = {}, {}
     for key, voice_name in (("male", male), ("female", female)):
         text = " ".join(hosts[key]["hinglish_ref_sample"].split())
+        spoken = f"[excited] {text}" if lively else text
         rows = []
         for seed in range(takes):
-            wav = REF_DIR / "candidates" / f"{voice_name}_take{seed:02d}.wav"
-            engine.write(engine.synthesize(text, Voice(builtin=voice_name), lang="hi", seed=seed), wav)
+            wav = ref_dir / "candidates" / f"{voice_name}_take{seed:02d}.wav"
+            engine.write(engine.synthesize(spoken, Voice(builtin=voice_name), lang="hi", seed=seed), wav)
             r = score_clip(wav, text, names=["चोखी ढाणी"] if key == "male" else ["कालबेलिया"])
+            m = measure(wav)
             rows.append({"seed": seed, "clip": str(wav.relative_to(ROOT)), "clarity": r["clarity"],
-                         "passed": r["passed"], "duration_s": r["audio"]["duration_s"], "transcript": r["transcript"]})
-            print(f"  {key} {voice_name} take {seed}: clarity={r['clarity']:.2f} pass={r['passed']} {r['audio']['duration_s']}s")
-        best = max(rows, key=lambda r: (r["passed"], r["clarity"]))
-        shutil.copy(ROOT / best["clip"], REF_DIR / f"{key}_ref.wav")
+                         "passed": r["passed"], "duration_s": r["audio"]["duration_s"], "transcript": r["transcript"],
+                         "pitch_range_st": m["pitch_range_st"], "pitch_move_st": m["pitch_move_st"]})
+            print(f"  {key} {voice_name} take {seed}: clarity={r['clarity']:.2f} pass={r['passed']} "
+                  f"pitch_range={m['pitch_range_st']} {r['audio']['duration_s']}s", flush=True)
+        if lively:
+            best = max(rows, key=lambda r: (r["passed"], r["pitch_range_st"] + 5 * r["pitch_move_st"]))
+        else:
+            best = max(rows, key=lambda r: (r["passed"], r["clarity"]))
+        shutil.copy(ROOT / best["clip"], ref_dir / f"{key}_ref.wav")
         texts[key] = text
         report[key] = {"voice": voice_name, "best": best, "takes": rows}
     engine.unload()
-    (REF_DIR / "ref_texts.json").write_text(json.dumps(
+    (ref_dir / "ref_texts.json").write_text(json.dumps(
         {**texts, "backend": "maya_mlx", "model": engine.model_id, "language": "hi", "script": "mixed",
-         "voices": {"male": male, "female": female}}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (REF_DIR / "takes.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print("Wrote", REF_DIR / "male_ref.wav", REF_DIR / "female_ref.wav")
+         "voices": {"male": male, "female": female}, "picked_by": "liveliness" if lively else "clarity"},
+        ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (ref_dir / "takes.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print("Wrote", ref_dir / "male_ref.wav", ref_dir / "female_ref.wav")
 
 
 DESIGN_LINES = {
@@ -329,6 +351,8 @@ def main() -> None:
     rf = sub.add_parser("refs")
     rf.add_argument("--male", required=True)
     rf.add_argument("--female", required=True)
+    rf.add_argument("--takes", type=int, default=4)
+    rf.add_argument("--lively", action="store_true")
     a = sub.add_parser("audition")
     a.add_argument("--engine", default="maya_mlx")
     a.add_argument("--male", default="", help="comma list; default from the matrix file")
@@ -340,7 +364,7 @@ def main() -> None:
     if args.mode == "design":
         design(args.lang, args.tries, [h for h in args.hosts.split(",") if h] or None, args.first_seed)
     elif args.mode == "refs":
-        make_refs(args.male, args.female)
+        make_refs(args.male, args.female, args.takes, args.lively)
     elif args.mode == "audition":
         matrix = yaml.safe_load(MATRIX.read_text(encoding="utf-8"))
         cand = matrix["audition"][args.engine]

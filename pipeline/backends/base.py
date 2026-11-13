@@ -46,8 +46,9 @@ class VoiceEngine(ABC):
     def load(self) -> None: ...
 
     @abstractmethod
-    def synthesize(self, text: str, voice: Voice, *, lang: str = "hi", seed: int = 0) -> np.ndarray:
-        """Return mono float32 audio at self.sample_rate."""
+    def synthesize(self, text: str, voice: Voice, *, lang: str = "hi", seed: int = 0, **gen) -> np.ndarray:
+        """Return mono float32 audio at self.sample_rate. `gen` holds engine sampling
+        settings (temperature, top_p, ...) and, for Rumik, a per-line `description`."""
 
     def unload(self) -> None:
         self._model = None

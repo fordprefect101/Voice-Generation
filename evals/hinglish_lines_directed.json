@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "host": "M",
+    "text": "अरे वाह, आ गए हम! ये है चोखी ढाणी। Actually ये कोई पुराना गाँव नहीं है, ये basically एक पूरा experience है।",
+    "emotion": "excited",
+    "intensity": 2,
+    "fish_text": "[excited] अरे वाह, आ गए हम! ये है [emphasis] चोखी ढाणी। Actually ये कोई पुराना गाँव नहीं है, ये basically एक [emphasis] पूरा experience है।",
+    "director_fallback": false
+  },
+  {
+    "id": 2,
+    "host": "F",
+    "text": "रुको रुको! तो ये सिर्फ़ tourist spot नहीं है? मुझे तो लगा था बस photo खिंचवाने की जगह होगी।",
+    "emotion": "surprised",
+    "intensity": 2,
+    "fish_text": "[surprised] रुको रुको! तो ये सिर्फ़ [emphasis] tourist spot नहीं है? मुझे तो लगा था बस photo खिंचवाने की जगह होगी।",
+    "director_fallback": false
+  },
+  {
+    "id": 3,
+    "host": "M",
+    "text": "बिल्कुल नहीं। चोखी ढाणी का मतलब ही है \"अच्छा गाँव\", और ये जयपुर से करीब बीस किलोमीटर दूर, टोंक रोड पर है।",
+    "emotion": "warm",
+    "intensity": 2,
+    "fish_text": "[warm] बिल्कुल नहीं। चोखी ढाणी का मतलब ही है [emphasis] \"अच्छा गाँव\", और ये [emphasis] जयपुर से करीब बीस किलोमीटर दूर, टोंक रोड पर है।",
+    "director_fallback": false
+  },
+  {
+    "id": 4,
+    "host": "F",
+    "text": "अच्छा, और ये बना कब था? Nineteen ninety में? मतलब ये place मुझसे भी पुरानी है!",
+    "emotion": "amused",
+    "intensity": 2,
+    "fish_text": "[chuckle] अच्छा, और ये बना कब था? [emphasis] Nineteen ninety में? मतलब ये place [emphasis] मुझसे भी पुरानी है!",
+    "director_fallback": false
+  },
+  {
+    "id": 5,
+    "host": "M",
+    "text": "सुनो ज़रा… वो ढोल की आवाज़ आ रही है? वहाँ कालबेलिया dance चल रहा है, और उसके बाद घूमर होगा।",
+    "emotion": "curious",
+    "intensity": 2,
+    "fish_text": "[low voice] सुनो ज़रा… [short pause] वो ढोल की आवाज़ आ रही है? वहाँ [emphasis] कालबेलिया dance चल रहा है, और उसके बाद [emphasis] घूमर होगा।",
+    "director_fallback": false
+  },
+  {
+    "id": 6,
+    "host": "F",
+    "text": "कालबेलिया! वही ना, जिसमें dancers बिल्कुल साँप की तरह move करती हैं? मुझे ये live देखना है, अभी!",
+    "emotion": "excited",
+    "intensity": 3,
+    "fish_text": "[excited] कालबेलिया! वही ना, जिसमें dancers बिल्कुल साँप की तरह move करती हैं? मुझे ये [emphasis] live देखना है, [emphasis] अभी!",
+    "director_fallback": false
+  },
+  {
+    "id": 7,
+    "host": "M",
+    "text": "और खाने की बात करें, तो यहाँ का star है दाल बाटी चूरमा। बाटी को घी में डुबोकर serve करते हैं, और believe me, एक से काम नहीं चलेगा।",
+    "emotion": "excited",
+    "intensity": 2,
+    "fish_text": "[warm] और खाने की बात करें, तो यहाँ का star है [emphasis] दाल बाटी चूरमा। बाटी को घी में डुबोकर serve करते हैं, और believe me, [emphasis] एक से काम नहीं चलेगा।",
+    "director_fallback": false
+  },
+  {
+    "id": 8,
+    "host": "F",
+    "text": "मतलब diet आज छुट्टी पर है! और वो गट्टे की सब्ज़ी? सुना है वो भी must-try है।",
+    "emotion": "amused",
+    "intensity": 2,
+    "fish_text": "[chuckle] मतलब diet आज [emphasis] छुट्टी पर है! और वो [emphasis] गट्टे की सब्ज़ी? सुना है वो भी must-try है।",
+    "director_fallback": false
+  },
+  {
+    "id": 9,
+    "host": "M",
+    "text": "है ना! और यहाँ एक चीज़ होती है, मनुहार। मतलब serve करने वाले तुम्हें प्यार से ज़बरदस्ती खिलाएँगे। मना करोगे, तो भी एक और रोटी आ जाएगी।",
+    "emotion": "teasing",
+    "intensity": 2,
+    "fish_text": "[playful] है ना! और यहाँ एक चीज़ होती है, [emphasis] मनुहार। मतलब serve करने वाले तुम्हें प्यार से [emphasis] ज़बरदस्ती खिलाएँगे। मना करोगे, तो भी एक और रोटी आ जाएगी।",
+    "director_fallback": false
+  },
+  {
+    "id": 10,
+    "host": "F",
+    "text": "ये तो बिल्कुल मेरी नानी के घर जैसा है। वहाँ भी \"बस एक और\" कभी एक पर नहीं रुकता।",
+    "emotion": "warm",
+    "intensity": 2,
+    "fish_text": "[warm] ये तो बिल्कुल मेरी [emphasis] नानी के घर जैसा है। वहाँ भी \"बस एक और\" कभी [emphasis] एक पर नहीं रुकता।",
+    "director_fallback": false
+  },
+  {
+    "id": 11,
+    "host": "M",
+    "text": "शाम होते ही पूरा गाँव सैकड़ों दीयों और लालटेन से जगमगा उठता है। उस time बस रुककर चारों तरफ़ देखना… सच में कुछ अलग ही feel आता है।",
+    "emotion": "awed",
+    "intensity": 3,
+    "fish_text": "[soft awe] शाम होते ही पूरा गाँव [emphasis] सैकड़ों दीयों और लालटेन से जगमगा उठता है। उस time बस रुककर चारों तरफ़ देखना… [short pause] सच में कुछ [emphasis] अलग ही feel आता है।",
+    "director_fallback": false
+  },
+  {
+    "id": 12,
+    "host": "F",
+    "text": "ठीक है, मैं convinced हूँ। पहले कठपुतली का show, फिर camel ride, और फिर सीधा खाना। चलो!",
+    "emotion": "excited",
+    "intensity": 2,
+    "fish_text": "[excited] ठीक है, मैं [emphasis] convinced हूँ। पहले कठपुतली का show, फिर camel ride, और फिर [emphasis] सीधा खाना। चलो!",
+    "director_fallback": false
+  }
+]

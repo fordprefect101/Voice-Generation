@@ -1,0 +1,46 @@
+{
+  "D1": {
+    "title": "D1: Fish, lively refs (Anirban/Vaidehi via Maya), director tags, temperature 0.9",
+    "clips": 6,
+    "passed": 6,
+    "mean_clarity": 0.939,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 14.11,
+    "max_drift": 0.105,
+    "drifted": []
+  },
+  "D2": {
+    "title": "D2: Maya, Anirban + Vaidehi, director tags",
+    "clips": 6,
+    "passed": 6,
+    "mean_clarity": 0.93,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 1.67,
+    "max_drift": 0.181,
+    "drifted": []
+  },
+  "D3": {
+    "title": "D3: Rumik, Ira (female lines only), emotion description per line",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.918,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 16.86,
+    "max_drift": 0.119,
+    "drifted": []
+  },
+  "D4": {
+    "title": "D4: Rumik, Siya (female lines only), emotion description per line",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.919,
+    "names_failed": [],
+    "mean_tries": 1.33,
+    "mean_x_realtime": 19.74,
+    "max_drift": 0.172,
+    "drifted": []
+  }
+}

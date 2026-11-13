@@ -1,0 +1,142 @@
+{
+  "summary": {
+    "title": "D4: Rumik, Siya (female lines only), emotion description per line",
+    "clips": 3,
+    "passed": 3,
+    "mean_clarity": 0.919,
+    "names_failed": [],
+    "mean_tries": 1.33,
+    "mean_x_realtime": 19.74,
+    "max_drift": 0.172,
+    "drifted": []
+  },
+  "rows": [
+    {
+      "clarity": 0.944,
+      "clarity_ok": true,
+      "names": [],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/D/D4/line_02_F.wav",
+      "script": "रुको रुको! तो ये सिर्फ़ tourist spot नहीं है? मुझे तो लगा था बस photo खिंचवाने की जगह होगी।",
+      "transcript": "रुक रुको, तो ये सिर्फ tourist spot नहीं है, मुझे तो लगा था बस photo खिच्वाने की जगा होगी।",
+      "audio": {
+        "duration_s": 5.84,
+        "rms": 0.0732,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.003,
+        "sec_per_word": 0.307,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 1,
+      "gen_s": 134.7,
+      "x_realtime": 23.07,
+      "tries": 2,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.806,
+          "passed": false,
+          "transcript": "रुको रुको तो ये सिफ टूरे स्पोर्ट में है, मुझे तो लगाता है बस फोटो किछवाने की जगा होगी।",
+          "gen_s": 106.3
+        },
+        {
+          "seed": 1,
+          "clarity": 0.944,
+          "passed": true,
+          "transcript": "रुक रुको, तो ये सिर्फ tourist spot नहीं है, मुझे तो लगा था बस photo खिच्वाने की जगा होगी।",
+          "gen_s": 134.7
+        }
+      ],
+      "line_id": 2,
+      "host": "F",
+      "setup": "D4",
+      "drift": 0.127
+    },
+    {
+      "clarity": 0.87,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "कालबेलिया",
+          "score": 88.9,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/D/D4/line_06_F.wav",
+      "script": "कालबेलिया! वही ना, जिसमें dancers बिल्कुल साँप की तरह move करती हैं? मुझे ये live देखना है, अभी!",
+      "transcript": "काल बिलिया, वो ही न, जिसमें डांसर्स बिलकुल साप की तरह मूव करती हैं। मुझे ये लाइफ देखना है, अभी।",
+      "audio": {
+        "duration_s": 6.88,
+        "rms": 0.056,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.005,
+        "sec_per_word": 0.382,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 147.5,
+      "x_realtime": 21.44,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.87,
+          "passed": true,
+          "transcript": "काल बिलिया, वो ही न, जिसमें डांसर्स बिलकुल साप की तरह मूव करती हैं। मुझे ये लाइफ देखना है, अभी।",
+          "gen_s": 147.5
+        }
+      ],
+      "line_id": 6,
+      "host": "F",
+      "setup": "D4",
+      "drift": 0.104
+    },
+    {
+      "clarity": 0.942,
+      "clarity_ok": true,
+      "names": [
+        {
+          "name": "गट्टे की सब्ज़ी",
+          "score": 81.8,
+          "ok": true
+        }
+      ],
+      "names_ok": true,
+      "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/D/D4/line_08_F.wav",
+      "script": "मतलब diet आज छुट्टी पर है! और वो गट्टे की सब्ज़ी? सुना है वो भी must-try है।",
+      "transcript": "मतलब डाइट आज छुट्टी पर है और वो कट्टी की सबजी सुना है वो भी must try है।",
+      "audio": {
+        "duration_s": 10.72,
+        "rms": 0.0322,
+        "clipped_fraction": 0.0,
+        "tail_ratio": 0.03,
+        "sec_per_word": 0.631,
+        "problems": [],
+        "ok": true
+      },
+      "passed": true,
+      "seed": 0,
+      "gen_s": 157.7,
+      "x_realtime": 14.71,
+      "tries": 1,
+      "attempts": [
+        {
+          "seed": 0,
+          "clarity": 0.942,
+          "passed": true,
+          "transcript": "मतलब डाइट आज छुट्टी पर है और वो कट्टी की सबजी सुना है वो भी must try है।",
+          "gen_s": 157.7
+        }
+      ],
+      "line_id": 8,
+      "host": "F",
+      "setup": "D4",
+      "drift": 0.172
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "male": {
+    "voice": "Anirban",
+    "best": {
+      "seed": 1,
+      "clip": "voices/refs/hinglish_lively/candidates/Anirban_take01.wav",
+      "clarity": 0.954,
+      "passed": true,
+      "duration_s": 11.76,
+      "transcript": "अरे वाह, आ गए हम, ये है चोखी ढानी, पताई यहां की best बात क्या है, शाम होते ही पूरा गाउं जगमगा उठता है, चलो आराम से घूमते हैं, कोई हरी नहीं।",
+      "pitch_range_st": 16.57,
+      "pitch_move_st": 1.024
+    },
+    "takes": [
+      {
+        "seed": 0,
+        "clip": "voices/refs/hinglish_lively/candidates/Anirban_take00.wav",
+        "clarity": 0.954,
+        "passed": true,
+        "duration_s": 11.68,
+        "transcript": "अरे वा, आ गय हम, ये है चोखी ढानी, पता है यहां की best बात क्या है, शाम होते ही पूरा गाउं जगमगा उठता है, चलो आराम से घूनते हैं, कोई हरी नहीं।",
+        "pitch_range_st": 15.7,
+        "pitch_move_st": 0.843
+      },
+      {
+        "seed": 1,
+        "clip": "voices/refs/hinglish_lively/candidates/Anirban_take01.wav",
+        "clarity": 0.954,
+        "passed": true,
+        "duration_s": 11.76,
+        "transcript": "अरे वाह, आ गए हम, ये है चोखी ढानी, पताई यहां की best बात क्या है, शाम होते ही पूरा गाउं जगमगा उठता है, चलो आराम से घूमते हैं, कोई हरी नहीं।",
+        "pitch_range_st": 16.57,
+        "pitch_move_st": 1.024
+      },
+      {
+        "seed": 2,
+        "clip": "voices/refs/hinglish_lively/candidates/Anirban_take02.wav",
+        "clarity": 0.935,
+        "passed": true,
+        "duration_s": 12.4,
+        "transcript": "अरे वा, आ गये हम, ये ये चोकी ढानी, पताए यहां की बेस्ट बात क्या है, शाम होते ही पूरा गाउं जगमगा उठता है। चलो, अराम से घूमते हैं, कोई हरी नहीं।",
+        "pitch_range_st": 16.0,
+        "pitch_move_st": 0.842
+      },
+      {
+        "seed": 3,
+        "clip": "voices/refs/hinglish_lively/candidates/Anirban_take03.wav",
+        "clarity": 0.944,
+        "passed": true,
+        "duration_s": 13.36,
+        "transcript": "अरे वाह, आ गए हम, ये है चोखी ढानी, पता है यहां की best बात क्या है, शाम होते ही पूरा गाउं जगमगा उठता है, चलो अराम से घूंगते हैं, कोई हरी नहीं।",
+        "pitch_range_st": 12.13,
+        "pitch_move_st": 0.857
+      },
+      {
+        "seed": 4,
+        "clip": "voices/refs/hinglish_lively/candidates/Anirban_take04.wav",
+        "clarity": 0.944,
+        "passed": true,
+        "duration_s": 11.36,
+        "transcript": "अरे वाह, आ गए हम, ये है चोखी ढानी, पता है यहां की बेस्ट बात क्या है, शाम होते ही पूरा गाउं जगमगा उठता है, चलो आराम से घूंगते हैं, कोई हरी नहीं।",
+        "pitch_range_st": 12.6,
+        "pitch_move_st": 0.806
+      },
+      {
+        "seed": 5,
+        "clip": "voices/refs/hinglish_lively/candidates/Anirban_take05.wav",
+        "clarity": 0.972,
+        "passed": true,
+        "duration_s": 14.24,
+        "transcript": "अरे वाह, आ गए हम, ये है चोखी ढानी, पता है यहां की बेस्ट बात क्या है, शाम होते ही पूरा गाउं जगमगा उठता है। चलो, आराम से घूमते हैं, कोई हरी नहीं।",
+        "pitch_range_st": 12.56,
+        "pitch_move_st": 0.803
+      }
+    ]
+  },
+  "female": {
+    "voice": "Vaidehi",
+    "best": {
+      "seed": 1,
+      "clip": "voices/refs/hinglish_lively/candidates/Vaidehi_take01.wav",
+      "clarity": 0.942,
+      "passed": true,
+      "duration_s": 10.16,
+      "transcript": "अरे, रुको रुको, ये तो सच में कमाल है, तो ये सिफ शो के लिए नहीं है। हम, ओके, अब काल बेलिया डान्स के बारे में बताओ न, मुझे सच में जानना है।",
+      "pitch_range_st": 15.92,
+      "pitch_move_st": 0.848
+    },
+    "takes": [
+      {
+        "seed": 0,
+        "clip": "voices/refs/hinglish_lively/candidates/Vaidehi_take00.wav",
+        "clarity": 0.894,
+        "passed": true,
+        "duration_s": 11.6,
+        "transcript": "अरे, रुको रुको, ये तो सच में कमाल है, तो ये सिफ शो के लिए नहीं है। ओकी, अब काल बीलिया डैंस के बारे में बताओ ना, मुझे सच में जानना है।",
+        "pitch_range_st": 11.52,
+        "pitch_move_st": 0.852
+      },
+      {
+        "seed": 1,
+        "clip": "voices/refs/hinglish_lively/candidates/Vaidehi_take01.wav",
+        "clarity": 0.942,
+        "passed": true,
+        "duration_s": 10.16,
+        "transcript": "अरे, रुको रुको, ये तो सच में कमाल है, तो ये सिफ शो के लिए नहीं है। हम, ओके, अब काल बेलिया डान्स के बारे में बताओ न, मुझे सच में जानना है।",
+        "pitch_range_st": 15.92,
+        "pitch_move_st": 0.848
+      },
+      {
+        "seed": 2,
+        "clip": "voices/refs/hinglish_lively/candidates/Vaidehi_take02.wav",
+        "clarity": 0.933,
+        "passed": true,
+        "duration_s": 11.12,
+        "transcript": "अरे, रुको रुको, ये तो सच में कमाल है, तो ये सिर्फ शो के लिए नहीं है। ओके, अब काल बेलिया डांस के बारे में बताओ ना, मुझे सच में जानना है।",
+        "pitch_range_st": 13.9,
+        "pitch_move_st": 0.927
+      },
+      {
+        "seed": 3,
+        "clip": "voices/refs/hinglish_lively/candidates/Vaidehi_take03.wav",
+        "clarity": 0.923,
+        "passed": true,
+        "duration_s": 10.56,
+        "transcript": "हरे, रुको रुको, ये तो सच में कमाल है, तो ये सिर्फ शो के लिए नहीं है। ओके, अब काल बेलिया डान्स के बारे में बताओ ना, मुझे सच में जानना है।",
+        "pitch_range_st": 14.0,
+        "pitch_move_st": 0.906
+      },
+      {
+        "seed": 4,
+        "clip": "voices/refs/hinglish_lively/candidates/Vaidehi_take04.wav",
+        "clarity": 0.913,
+        "passed": true,
+        "duration_s": 11.68,
+        "transcript": "अरे, रुको रुको, ये तो सच में कमाल है, तो ये सिर्फ शो के लिए नहीं है। ओकी, अब काल बेलिया डान्स के बारे में बताओ न, मुझे सच में जानना है।",
+        "pitch_range_st": 11.3,
+        "pitch_move_st": 0.725
+      },
+      {
+        "seed": 5,
+        "clip": "voices/refs/hinglish_lively/candidates/Vaidehi_take05.wav",
+        "clarity": 0.923,
+        "passed": true,
+        "duration_s": 10.4,
+        "transcript": "अरे, रुको, रुको, ये तो सच में कमाल है, तो ये सिर्फ शो के लिए नहीं है? ओके, अब काल बेलिया डैंस के बारे में बताओ ना, मुझे सच में जानना है।",
+        "pitch_range_st": 15.0,
+        "pitch_move_st": 0.852
+      }
+    ]
+  }
+}

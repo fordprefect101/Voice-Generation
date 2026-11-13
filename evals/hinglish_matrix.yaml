@@ -76,3 +76,37 @@ rounds:
           F: {ref_audio: voices/refs/hinglish/female_ref.wav, ref_text_file: voices/refs/hinglish/ref_texts.json, ref_text_key: female}
       B5: {label: "A4 Fish, devanagari form", engine: fish_mlx, form: devanagari, lines: [1, 4, 6, 12], voices: *a4}
       B6: {label: "A4 Fish, mixed form + tags", engine: fish_mlx, tags: true, lines: [1, 5, 8, 11], voices: *a4}
+
+  # Round D: expressiveness (approved 2026-11-13). Every lever on: director tags per line
+  # (pipeline/hinglish_director.py), lively voices (Anirban/Vaidehi ranked liveliest by pitch
+  # movement), lively reference clips for Fish, freer sampling. Baselines: A1 and A4 on the same lines.
+  D:
+    form: mixed
+    setups:
+      D1:
+        label: "Fish, lively refs (Anirban/Vaidehi via Maya), director tags, temperature 0.9"
+        engine: fish_mlx
+        directed: true
+        lines: [1, 2, 5, 6, 8, 11]
+        gen: {temperature: 0.9, top_p: 0.85}
+        voices:
+          M: {ref_audio: voices/refs/hinglish_lively/male_ref.wav, ref_text_file: voices/refs/hinglish_lively/ref_texts.json, ref_text_key: male}
+          F: {ref_audio: voices/refs/hinglish_lively/female_ref.wav, ref_text_file: voices/refs/hinglish_lively/ref_texts.json, ref_text_key: female}
+      D2:
+        label: "Maya, Anirban + Vaidehi, director tags"
+        engine: maya_mlx
+        directed: true
+        lines: [1, 2, 5, 6, 8, 11]
+        voices: {M: {builtin: Anirban}, F: {builtin: Vaidehi}}
+      D3:
+        label: "Rumik, Ira (female lines only), emotion description per line"
+        engine: rumik_mlx
+        directed: true
+        lines: [2, 6, 8]
+        voices: {F: {builtin: Ira}}
+      D4:
+        label: "Rumik, Siya (female lines only), emotion description per line"
+        engine: rumik_mlx
+        directed: true
+        lines: [2, 6, 8]
+        voices: {F: {builtin: Siya}}
