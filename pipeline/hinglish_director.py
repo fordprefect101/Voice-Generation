@@ -86,12 +86,10 @@ def for_engine(turn: dict, engine: str) -> tuple[str, str | None]:
     if engine == "fish_mlx":
         return turn["fish_text"], None
     if engine == "maya_mlx":
-        start = {"excited": "[excited]", "surprised": "[excited]", "amused": "[laughs]" if level >= 2 else None,
-                 "teasing": "[laughs]" if level >= 3 else None, "awed": "[whispers]" if level >= 3 else None}.get(emo)
-        text = re.sub(r"\[short pause\]", "[pause 0.4s]", turn["fish_text"])
-        text = re.sub(r"\[(?!pause )[^\]]*\]", "", text)
-        text = re.sub(r"\s+", " ", text).strip()
-        return (f"{start} {text}" if start else text), None
+        # Round D (2026-11-13): on Anirban/Vaidehi, tags lowered pitch movement on all 5 lines
+        # compared with the same voice untagged ([laughs] halved it; [whispers] flattened line 11).
+        # Maya therefore gets the plain words; its liveliness comes from the voice choice.
+        return plain, None
     if engine == "rumik_mlx":
         desc = f"{_RUMIK_TONE.get(emo, 'happy')}, Hindi accent, {_RUMIK_PACE.get(emo, 'steady')} pace"
         laugh = {3: "<laugh> ", 2: "<chuckle> "}.get(level, "") if emo in ("amused", "teasing") else ""

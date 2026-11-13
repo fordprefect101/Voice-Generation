@@ -110,3 +110,9 @@ rounds:
         directed: true
         lines: [2, 6, 8]
         voices: {F: {builtin: Siya}}
+      D5:
+        label: "Maya, Anirban + Vaidehi, no tags (tags lowered Maya's pitch movement in D2)"
+        engine: maya_mlx
+        tags: false
+        lines: [1, 2, 5, 6, 8, 11]
+        voices: {M: {builtin: Anirban}, F: {builtin: Vaidehi}}

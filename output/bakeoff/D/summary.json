@@ -42,5 +42,16 @@
     "mean_x_realtime": 19.74,
     "max_drift": 0.172,
     "drifted": []
+  },
+  "D5": {
+    "title": "D5: Maya, Anirban + Vaidehi, no tags (tags lowered Maya's pitch movement in D2)",
+    "clips": 6,
+    "passed": 6,
+    "mean_clarity": 0.93,
+    "names_failed": [],
+    "mean_tries": 1.0,
+    "mean_x_realtime": 2.12,
+    "max_drift": 0.096,
+    "drifted": []
   }
 }

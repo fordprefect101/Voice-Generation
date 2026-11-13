@@ -161,6 +161,15 @@ Scored against one common reference (the mixed text), since each form's own spel
 | D2 Maya Anirban/Vaidehi + director tags | 6 | 10.3 | 0.66 | 20.7 | 1.7 |
 | D3 Rumik Ira (female lines) | 3 | 11.9 | 0.69 | 23.5 | 16.9 |
 | D4 Rumik Siya (female lines) | 3 | 8.5 | 0.60 | 24.2 | 19.7 |
+| D5 Maya Anirban/Vaidehi, no tags | 6 | 14.2 | 0.74 | 18.9 | 1.7 |
+- Tags HURT Maya here: same voices and lines, untagged vs tagged pitch range 16.7->15.7, 11.8->10.6,
+  16.4->11.5, 12.0->9.9, 15.2->7.8 ([laughs]); line 11 with [whispers] 6.2. Maya now gets plain text
+  (pipeline/hinglish_director.py). The voice swap (Abhay/Vrinda -> Anirban/Vaidehi) did the work.
+  This partly contradicts Round B ([excited] raised Abhay's pitch movement); all single takes.
+- D1 changes four things at once vs A4 (voices, references, tags, temperature); no single lever is
+  credited. Fish got slower (14x real time).
+- Not yet wired: run_episode.py does not call the director, so full episodes are still made flat.
+  [warm] and [playful] Fish tags were not exercised in Round D; check they are not read aloud.
 - Measurement only; Parth judges on output/blind/h2_expressive/index.html (30 clips, blind).
 - Rumik on the Mac: ~1.5-2.5 min per clip (17-20x real time); female voices only.
 
@@ -171,7 +180,8 @@ USD 1.21 (output/llm_spend.json; high fallback prices)
 ## Open questions for Parth
 
 0. The listening session: output/blind/review/index.html (links to the clip page and script page).
-0b. Expressiveness page (shorter, newer): output/blind/h2_expressive/index.html. Also wanted: the
+0b. Expressiveness page (do this FIRST; 36 clips): output/blind/h2_expressive/index.html. The h1 Hinglish
+    clip page compares voices since moved away from; script ratings, episodes and Spanish picks still stand. Also wanted: the
     Gemini audio Parth likes, as the measurable target.
 
 1. RESOLVED 2026-11-12: the key in `.env` is valid. `~/.zshrc` exports an older OPENAI_API_KEY
