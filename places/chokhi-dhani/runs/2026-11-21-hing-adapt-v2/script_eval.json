@@ -1,0 +1,41 @@
+{
+  "hard": {
+    "passed": true,
+    "problems": {},
+    "warnings": [
+      "no fact ids listed at all"
+    ],
+    "stats": {
+      "words": 673,
+      "turns": 56,
+      "facts_used": [],
+      "english_share": 0.276,
+      "host_words": {
+        "M": 299,
+        "F": 374
+      }
+    }
+  },
+  "adaptation": {
+    "passed": true,
+    "structure": {},
+    "differences": [],
+    "fact_flags": [
+      {
+        "turn": 3,
+        "claim": "As the sun sets, the whole village starts to glow with hundreds of lanterns and diyas.",
+        "why": "The fact sheet only has low-confidence support that the village is lit by lanterns and lamps after dark; the exact detail of 'hundreds' and the sunset timing are not independently covered."
+      },
+      {
+        "turn": 5,
+        "claim": "Kathputli puppet shows tell ancient tales of kings and queens.",
+        "why": "The fact sheet does not support this exact description. It notes the classic kathputli story as Amar Singh Rathore, a 17th-century Rajput noble at Shah Jahan's court, so 'ancient tales of kings and queens' could be inaccurate or overgeneralized."
+      },
+      {
+        "turn": 7,
+        "claim": "Visitors can see weavers creating incredible textiles and painters crafting delicate miniature art.",
+        "why": "The fact sheet covers potters, mehendi artists and other craftspeople, but does not specifically cover weavers/textiles or miniature painters at Chokhi Dhani."
+      }
+    ]
+  }
+}

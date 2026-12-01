@@ -1,0 +1,810 @@
+[
+  {
+    "turn": 9,
+    "host": "M",
+    "seed": 0,
+    "clarity": 0.951,
+    "clarity_ok": true,
+    "names": [
+      {
+        "name": "ढोल",
+        "score": 100.0,
+        "ok": true
+      }
+    ],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_09_M_take0.wav",
+    "script": "हवा में ही महसूस हो रहा है! सुनो… folk music, दूर से ढोल की beat, लोगों की हँसी.",
+    "transcript": "हवा में ही मैसूस हो रहा है। सुनो, folk music दूर से ढोल की beat लोगों की हसी।",
+    "audio": {
+      "duration_s": 5.6,
+      "rms": 0.0404,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.309,
+      "sec_per_word": 0.311,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.17
+  },
+  {
+    "turn": 9,
+    "host": "M",
+    "seed": 1,
+    "clarity": 0.984,
+    "clarity_ok": true,
+    "names": [
+      {
+        "name": "ढोल",
+        "score": 100.0,
+        "ok": true
+      }
+    ],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_09_M_take1.wav",
+    "script": "हवा में ही महसूस हो रहा है! सुनो… folk music, दूर से ढोल की beat, लोगों की हँसी.",
+    "transcript": "हवा में ही महसूस हो रहा है, सुनो, folk music, दूर से ढोल की beat, लोगों की हसी।",
+    "audio": {
+      "duration_s": 5.76,
+      "rms": 0.0373,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.006,
+      "sec_per_word": 0.32,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.226
+  },
+  {
+    "turn": 9,
+    "host": "M",
+    "seed": 2,
+    "clarity": 0.951,
+    "clarity_ok": true,
+    "names": [
+      {
+        "name": "ढोल",
+        "score": 100.0,
+        "ok": true
+      }
+    ],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_09_M_take2.wav",
+    "script": "हवा में ही महसूस हो रहा है! सुनो… folk music, दूर से ढोल की beat, लोगों की हँसी.",
+    "transcript": "हवा में ही मैसूस हो रहा है, शुनो, folk music, दूर से ढोल की beat लोगों की हसी।",
+    "audio": {
+      "duration_s": 5.92,
+      "rms": 0.0632,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.366,
+      "sec_per_word": 0.329,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.181
+  },
+  {
+    "turn": 9,
+    "host": "M",
+    "seed": 3,
+    "clarity": 0.984,
+    "clarity_ok": true,
+    "names": [
+      {
+        "name": "ढोल",
+        "score": 100.0,
+        "ok": true
+      }
+    ],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_09_M_take3.wav",
+    "script": "हवा में ही महसूस हो रहा है! सुनो… folk music, दूर से ढोल की beat, लोगों की हँसी.",
+    "transcript": "हवा में ही महसूस हो रहा है। सुनो, folk music दूर से ढोल की beat लोगों की हसी।",
+    "audio": {
+      "duration_s": 5.84,
+      "rms": 0.0515,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.004,
+      "sec_per_word": 0.324,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.18
+  },
+  {
+    "turn": 14,
+    "host": "F",
+    "seed": 0,
+    "clarity": 0.95,
+    "clarity_ok": true,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_14_F_take0.wav",
+    "script": "Exactly! पूरा concept यही है कि तुम traditional village fair वाली atmosphere में डूब जाओ. उधर देखो!",
+    "transcript": "इग्जाटली, पूरा concept यही है कि तुम traditional village fair वाली atmosphere में डूब जाओ, उधर देखो।",
+    "audio": {
+      "duration_s": 6.8,
+      "rms": 0.052,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.125,
+      "sec_per_word": 0.4,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.116
+  },
+  {
+    "turn": 14,
+    "host": "F",
+    "seed": 1,
+    "clarity": 1.0,
+    "clarity_ok": true,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_14_F_take1.wav",
+    "script": "Exactly! पूरा concept यही है कि तुम traditional village fair वाली atmosphere में डूब जाओ. उधर देखो!",
+    "transcript": "Exactly, पूरा concept यही है कि तुम traditional village fair वाली atmosphere में डूब जाओ, उधर देखो।",
+    "audio": {
+      "duration_s": 6.56,
+      "rms": 0.0584,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.402,
+      "sec_per_word": 0.386,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.111
+  },
+  {
+    "turn": 14,
+    "host": "F",
+    "seed": 2,
+    "clarity": 1.0,
+    "clarity_ok": true,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_14_F_take2.wav",
+    "script": "Exactly! पूरा concept यही है कि तुम traditional village fair वाली atmosphere में डूब जाओ. उधर देखो!",
+    "transcript": "Exactly, पूरा concept यही है कि तुम traditional village fair वाली atmosphere में डूब जाओ। उधर देखो।",
+    "audio": {
+      "duration_s": 6.8,
+      "rms": 0.0495,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.074,
+      "sec_per_word": 0.4,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.089
+  },
+  {
+    "turn": 14,
+    "host": "F",
+    "seed": 3,
+    "clarity": 1.0,
+    "clarity_ok": true,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_14_F_take3.wav",
+    "script": "Exactly! पूरा concept यही है कि तुम traditional village fair वाली atmosphere में डूब जाओ. उधर देखो!",
+    "transcript": "Exactly, पूरा concept यही है कि तुम traditional village fair वाली atmosphere में डूब जाओ। उधर देखो।",
+    "audio": {
+      "duration_s": 7.2,
+      "rms": 0.0534,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.074,
+      "sec_per_word": 0.424,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.088
+  },
+  {
+    "turn": 23,
+    "host": "M",
+    "seed": 0,
+    "clarity": 0.952,
+    "clarity_ok": true,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_23_M_take0.wav",
+    "script": "और traditions की बात चली है, तो camel ride जरूर try करनी है! या फिर elephant ride?",
+    "transcript": "और traditions की बात चली है, तो camel ride जरूर ट्राइ करनी है, या फिर elephant ride.",
+    "audio": {
+      "duration_s": 6.24,
+      "rms": 0.0628,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.004,
+      "sec_per_word": 0.367,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.197
+  },
+  {
+    "turn": 23,
+    "host": "M",
+    "seed": 1,
+    "clarity": 0.952,
+    "clarity_ok": true,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_23_M_take1.wav",
+    "script": "और traditions की बात चली है, तो camel ride जरूर try करनी है! या फिर elephant ride?",
+    "transcript": "और traditions की बात चली है, तो camel ride जरूर ट्राइ करनी है। या फिर elephant ride?",
+    "audio": {
+      "duration_s": 5.04,
+      "rms": 0.0636,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.06,
+      "sec_per_word": 0.296,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.199
+  },
+  {
+    "turn": 23,
+    "host": "M",
+    "seed": 2,
+    "clarity": 1.0,
+    "clarity_ok": true,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_23_M_take2.wav",
+    "script": "और traditions की बात चली है, तो camel ride जरूर try करनी है! या फिर elephant ride?",
+    "transcript": "और traditions की बात चली है, तो camel ride ज़रूर try करनी है, या फिर elephant ride,",
+    "audio": {
+      "duration_s": 6.08,
+      "rms": 0.0482,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.005,
+      "sec_per_word": 0.358,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.121
+  },
+  {
+    "turn": 23,
+    "host": "M",
+    "seed": 3,
+    "clarity": 0.952,
+    "clarity_ok": true,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_23_M_take3.wav",
+    "script": "और traditions की बात चली है, तो camel ride जरूर try करनी है! या फिर elephant ride?",
+    "transcript": "और traditions की बात चली है, तो camel ride जरूर ट्राइ करनी है। या फिर elephant ride?",
+    "audio": {
+      "duration_s": 5.04,
+      "rms": 0.0461,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.004,
+      "sec_per_word": 0.296,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.166
+  },
+  {
+    "turn": 26,
+    "host": "F",
+    "seed": 0,
+    "clarity": 0.781,
+    "clarity_ok": false,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_26_F_take0.wav",
+    "script": "और देसी बैलगाड़ी की ride भी है, एक real village experience के लिए. थोड़ा bumpy है, पर बहुत मज़ा है!",
+    "transcript": "और देसी बैलगाडी की राइड भी है, एक रियल विलेज एक्सपीरियंस के लिए थोड़ा बंपी है पर बहुत मसा है।",
+    "audio": {
+      "duration_s": 8.8,
+      "rms": 0.0525,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.004,
+      "sec_per_word": 0.44,
+      "problems": [],
+      "ok": true
+    },
+    "passed": false,
+    "voice_distance": 0.146
+  },
+  {
+    "turn": 26,
+    "host": "F",
+    "seed": 1,
+    "clarity": 0.795,
+    "clarity_ok": false,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_26_F_take1.wav",
+    "script": "और देसी बैलगाड़ी की ride भी है, एक real village experience के लिए. थोड़ा bumpy है, पर बहुत मज़ा है!",
+    "transcript": "और देसी बैलगाडी की राइड भी है, एक रियल विलिज एक्सपीरियंस के लिए थोड़ा बंपी है पर बहुत मज़ा है।",
+    "audio": {
+      "duration_s": 7.44,
+      "rms": 0.0523,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.072,
+      "sec_per_word": 0.372,
+      "problems": [],
+      "ok": true
+    },
+    "passed": false,
+    "voice_distance": 0.102
+  },
+  {
+    "turn": 26,
+    "host": "F",
+    "seed": 2,
+    "clarity": 0.795,
+    "clarity_ok": false,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_26_F_take2.wav",
+    "script": "और देसी बैलगाड़ी की ride भी है, एक real village experience के लिए. थोड़ा bumpy है, पर बहुत मज़ा है!",
+    "transcript": "और देसी बैलगाडी की राइड भी है, एक रियल विलिज एक्सपीरियंस के लिए थोड़ा बंपी है पर बहुत मज़ा है।",
+    "audio": {
+      "duration_s": 7.52,
+      "rms": 0.0511,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.09,
+      "sec_per_word": 0.376,
+      "problems": [],
+      "ok": true
+    },
+    "passed": false,
+    "voice_distance": 0.11
+  },
+  {
+    "turn": 26,
+    "host": "F",
+    "seed": 3,
+    "clarity": 0.795,
+    "clarity_ok": false,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_26_F_take3.wav",
+    "script": "और देसी बैलगाड़ी की ride भी है, एक real village experience के लिए. थोड़ा bumpy है, पर बहुत मज़ा है!",
+    "transcript": "और देसी बैलगाडी की राइड भी है, एक रियल विलिज एक्सपीरियंस के लिए थोड़ा बंपी है पर बहुत मजा है।",
+    "audio": {
+      "duration_s": 7.76,
+      "rms": 0.0498,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.004,
+      "sec_per_word": 0.388,
+      "problems": [],
+      "ok": true
+    },
+    "passed": false,
+    "voice_distance": 0.195
+  },
+  {
+    "turn": 40,
+    "host": "F",
+    "seed": 0,
+    "clarity": 0.929,
+    "clarity_ok": true,
+    "names": [
+      {
+        "name": "दाल बाटी चूरमा",
+        "score": 100.0,
+        "ok": true
+      }
+    ],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_40_F_take0.wav",
+    "script": "हाँ वही. Ready रहो, इतना प्यार से serve होगा कि तुम एक bite और नहीं खा पाओगे! Star, of course, दाल बाटी चूरमा है.",
+    "transcript": "हाँ वही, ready रहो, इतना प्यार से सर्व होगा कि तुम एक bite और नहीं खापाऊगे? स्टार, अफकॉर्स, दालबाटी चूर्मा है।",
+    "audio": {
+      "duration_s": 8.24,
+      "rms": 0.0503,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.004,
+      "sec_per_word": 0.343,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.111
+  },
+  {
+    "turn": 40,
+    "host": "F",
+    "seed": 1,
+    "clarity": 0.893,
+    "clarity_ok": true,
+    "names": [
+      {
+        "name": "दाल बाटी चूरमा",
+        "score": 100.0,
+        "ok": true
+      }
+    ],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_40_F_take1.wav",
+    "script": "हाँ वही. Ready रहो, इतना प्यार से serve होगा कि तुम एक bite और नहीं खा पाओगे! Star, of course, दाल बाटी चूरमा है.",
+    "transcript": "हाँ वही, ready रहो, इतना प्यार से सर्व होगा कि तुम्हें एक bite और नहीं खापाओगे। स्टार, अफकॉस, दाल बाटी चूरमा है।",
+    "audio": {
+      "duration_s": 8.96,
+      "rms": 0.0548,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.226,
+      "sec_per_word": 0.373,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.106
+  },
+  {
+    "turn": 40,
+    "host": "F",
+    "seed": 2,
+    "clarity": 0.893,
+    "clarity_ok": true,
+    "names": [
+      {
+        "name": "दाल बाटी चूरमा",
+        "score": 100.0,
+        "ok": true
+      }
+    ],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_40_F_take2.wav",
+    "script": "हाँ वही. Ready रहो, इतना प्यार से serve होगा कि तुम एक bite और नहीं खा पाओगे! Star, of course, दाल बाटी चूरमा है.",
+    "transcript": "हाँ वही, रेडी रहो, इतना प्यार से सर्व होगा कि तुम एक बाइट और नहीं खापाओगे। स्टार अफकॉस दालबाटी चूरमा है।",
+    "audio": {
+      "duration_s": 9.68,
+      "rms": 0.0485,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.277,
+      "sec_per_word": 0.403,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.098
+  },
+  {
+    "turn": 40,
+    "host": "F",
+    "seed": 3,
+    "clarity": 0.881,
+    "clarity_ok": true,
+    "names": [
+      {
+        "name": "दाल बाटी चूरमा",
+        "score": 100.0,
+        "ok": true
+      }
+    ],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_40_F_take3.wav",
+    "script": "हाँ वही. Ready रहो, इतना प्यार से serve होगा कि तुम एक bite और नहीं खा पाओगे! Star, of course, दाल बाटी चूरमा है.",
+    "transcript": "हाँ वही, ready रो, इतना प्यार से सर्फ होगा कि तुम्हें एक bite और नहीं खा पाओगे। स्टार, ओफ कॉर्स, दाल बाटी चूर्मा है।",
+    "audio": {
+      "duration_s": 8.48,
+      "rms": 0.047,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.494,
+      "sec_per_word": 0.353,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.124
+  },
+  {
+    "turn": 45,
+    "host": "M",
+    "seed": 0,
+    "clarity": 0.974,
+    "clarity_ok": true,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_45_M_take0.wav",
+    "script": "मेरे मुँह में तो पानी आ गया! और क्या expect करें?",
+    "transcript": "मेरे मुँ में तो पानी आ गया, और क्या expect करें।",
+    "audio": {
+      "duration_s": 3.6,
+      "rms": 0.0501,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.215,
+      "sec_per_word": 0.327,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.172
+  },
+  {
+    "turn": 45,
+    "host": "M",
+    "seed": 1,
+    "clarity": 0.974,
+    "clarity_ok": true,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_45_M_take1.wav",
+    "script": "मेरे मुँह में तो पानी आ गया! और क्या expect करें?",
+    "transcript": "मेरे मुँ में तो पानी आ गया, और क्या expect करें।",
+    "audio": {
+      "duration_s": 3.12,
+      "rms": 0.0564,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.035,
+      "sec_per_word": 0.284,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.212
+  },
+  {
+    "turn": 45,
+    "host": "M",
+    "seed": 2,
+    "clarity": 0.974,
+    "clarity_ok": true,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_45_M_take2.wav",
+    "script": "मेरे मुँह में तो पानी आ गया! और क्या expect करें?",
+    "transcript": "मेरे मुँ में तो पानी आ गया, और क्या expect करें।",
+    "audio": {
+      "duration_s": 3.52,
+      "rms": 0.0481,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.004,
+      "sec_per_word": 0.32,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.177
+  },
+  {
+    "turn": 45,
+    "host": "M",
+    "seed": 3,
+    "clarity": 0.974,
+    "clarity_ok": true,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_45_M_take3.wav",
+    "script": "मेरे मुँह में तो पानी आ गया! और क्या expect करें?",
+    "transcript": "मेरे मुँ में तो पानी आ गया, और क्या expect करें।",
+    "audio": {
+      "duration_s": 3.12,
+      "rms": 0.0528,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.066,
+      "sec_per_word": 0.284,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.293
+  },
+  {
+    "turn": 48,
+    "host": "F",
+    "seed": 0,
+    "clarity": 0.908,
+    "clarity_ok": true,
+    "names": [
+      {
+        "name": "मनुहार",
+        "score": 100.0,
+        "ok": true
+      }
+    ],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_48_F_take0.wav",
+    "script": "Servers warm smile के साथ insist करेंगे कि सब try करो. इसे मनुहार कहते हैं, प्यार से बार-बार खिलाना. Shy मत होना, बस enjoy करना!",
+    "transcript": "सर्वर्स वाम स्माइल के साथ इंसिस्ट करेंगे कि सब ट्राइ करो। इसे मनुहार कहते हैं। प्यार से बार बार खिलाना। शाइ मत होना, बस एंजॉय करना।",
+    "audio": {
+      "duration_s": 10.72,
+      "rms": 0.0518,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.004,
+      "sec_per_word": 0.429,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.101
+  },
+  {
+    "turn": 48,
+    "host": "F",
+    "seed": 1,
+    "clarity": 0.888,
+    "clarity_ok": true,
+    "names": [
+      {
+        "name": "मनुहार",
+        "score": 100.0,
+        "ok": true
+      }
+    ],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_48_F_take1.wav",
+    "script": "Servers warm smile के साथ insist करेंगे कि सब try करो. इसे मनुहार कहते हैं, प्यार से बार-बार खिलाना. Shy मत होना, बस enjoy करना!",
+    "transcript": "सर्वोज वार्म स्माइल के साथ इंसिस्ट करेंगे कि सब ट्राइ करो। इसे मनुहार कहते हैं। प्यार से बार बार खिलाना, शाय मत होना, बस इंजॉय करना।",
+    "audio": {
+      "duration_s": 9.36,
+      "rms": 0.0486,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.253,
+      "sec_per_word": 0.374,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.069
+  },
+  {
+    "turn": 48,
+    "host": "F",
+    "seed": 2,
+    "clarity": 0.908,
+    "clarity_ok": true,
+    "names": [
+      {
+        "name": "मनुहार",
+        "score": 100.0,
+        "ok": true
+      }
+    ],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_48_F_take2.wav",
+    "script": "Servers warm smile के साथ insist करेंगे कि सब try करो. इसे मनुहार कहते हैं, प्यार से बार-बार खिलाना. Shy मत होना, बस enjoy करना!",
+    "transcript": "सर्वर्स वर्म स्माइल के साथ इंसिस्ट करेंगे कि सब ट्राइ करो, इसे मनुहार कहते हैं। प्यार से बार बार खिलाना, शा मत होना, बस इंजॉय करना।",
+    "audio": {
+      "duration_s": 9.68,
+      "rms": 0.0578,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.193,
+      "sec_per_word": 0.387,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.094
+  },
+  {
+    "turn": 48,
+    "host": "F",
+    "seed": 3,
+    "clarity": 0.898,
+    "clarity_ok": true,
+    "names": [
+      {
+        "name": "मनुहार",
+        "score": 100.0,
+        "ok": true
+      }
+    ],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_48_F_take3.wav",
+    "script": "Servers warm smile के साथ insist करेंगे कि सब try करो. इसे मनुहार कहते हैं, प्यार से बार-बार खिलाना. Shy मत होना, बस enjoy करना!",
+    "transcript": "सर्वर्ज वर्म स्माइल के साथ इंसिस्ट करेंगे कि सब ट्राइ करो। इसे मनुहार कहते हैं। प्यार से बार बार खिलाना। शाय मत होना, बस इंजॉय करना।",
+    "audio": {
+      "duration_s": 9.84,
+      "rms": 0.0552,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.004,
+      "sec_per_word": 0.394,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.084
+  },
+  {
+    "turn": 37,
+    "host": "F",
+    "seed": 0,
+    "clarity": 0.864,
+    "clarity_ok": true,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_37_F_take0.wav",
+    "script": "मैं तो already excited हूँ! मैंने इसके बारे में बहुत सुना है. Traditional style में serve करते हैं ना?",
+    "transcript": "मैं तो अलड़ी excited हूँ, मैंने इसके बारे में बहुत सुना है, ट्रडिशनल स्टाइल में सर्फ करते हैं न?",
+    "audio": {
+      "duration_s": 6.64,
+      "rms": 0.0511,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.434,
+      "sec_per_word": 0.349,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.141
+  },
+  {
+    "turn": 37,
+    "host": "F",
+    "seed": 1,
+    "clarity": 0.877,
+    "clarity_ok": true,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_37_F_take1.wav",
+    "script": "मैं तो already excited हूँ! मैंने इसके बारे में बहुत सुना है. Traditional style में serve करते हैं ना?",
+    "transcript": "मैं तो अल्रेडी excited हूँ, मैंने इसके बारे में बहुत सुना है। ट्रिडिशनल स्टाइल में सर्फ करते हैं ना।",
+    "audio": {
+      "duration_s": 6.88,
+      "rms": 0.0511,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.277,
+      "sec_per_word": 0.362,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.126
+  },
+  {
+    "turn": 37,
+    "host": "F",
+    "seed": 2,
+    "clarity": 0.864,
+    "clarity_ok": true,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_37_F_take2.wav",
+    "script": "मैं तो already excited हूँ! मैंने इसके बारे में बहुत सुना है. Traditional style में serve करते हैं ना?",
+    "transcript": "मैं तो अल्रेडी excited हूँ, मैंने इसके बारे में बहुत सुना है। ट्रेडिशनल स्टाइल में सर्फ करते हैं न?",
+    "audio": {
+      "duration_s": 5.84,
+      "rms": 0.0516,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.004,
+      "sec_per_word": 0.307,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.121
+  },
+  {
+    "turn": 37,
+    "host": "F",
+    "seed": 3,
+    "clarity": 0.877,
+    "clarity_ok": true,
+    "names": [],
+    "names_ok": true,
+    "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/take_test/line_37_F_take3.wav",
+    "script": "मैं तो already excited हूँ! मैंने इसके बारे में बहुत सुना है. Traditional style में serve करते हैं ना?",
+    "transcript": "मैं तो already excited हूँ, मैंने इसके बारे में बहुत सुनाए, ट्रेडिशनल स्टाइल में सर्व करते हैं ना।",
+    "audio": {
+      "duration_s": 6.08,
+      "rms": 0.0531,
+      "clipped_fraction": 0.0,
+      "tail_ratio": 0.004,
+      "sec_per_word": 0.32,
+      "problems": [],
+      "ok": true
+    },
+    "passed": true,
+    "voice_distance": 0.14
+  }
+]

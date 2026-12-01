@@ -1,4 +1,10 @@
 # Hinglish speak-forms. Names are written in Devanagari in the script, which records
 # the sound, so most entries are only needed where the voice engine still says a name
 # wrong. Same status field as en.yaml.
-replacements: []
+# whole_words: an entry replaces only a complete word, so "serve" leaves "servers" alone.
+whole_words: true
+replacements:
+  - {from: potters, to: पॉटर्स, status: untested}
+  # Maya (Jahnavi) said "surf" in 3 of 4 takes; with सर्व, 3 of 4 say "serve" (2026-12-01).
+  - {from: serve, to: सर्व, status: parth}
+  - {from: weavers, to: वीवर्स, status: untested}

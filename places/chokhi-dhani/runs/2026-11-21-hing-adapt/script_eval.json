@@ -1,0 +1,46 @@
+{
+  "hard": {
+    "passed": true,
+    "problems": {},
+    "warnings": [
+      "no fact ids listed at all"
+    ],
+    "stats": {
+      "words": 645,
+      "turns": 14,
+      "facts_used": [],
+      "english_share": 0.301,
+      "host_words": {
+        "M": 285,
+        "F": 360
+      }
+    }
+  },
+  "adaptation": {
+    "passed": true,
+    "structure": {},
+    "differences": [],
+    "fact_flags": [
+      {
+        "turn": 3,
+        "claim": "As the sun sets, the whole village starts to glow with hundreds of lanterns and diyas.",
+        "why": "The fact sheet only has low-confidence support for the village being lit by lanterns and lamps after dark, and it does not independently support the exact 'hundreds' detail."
+      },
+      {
+        "turn": 5,
+        "claim": "Kathputli puppet shows tell ancient tales of kings and queens.",
+        "why": "The fact sheet covers Kathputli string puppetry generally and names the classic Amar Singh Rathore story, but it does not support this broader claim about 'ancient tales of kings and queens'; 'ancient' may be questionable."
+      },
+      {
+        "turn": 7,
+        "claim": "Visitors can see weavers creating textiles and painters crafting delicate miniature art.",
+        "why": "The fact sheet mentions potters, mehendi artists and other craftspeople, but it does not specifically verify weavers or miniature painters at Chokhi Dhani."
+      },
+      {
+        "turn": 12,
+        "claim": "The feast includes Gatte ki Sabzi, Bajre ki Roti, delicious chutneys, and more.",
+        "why": "The fact sheet describes traditional dinner service and some Rajasthani foods, but it does not verify these specific items as part of Chokhi Dhani's served menu."
+      }
+    ]
+  }
+}

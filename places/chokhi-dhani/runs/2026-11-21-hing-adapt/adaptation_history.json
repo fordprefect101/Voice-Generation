@@ -1,0 +1,39 @@
+[
+  {
+    "passed": true,
+    "structure": {},
+    "differences": [],
+    "fact_flags": [
+      {
+        "turn": 3,
+        "claim": "The earthy aroma from the clay pots mixed with delicious food being cooked somewhere nearby.",
+        "why": "The fact sheet does not cover this sensory/detail claim, so it could be wrong."
+      },
+      {
+        "turn": 3,
+        "claim": "As the sun sets, the whole village starts to glow with hundreds of lanterns and diyas.",
+        "why": "The fact sheet only has a low-confidence/source-only claim that the village is lit by lanterns and lamps after dark; the exact 'hundreds' detail is not supported."
+      },
+      {
+        "turn": 5,
+        "claim": "Kathputli puppet shows tell ancient tales of kings and queens.",
+        "why": "The fact sheet covers puppet shows, but not this specific content; its specific kathputli story example is Amar Singh Rathore, a 17th-century Rajput noble, not broadly ancient tales of kings and queens."
+      },
+      {
+        "turn": 7,
+        "claim": "Visitors can see weavers creating incredible textiles and painters crafting delicate miniature art.",
+        "why": "The fact sheet mentions potters, mehendi artists and other craftspeople, but does not specifically support weavers, textile-making, or miniature-painting at Chokhi Dhani."
+      },
+      {
+        "turn": 8,
+        "claim": "Chokhi Dhani is most famous for its legendary Rajasthani feast.",
+        "why": "The fact sheet supports that dinner is served traditionally, but does not support the superlative claim that the feast is what Chokhi Dhani is most famous for."
+      },
+      {
+        "turn": 12,
+        "claim": "The feast includes Gatte ki Sabzi, various breads like Bajre ki Roti, chutneys, and more.",
+        "why": "The fact sheet describes Rajasthani dishes and the traditional dinner setup, but it does not confirm these specific items as part of Chokhi Dhani's served menu."
+      }
+    ]
+  }
+]

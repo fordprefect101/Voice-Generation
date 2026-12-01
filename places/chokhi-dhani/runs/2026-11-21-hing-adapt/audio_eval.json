@@ -1,0 +1,283 @@
+{
+  "summary": {
+    "turns": 14,
+    "passed": 13,
+    "mean_clarity": 0.952,
+    "mean_tries": 1.21,
+    "names_failed": [],
+    "minutes": 5.7,
+    "engine": "maya_mlx",
+    "voices": {
+      "M": {
+        "builtin": "Anirban"
+      },
+      "F": {
+        "builtin": "Vaidehi"
+      }
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "host": "M",
+      "clarity": 0.925,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "राजस्थान",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "चोखी ढाणी",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "वाव, जरा चारों तरफ देखो, लग रहा है जैसे टाइम पोर्टल से निकल कर सीधे राजस्थान के किसी रंगीन बिजी विलेज के बीच आ गए हैं। ये है चोखी ढाणी और सच में कितना spectacular है, है ना?"
+    },
+    {
+      "turn": 2,
+      "host": "F",
+      "clarity": 0.9831636363636364,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "चोखी ढाणी",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "राजस्थान",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "बिलकुल breath taking और हाँ, यही feel वो create करना चाहते हैं। चोखी ढणी का literal मतलब होता है, fine hamlet या special village। ये खुद कोई ancient historical village नहीं है। ये एक बड़ा जीता जाकता recreation है, जहां हर विजिटर को राजस्थान की culture और heritage का real taste एक ही charming place में मिले।"
+    },
+    {
+      "turn": 3,
+      "host": "M",
+      "clarity": 0.9335178571428572,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "ढोल",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "हवा में ही महसूस हो रहा है। सुनो, folk music, दूर से ढोल की beat, लोगों की हसी और smells। मिट्टी के बरतनों की अर्थी खुश्बू, साथ में कहीं पास बनते टेश्टी फूड की स्मेल। सुन सेट होते ही पूरा विलेज, सैकडों, लैंटर्न्स और दियों से गलो करने लगता है। सच में magic जैसी vibe है।"
+    },
+    {
+      "turn": 4,
+      "host": "F",
+      "clarity": 0.9553061224489796,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "राजस्थान",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "कालबेलिया",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "घूमर",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "इग्जाक्ली, पूरा concept यही है कि तुम traditional village fair वाली atmosphere में डूब जाओ। उधर देखो, ये राजस्थान के famous folk performers हैं। तुम्हें काल बेलिया डांसर्स दिखेंगे, fluid snake-like movements के साथ, और घूमर डांसर्स अपने बेहत कलरफुल घागरों में घूमती हुई। इनकी एनरजी सच में infectious है।"
+    },
+    {
+      "turn": 5,
+      "host": "M",
+      "clarity": 0.9813448275862068,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "कठपुतली",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "और Puppet Shows, कटपुतली, मुझे बहुत पसंद है कि वो brightly dressed Puppets से Kings और Queens के पुराने किस्से सुनाते हैं। ये सिर्फ Kids के लिए नहीं है, ये एक mesmerizing art form है, जो generation से चलता आया है। और traditions की बात चली है, तो camel ride जरूर ट्राइ करनी है, या फिर elephant ride."
+    },
+    {
+      "turn": 6,
+      "host": "F",
+      "clarity": 0.9508571428571428,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "दोनों क्यूं नहीं कैमल की धीमी जूलती चाल से पूरे फेर ग्राउंड का फेंटास्टिक विउ मिलता है। और rustic bullock car ride भी है, एक real village experience के लिए, थोड़ा bumpy है, पर बहुत मजा है, ये place participation वाला है। तुम सिर्फ देखते नहीं, खुद experience करते हो।"
+    },
+    {
+      "turn": 7,
+      "host": "M",
+      "clarity": 0.9138571428571428,
+      "passed": false,
+      "tries": 3,
+      "names": [
+        {
+          "name": "मेहंदी",
+          "score": 85.7,
+          "ok": true
+        },
+        {
+          "name": "राजस्थान",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "ओ, for sure, तुम हाथों पर beautiful, intricate महंदी designs लगवा सकते हो और artisans को काम करते देखो। पॉर्टर्स वील पर क्ले शेप कर रहे हैं। वीवर्स इंक्रेडिबल टेक्स्टाइल्स बना रहे हैं। और पेंटर्स डेलिकेट मिनियचर आर्ट कर रहे हैं। ये राजस्थान की craftsmanship का living museum है।"
+    },
+    {
+      "turn": 8,
+      "host": "F",
+      "clarity": 0.9706190476190476,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "चोखी ढाणी",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "राजस्थान",
+          "score": 87.5,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "हाँ, और truly unique souvenir ढूणने के लिए perfect place है। लेकिन crafts और rides से आगे, चोखी ढानी सबसे ज्यादा famous है एक चीज के लिए। इसकी legendary राजिस्थान वाली feast। रेडी हो जाओ, ये food journey याद रहने वाली है।"
+    },
+    {
+      "turn": 9,
+      "host": "M",
+      "clarity": 0.9560975609756096,
+      "passed": true,
+      "tries": 2,
+      "names": [
+        {
+          "name": "पत्तल",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "राजस्थान",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "मैं तो अल्रेडी excited हूँ, मैंने इसके बारे में बहुत सुना है, traditional style में serve करते हैं न, नीचे छोटे stools पर बैठ कर और खाना पतल में। ये सिर्फ मिल नहीं, पूरा इवेंट है, राजस्तान की लेजंडरी हॉस्पिटालिटी दिखाने वाला।"
+    },
+    {
+      "turn": 10,
+      "host": "F",
+      "clarity": 0.943969696969697,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "दाल बाटी चूरमा",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "हाँ वही, ready रहो, इतना प्यार से सर्व होगा कि तुम एक bite और नहीं खापाऊगे। स्टार, of course, दालबाटी चूर्मा है। बाती हाडवी ट्रॉल्स होती हैं, परफेक्ट बेक करके तोड़ी जाती हैं, फिर प्योर घी में डुबोई जाती हैं। इन्हें spicy दाल यानि lentil curry और मीठे चूर्मा powdered wheat dessert के साथ खाते हैं। हर बाइट में अलग ही flavor है।"
+    },
+    {
+      "turn": 11,
+      "host": "M",
+      "clarity": 0.974,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "मेरे मुँ में तो पानी आ गया, और क्या expect करें।"
+    },
+    {
+      "turn": 12,
+      "host": "F",
+      "clarity": 0.8925531914893617,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "गट्टे की सब्ज़ी",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "बाजरे की रोटी",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "मनुहार",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "ओ, लिस्स तो endless है, गट्टे की सबजी है, ब्रेड्स के कई टाइप्स, जैसे बाजरे की रोटी, टेस्टी चटनीज और बहुत कुछ। सर्वर्स वार्म स्माईल के साथ इंसिस्ट करेंगे कि सब ट्राइ करो। इसे मनुहार कहते हैं, प्यार से बार बार खिलाना, शाय मत होना, बस इंजॉय करना।"
+    },
+    {
+      "turn": 13,
+      "host": "M",
+      "clarity": 0.9566666666666667,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "चोखी ढाणी",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "राजस्थान",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "तो चोखी ढानी सिर्फ tourist spot नहीं है, है ना? ये celebration है। एक evening में राजस्थान की soul feel करने का तरीका। उसके colors, flavors, music और warm-hearted लोग सब एक साथ।"
+    },
+    {
+      "turn": 14,
+      "host": "F",
+      "clarity": 0.9873076923076923,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "चोखी ढाणी",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "तुमने perfect कहा, यहां इस amazing state की timeless, vibrant vibe मिलती है, यहां memories बनती हैं। तुम डांस कर सकते हो, खा सकते हो, शौप कर सकते हो और बस हैपी महोल एंजॉय कर सकते हो। तो चलो, हर corner explore करो और चोखी ढानी की magic vibe में खो जाओ।"
+    }
+  ]
+}

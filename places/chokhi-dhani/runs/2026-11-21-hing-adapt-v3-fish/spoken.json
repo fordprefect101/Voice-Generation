@@ -1,0 +1,582 @@
+{
+  "place": "chokhi-dhani",
+  "lang": "hing",
+  "mode": "adapt",
+  "angle": null,
+  "turns": [
+    {
+      "host": "M",
+      "text": "Wow! ज़रा चारों तरफ देखो. लग रहा है जैसे time portal से निकलकर सीधे राजस्थान के किसी रंगीन, busy village के बीच आ गए हैं!",
+      "facts": [],
+      "source": "Wow! Just take a look around. It feels like we've stepped through a time portal and landed right in the middle of a vibrant, bustling Rajasthani village! This is Chokhi Dhani, and isn't it just spectacular?",
+      "changes": "Changed the grand travel-brochure feel into casual spoken Hinglish while keeping the time-portal reaction and introduction.",
+      "source_turn": 1,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "Wow! ज़रा चारों तरफ देखो. लग रहा है जैसे time portal से निकलकर सीधे राजस्थान के किसी रंगीन, busy village के बीच आ गए हैं!"
+    },
+    {
+      "host": "F",
+      "text": "अरे वाह",
+      "facts": [],
+      "source_turn": 1,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "अरे वाह"
+    },
+    {
+      "host": "M",
+      "text": "ये है चोखी ढाणी, और सच में कितना spectacular है, है ना?",
+      "facts": [],
+      "source": "Wow! Just take a look around. It feels like we've stepped through a time portal and landed right in the middle of a vibrant, bustling Rajasthani village! This is Chokhi Dhani, and isn't it just spectacular?",
+      "changes": "Changed the grand travel-brochure feel into casual spoken Hinglish while keeping the time-portal reaction and introduction.",
+      "source_turn": 1,
+      "kind": "line",
+      "pause_after_ms": 520,
+      "spoken": "ये है चोखी ढाणी, और सच में कितना spectacular है, है ना?"
+    },
+    {
+      "host": "F",
+      "text": "बिल्कुल breathtaking! और हाँ, यही feel वो create करना चाहते हैं. चोखी ढाणी का literal मतलब होता है ‘Fine Hamlet’ या ‘Special Village’.",
+      "facts": [],
+      "source": "It's absolutely breathtaking! And you're right, that's precisely the feeling they want to create. Chokhi Dhani literally means a 'Fine Hamlet' or a 'Special Village'. It’s not an ancient, historical village itself, but a magnificent, living recreation designed to give every visitor the most authentic taste of Rajasthan's rich culture and heritage, all in one enchanting place.",
+      "changes": "Replaced stiff phrases like magnificent and authentic taste with natural Hinglish words like live recreation and real taste.",
+      "source_turn": 2,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "बिल्कुल breathtaking! और हाँ, यही feel वो create करना चाहते हैं. चोखी ढाणी का literal मतलब होता है ‘Fine Hamlet’ या ‘Special Village’."
+    },
+    {
+      "host": "M",
+      "text": "अच्छा",
+      "facts": [],
+      "source_turn": 2,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "अच्छा"
+    },
+    {
+      "host": "F",
+      "text": "ये खुद कोई ancient, historical village नहीं है.",
+      "facts": [],
+      "source": "It's absolutely breathtaking! And you're right, that's precisely the feeling they want to create. Chokhi Dhani literally means a 'Fine Hamlet' or a 'Special Village'. It’s not an ancient, historical village itself, but a magnificent, living recreation designed to give every visitor the most authentic taste of Rajasthan's rich culture and heritage, all in one enchanting place.",
+      "changes": "Replaced stiff phrases like magnificent and authentic taste with natural Hinglish words like live recreation and real taste.",
+      "source_turn": 2,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "ये खुद कोई ancient, historical village नहीं है."
+    },
+    {
+      "host": "M",
+      "text": "हम्म",
+      "facts": [],
+      "source_turn": 2,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "हम्म"
+    },
+    {
+      "host": "F",
+      "text": "ये एक बड़ा, जीता-जागता recreation है, जहाँ हर visitor को राजस्थान की culture और heritage का real taste एक ही charming place में मिले.",
+      "facts": [],
+      "source": "It's absolutely breathtaking! And you're right, that's precisely the feeling they want to create. Chokhi Dhani literally means a 'Fine Hamlet' or a 'Special Village'. It’s not an ancient, historical village itself, but a magnificent, living recreation designed to give every visitor the most authentic taste of Rajasthan's rich culture and heritage, all in one enchanting place.",
+      "changes": "Replaced stiff phrases like magnificent and authentic taste with natural Hinglish words like live recreation and real taste.",
+      "source_turn": 2,
+      "kind": "line",
+      "pause_after_ms": 480,
+      "spoken": "ये एक बड़ा, जीता-जागता recreation है, जहाँ हर visitor को राजस्थान की culture और heritage का real taste एक ही charming place में मिले."
+    },
+    {
+      "host": "M",
+      "text": "हवा में ही महसूस हो रहा है! सुनो… folk music, दूर से ढोल की beat, लोगों की हँसी.",
+      "facts": [],
+      "source": "You can feel it in the air! Listen to that… the sound of folk music, the distant beat of a dhol drum, the laughter. And the smells! The earthy aroma from the clay pots mixed with delicious food being cooked somewhere nearby. As the sun sets, the whole village starts to glow with hundreds of lanterns and diyas. It's pure magic.",
+      "changes": "Turned sensory brochure wording into conversational Hinglish, keeping music, ढोल, laughter, smells, lanterns and diyas.",
+      "source_turn": 3,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "हवा में ही महसूस हो रहा है! सुनो… folk music, दूर से ढोल की beat, लोगों की हँसी."
+    },
+    {
+      "host": "F",
+      "text": "हाँ",
+      "facts": [],
+      "source_turn": 3,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "हाँ"
+    },
+    {
+      "host": "M",
+      "text": "और smells! मिट्टी के बर्तनों की सोंधी खुशबू, साथ में कहीं पास बनते tasty food की smell.",
+      "facts": [],
+      "source": "You can feel it in the air! Listen to that… the sound of folk music, the distant beat of a dhol drum, the laughter. And the smells! The earthy aroma from the clay pots mixed with delicious food being cooked somewhere nearby. As the sun sets, the whole village starts to glow with hundreds of lanterns and diyas. It's pure magic.",
+      "changes": "Turned sensory brochure wording into conversational Hinglish, keeping music, ढोल, laughter, smells, lanterns and diyas.",
+      "source_turn": 3,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "और smells! मिट्टी के बर्तनों की सोंधी खुशबू, साथ में कहीं पास बनते tasty food की smell."
+    },
+    {
+      "host": "F",
+      "text": "वाह",
+      "facts": [],
+      "source_turn": 3,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "वाह"
+    },
+    {
+      "host": "M",
+      "text": "सूरज ढलते ही पूरा village सैकड़ों lanterns और दीयों से glow करने लगता है. सच में magic जैसी vibe है.",
+      "facts": [],
+      "source": "You can feel it in the air! Listen to that… the sound of folk music, the distant beat of a dhol drum, the laughter. And the smells! The earthy aroma from the clay pots mixed with delicious food being cooked somewhere nearby. As the sun sets, the whole village starts to glow with hundreds of lanterns and diyas. It's pure magic.",
+      "changes": "Turned sensory brochure wording into conversational Hinglish, keeping music, ढोल, laughter, smells, lanterns and diyas.",
+      "source_turn": 3,
+      "kind": "line",
+      "pause_after_ms": 360,
+      "spoken": "सूरज ढलते ही पूरा village सैकड़ों lanterns और दीयों से glow करने लगता है. सच में magic जैसी vibe है."
+    },
+    {
+      "host": "F",
+      "text": "Exactly! पूरा concept यही है कि तुम traditional village fair वाली atmosphere में डूब जाओ. उधर देखो!",
+      "facts": [],
+      "source": "Exactly! The entire concept is to immerse you in a traditional village fair atmosphere. Look over there! Those are the famous folk performers of Rajasthan. You’ll see the Kalbelia dancers, with their fluid, snake-like movements, and the Ghoomar dancers, swirling in their stunningly colourful ghagras. Their energy is just infectious!",
+      "changes": "Kept the performer list and movement details, but made the explanation sound like friends noticing things on-site.",
+      "source_turn": 4,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "Exactly! पूरा concept यही है कि तुम traditional village fair वाली atmosphere में डूब जाओ. उधर देखो!"
+    },
+    {
+      "host": "M",
+      "text": "अच्छा",
+      "facts": [],
+      "source_turn": 4,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "अच्छा"
+    },
+    {
+      "host": "F",
+      "text": "ये राजस्थान के famous folk performers हैं. तुम्हें कालबेलिया dancers दिखेंगे, fluid snake-like movements के साथ.",
+      "facts": [],
+      "source": "Exactly! The entire concept is to immerse you in a traditional village fair atmosphere. Look over there! Those are the famous folk performers of Rajasthan. You’ll see the Kalbelia dancers, with their fluid, snake-like movements, and the Ghoomar dancers, swirling in their stunningly colourful ghagras. Their energy is just infectious!",
+      "changes": "Kept the performer list and movement details, but made the explanation sound like friends noticing things on-site.",
+      "source_turn": 4,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "ये राजस्थान के famous folk performers हैं. तुम्हें कालबेलिया dancers दिखेंगे, fluid snake-like movements के साथ."
+    },
+    {
+      "host": "M",
+      "text": "सही",
+      "facts": [],
+      "source_turn": 4,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "सही"
+    },
+    {
+      "host": "F",
+      "text": "और घूमर dancers, अपने बेहद colourful घाघरों में घूमती हुई. इनकी energy सच में infectious है!",
+      "facts": [],
+      "source": "Exactly! The entire concept is to immerse you in a traditional village fair atmosphere. Look over there! Those are the famous folk performers of Rajasthan. You’ll see the Kalbelia dancers, with their fluid, snake-like movements, and the Ghoomar dancers, swirling in their stunningly colourful ghagras. Their energy is just infectious!",
+      "changes": "Kept the performer list and movement details, but made the explanation sound like friends noticing things on-site.",
+      "source_turn": 4,
+      "kind": "line",
+      "pause_after_ms": 280,
+      "spoken": "और घूमर dancers, अपने बेहद colourful घाघरों में घूमती हुई. इनकी energy सच में infectious है!"
+    },
+    {
+      "host": "M",
+      "text": "और puppet shows! कठपुतली! मुझे बहुत पसंद है कि वो brightly dressed puppets से kings और queens के पुराने किस्से सुनाते हैं.",
+      "facts": [],
+      "source": "And the puppet shows! The 'Kathputli'! I love how they tell ancient tales of kings and queens with those brightly dressed puppets. It’s not just for kids; it’s a mesmerizing art form that’s been passed down through generations. And speaking of traditions, you absolutely have to try a camel ride! Or maybe an elephant ride?",
+      "changes": "Softened ancient tales and passed down through generations into natural Hinglish without changing the point.",
+      "source_turn": 5,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "और puppet shows! कठपुतली! मुझे बहुत पसंद है कि वो brightly dressed puppets से kings और queens के पुराने किस्से सुनाते हैं."
+    },
+    {
+      "host": "F",
+      "text": "हाँ हाँ",
+      "facts": [],
+      "source_turn": 5,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "हाँ हाँ"
+    },
+    {
+      "host": "M",
+      "text": "ये सिर्फ kids के लिए नहीं है. ये एक mesmerizing art form है, जो generations से चलता आया है.",
+      "facts": [],
+      "source": "And the puppet shows! The 'Kathputli'! I love how they tell ancient tales of kings and queens with those brightly dressed puppets. It’s not just for kids; it’s a mesmerizing art form that’s been passed down through generations. And speaking of traditions, you absolutely have to try a camel ride! Or maybe an elephant ride?",
+      "changes": "Softened ancient tales and passed down through generations into natural Hinglish without changing the point.",
+      "source_turn": 5,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "ये सिर्फ kids के लिए नहीं है. ये एक mesmerizing art form है, जो generations से चलता आया है."
+    },
+    {
+      "host": "F",
+      "text": "सही में",
+      "facts": [],
+      "source_turn": 5,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "सही में"
+    },
+    {
+      "host": "M",
+      "text": "और traditions की बात चली है, तो camel ride जरूर try करनी है! या फिर elephant ride?",
+      "facts": [],
+      "source": "And the puppet shows! The 'Kathputli'! I love how they tell ancient tales of kings and queens with those brightly dressed puppets. It’s not just for kids; it’s a mesmerizing art form that’s been passed down through generations. And speaking of traditions, you absolutely have to try a camel ride! Or maybe an elephant ride?",
+      "changes": "Softened ancient tales and passed down through generations into natural Hinglish without changing the point.",
+      "source_turn": 5,
+      "kind": "line",
+      "pause_after_ms": 520,
+      "spoken": "और traditions की बात चली है, तो camel ride जरूर try करनी है! या फिर elephant ride?"
+    },
+    {
+      "host": "F",
+      "text": "दोनों क्यों नहीं? Camel की धीमी, झूलती चाल से पूरे fairground का fantastic view मिलता है.",
+      "facts": [],
+      "source": "Why not both? The slow, swaying gait of a camel gives you a fantastic view of the entire fairground. And there’s also the rustic bullock cart ride for a truly authentic village experience. It's a bit bumpy, but so much fun! This place is all about participation. You don't just watch, you experience it firsthand.",
+      "changes": "Kept both rides and the participation idea, using casual phrases like real village experience and खुद experience करते हो.",
+      "source_turn": 6,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "दोनों क्यों नहीं? Camel की धीमी, झूलती चाल से पूरे fairground का fantastic view मिलता है."
+    },
+    {
+      "host": "M",
+      "text": "सच में?",
+      "facts": [],
+      "source_turn": 6,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "सच में?"
+    },
+    {
+      "host": "F",
+      "text": "और देसी बैलगाड़ी की ride भी है, एक real village experience के लिए. थोड़ा bumpy है, पर बहुत मज़ा है!",
+      "facts": [],
+      "source": "Why not both? The slow, swaying gait of a camel gives you a fantastic view of the entire fairground. And there’s also the rustic bullock cart ride for a truly authentic village experience. It's a bit bumpy, but so much fun! This place is all about participation. You don't just watch, you experience it firsthand.",
+      "changes": "Kept both rides and the participation idea, using casual phrases like real village experience and खुद experience करते हो.",
+      "source_turn": 6,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "और देसी बैलगाड़ी की ride भी है, एक real village experience के लिए. थोड़ा bumpy है, पर बहुत मज़ा है!"
+    },
+    {
+      "host": "M",
+      "text": "बिल्कुल",
+      "facts": [],
+      "source_turn": 6,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "बिल्कुल"
+    },
+    {
+      "host": "F",
+      "text": "ये place participation वाला है. तुम सिर्फ देखते नहीं, खुद experience करते हो.",
+      "facts": [],
+      "source": "Why not both? The slow, swaying gait of a camel gives you a fantastic view of the entire fairground. And there’s also the rustic bullock cart ride for a truly authentic village experience. It's a bit bumpy, but so much fun! This place is all about participation. You don't just watch, you experience it firsthand.",
+      "changes": "Kept both rides and the participation idea, using casual phrases like real village experience and खुद experience करते हो.",
+      "source_turn": 6,
+      "kind": "line",
+      "pause_after_ms": 480,
+      "spoken": "ये place participation वाला है. तुम सिर्फ देखते नहीं, खुद experience करते हो."
+    },
+    {
+      "host": "M",
+      "text": "Oh, for sure! तुम हाथों पर beautiful, intricate मेहंदी designs लगवा सकते हो. और artisans को काम करते देखो!",
+      "facts": [],
+      "source": "Oh, for sure! You can get beautiful, intricate henna, or Mehendi, designs painted on your hands. And look at the artisans at work! You can see potters shaping clay on their wheels, weavers creating incredible textiles, and painters crafting delicate miniature art. It’s a living museum of Rajasthani craftsmanship.",
+      "changes": "Kept the craft examples in order, but translated the formal museum line into everyday Hinglish.",
+      "source_turn": 7,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "Oh, for sure! तुम हाथों पर beautiful, intricate मेहंदी designs लगवा सकते हो. और artisans को काम करते देखो!"
+    },
+    {
+      "host": "F",
+      "text": "अरे वाह",
+      "facts": [],
+      "source_turn": 7,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "अरे वाह"
+    },
+    {
+      "host": "M",
+      "text": "Potters wheel पर clay shape कर रहे हैं, weavers incredible textiles बना रहे हैं, और painters delicate miniature art कर रहे हैं.",
+      "facts": [],
+      "source": "Oh, for sure! You can get beautiful, intricate henna, or Mehendi, designs painted on your hands. And look at the artisans at work! You can see potters shaping clay on their wheels, weavers creating incredible textiles, and painters crafting delicate miniature art. It’s a living museum of Rajasthani craftsmanship.",
+      "changes": "Kept the craft examples in order, but translated the formal museum line into everyday Hinglish.",
+      "source_turn": 7,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "पॉटर्स wheel पर clay shape कर रहे हैं, वीवर्स incredible textiles बना रहे हैं, और painters delicate miniature art कर रहे हैं."
+    },
+    {
+      "host": "F",
+      "text": "सही",
+      "facts": [],
+      "source_turn": 7,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "सही"
+    },
+    {
+      "host": "M",
+      "text": "ये राजस्थान की craftsmanship का living museum है.",
+      "facts": [],
+      "source": "Oh, for sure! You can get beautiful, intricate henna, or Mehendi, designs painted on your hands. And look at the artisans at work! You can see potters shaping clay on their wheels, weavers creating incredible textiles, and painters crafting delicate miniature art. It’s a living museum of Rajasthani craftsmanship.",
+      "changes": "Kept the craft examples in order, but translated the formal museum line into everyday Hinglish.",
+      "source_turn": 7,
+      "kind": "line",
+      "pause_after_ms": 360,
+      "spoken": "ये राजस्थान की craftsmanship का living museum है."
+    },
+    {
+      "host": "F",
+      "text": "हाँ. और truly unique souvenir ढूँढने के लिए perfect place है.",
+      "facts": [],
+      "source": "It is. And it’s the perfect place to find a truly unique souvenir. But beyond the crafts and rides, Chokhi Dhani is most famous for one thing: its legendary Rajasthani feast. Get ready for an unforgettable culinary journey.",
+      "changes": "Changed culinary journey and most famous for into a more natural Hinglish setup while keeping the feast focus.",
+      "source_turn": 8,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "हाँ. और truly unique souvenir ढूँढने के लिए perfect place है."
+    },
+    {
+      "host": "M",
+      "text": "ओहो",
+      "facts": [],
+      "source_turn": 8,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "ओहो"
+    },
+    {
+      "host": "F",
+      "text": "लेकिन crafts और rides से आगे, चोखी ढाणी सबसे ज़्यादा famous है एक चीज़ के लिए: इसकी legendary राजस्थान वाली feast. Ready हो जाओ, ये food journey याद रहने वाली है.",
+      "facts": [],
+      "source": "It is. And it’s the perfect place to find a truly unique souvenir. But beyond the crafts and rides, Chokhi Dhani is most famous for one thing: its legendary Rajasthani feast. Get ready for an unforgettable culinary journey.",
+      "changes": "Changed culinary journey and most famous for into a more natural Hinglish setup while keeping the feast focus.",
+      "source_turn": 8,
+      "kind": "line",
+      "pause_after_ms": 480,
+      "spoken": "लेकिन crafts और rides से आगे, चोखी ढाणी सबसे ज़्यादा famous है एक चीज़ के लिए: इसकी legendary राजस्थान वाली feast. Ready हो जाओ, ये food journey याद रहने वाली है."
+    },
+    {
+      "host": "M",
+      "text": "मैं तो already excited हूँ! मैंने इसके बारे में बहुत सुना है. Traditional style में serve करते हैं ना?",
+      "facts": [],
+      "source": "I'm already excited! I've heard so much about it. They serve you in the traditional style, right? Sitting on low stools, with food served on a leaf platter. It's not just a meal; it's an event showcasing Rajasthan’s legendary hospitality.",
+      "changes": "Kept the question, seating, पत्तल and hospitality point, with conversational sentence flow.",
+      "source_turn": 9,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "मैं तो already excited हूँ! मैंने इसके बारे में बहुत सुना है. Traditional style में serve करते हैं ना?"
+    },
+    {
+      "host": "F",
+      "text": "हाँ",
+      "facts": [],
+      "source_turn": 9,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "हाँ"
+    },
+    {
+      "host": "M",
+      "text": "नीचे छोटे stools पर बैठकर, और खाना पत्तल में. ये सिर्फ खाना नहीं, पूरा event है, राजस्थान की legendary hospitality दिखाने वाला.",
+      "facts": [],
+      "source": "I'm already excited! I've heard so much about it. They serve you in the traditional style, right? Sitting on low stools, with food served on a leaf platter. It's not just a meal; it's an event showcasing Rajasthan’s legendary hospitality.",
+      "changes": "Kept the question, seating, पत्तल and hospitality point, with conversational sentence flow.",
+      "source_turn": 9,
+      "kind": "line",
+      "pause_after_ms": 440,
+      "spoken": "नीचे छोटे stools पर बैठकर, और खाना पत्तल में. ये सिर्फ खाना नहीं, पूरा event है, राजस्थान की legendary hospitality दिखाने वाला."
+    },
+    {
+      "host": "F",
+      "text": "हाँ वही. Ready रहो, इतना प्यार से serve होगा कि तुम एक bite और नहीं खा पाओगे! Star, of course, दाल बाटी चूरमा है.",
+      "facts": [],
+      "source": "That’s the one. Prepare to be pampered and fed until you can't possibly eat another bite! The star of the show is, of course, Dal, Baati, and Churma. The 'Baati' are hard wheat rolls, baked to perfection and then broken up and drenched in pure ghee. You eat them with the spicy 'Dal', which is a lentil curry, and the sweet 'Churma', a powdered wheat dessert. It’s a symphony of flavours.",
+      "changes": "Adapted pampered and symphony of flavours into lively Hinglish, while preserving every food description.",
+      "source_turn": 10,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "हाँ वही. Ready रहो, इतना प्यार से serve होगा कि तुम एक bite और नहीं खा पाओगे! Star, of course, दाल बाटी चूरमा है."
+    },
+    {
+      "host": "M",
+      "text": "हम्म",
+      "facts": [],
+      "source_turn": 10,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "हम्म"
+    },
+    {
+      "host": "F",
+      "text": "बाटी गेहूँ की सख़्त rolls होती हैं, perfect bake करके तोड़ी जाती हैं, फिर pure ghee में डुबोई जाती हैं.",
+      "facts": [],
+      "source": "That’s the one. Prepare to be pampered and fed until you can't possibly eat another bite! The star of the show is, of course, Dal, Baati, and Churma. The 'Baati' are hard wheat rolls, baked to perfection and then broken up and drenched in pure ghee. You eat them with the spicy 'Dal', which is a lentil curry, and the sweet 'Churma', a powdered wheat dessert. It’s a symphony of flavours.",
+      "changes": "Adapted pampered and symphony of flavours into lively Hinglish, while preserving every food description.",
+      "source_turn": 10,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "बाटी गेहूँ की सख़्त rolls होती हैं, perfect bake करके तोड़ी जाती हैं, फिर pure ghee में डुबोई जाती हैं."
+    },
+    {
+      "host": "M",
+      "text": "वाह",
+      "facts": [],
+      "source_turn": 10,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "वाह"
+    },
+    {
+      "host": "F",
+      "text": "इन्हें spicy दाल, यानी lentil curry, और मीठे चूरमा, powdered wheat dessert, के साथ खाते हैं. हर bite में अलग ही flavour है.",
+      "facts": [],
+      "source": "That’s the one. Prepare to be pampered and fed until you can't possibly eat another bite! The star of the show is, of course, Dal, Baati, and Churma. The 'Baati' are hard wheat rolls, baked to perfection and then broken up and drenched in pure ghee. You eat them with the spicy 'Dal', which is a lentil curry, and the sweet 'Churma', a powdered wheat dessert. It’s a symphony of flavours.",
+      "changes": "Adapted pampered and symphony of flavours into lively Hinglish, while preserving every food description.",
+      "source_turn": 10,
+      "kind": "line",
+      "pause_after_ms": 480,
+      "spoken": "इन्हें spicy दाल, यानी lentil curry, और मीठे चूरमा, powdered wheat dessert, के साथ खाते हैं. हर bite में अलग ही flavour है."
+    },
+    {
+      "host": "M",
+      "text": "मेरे मुँह में तो पानी आ गया! और क्या expect करें?",
+      "facts": [],
+      "source": "My mouth is watering already! What else can we expect?",
+      "changes": "Direct meaning kept, phrased as natural Hinglish.",
+      "source_turn": 11,
+      "kind": "line",
+      "pause_after_ms": 520,
+      "spoken": "मेरे मुँह में तो पानी आ गया! और क्या expect करें?"
+    },
+    {
+      "host": "F",
+      "text": "Oh, list तो endless है! गट्टे की सब्ज़ी है, breads के कई types, जैसे बाजरे की रोटी, tasty chutneys, और बहुत कुछ.",
+      "facts": [],
+      "source": "Oh, the list is endless! There's Gatte ki Sabzi, various types of bread like Bajre ki Roti, delicious chutneys, and so much more. The servers will insist you try everything with a warm, welcoming smile. It’s a gesture called 'manuhar', a loving insistence to eat more. Don’t be shy, just enjoy it!",
+      "changes": "Kept the dish list and मनुहार explanation, replacing formal hospitality wording with casual speech.",
+      "source_turn": 12,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "Oh, list तो endless है! गट्टे की सब्ज़ी है, breads के कई types, जैसे बाजरे की रोटी, tasty chutneys, और बहुत कुछ."
+    },
+    {
+      "host": "M",
+      "text": "सही में",
+      "facts": [],
+      "source_turn": 12,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "सही में"
+    },
+    {
+      "host": "F",
+      "text": "Servers warm smile के साथ insist करेंगे कि सब try करो. इसे मनुहार कहते हैं, प्यार से बार-बार खिलाना. Shy मत होना, बस enjoy करना!",
+      "facts": [],
+      "source": "Oh, the list is endless! There's Gatte ki Sabzi, various types of bread like Bajre ki Roti, delicious chutneys, and so much more. The servers will insist you try everything with a warm, welcoming smile. It’s a gesture called 'manuhar', a loving insistence to eat more. Don’t be shy, just enjoy it!",
+      "changes": "Kept the dish list and मनुहार explanation, replacing formal hospitality wording with casual speech.",
+      "source_turn": 12,
+      "kind": "line",
+      "pause_after_ms": 280,
+      "spoken": "Servers warm smile के साथ insist करेंगे कि सब try करो. इसे मनुहार कहते हैं, प्यार से बार-बार खिलाना. Shy मत होना, बस enjoy करना!"
+    },
+    {
+      "host": "M",
+      "text": "तो चोखी ढाणी सिर्फ tourist spot नहीं है, है ना? ये celebration है.",
+      "facts": [],
+      "source": "So, Chokhi Dhani isn’t just a tourist spot, is it? It’s a celebration. It’s a way to experience the soul of Rajasthan, its colours, its flavours, its music, and its warm-hearted people, all in one evening.",
+      "changes": "Kept the reflective question and summary, making the phrasing less brochure-like.",
+      "source_turn": 13,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "तो चोखी ढाणी सिर्फ tourist spot नहीं है, है ना? ये celebration है."
+    },
+    {
+      "host": "F",
+      "text": "बिल्कुल",
+      "facts": [],
+      "source_turn": 13,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "बिल्कुल"
+    },
+    {
+      "host": "M",
+      "text": "एक evening में राजस्थान की soul feel करने का तरीका. उसके colours, flavours, music, और warm-hearted लोग, सब एक साथ.",
+      "facts": [],
+      "source": "So, Chokhi Dhani isn’t just a tourist spot, is it? It’s a celebration. It’s a way to experience the soul of Rajasthan, its colours, its flavours, its music, and its warm-hearted people, all in one evening.",
+      "changes": "Kept the reflective question and summary, making the phrasing less brochure-like.",
+      "source_turn": 13,
+      "kind": "line",
+      "pause_after_ms": 440,
+      "spoken": "एक evening में राजस्थान की soul feel करने का तरीका. उसके colours, flavours, music, और warm-hearted लोग, सब एक साथ."
+    },
+    {
+      "host": "F",
+      "text": "तुमने perfect कहा. यहाँ इस amazing state की timeless, vibrant vibe मिलती है. यहाँ memories बनती हैं.",
+      "facts": [],
+      "source": "You've said it perfectly. It captures the timeless, vibrant spirit of this incredible state. It’s a place where memories are made, where you can dance, eat, shop, and simply soak in the joyous atmosphere. So go on, explore every corner and let the magic of Chokhi Dhani sweep you off your feet!",
+      "changes": "Replaced sweep you off your feet with a natural Hinglish ending, keeping the call to explore and enjoy the atmosphere.",
+      "source_turn": 14,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "तुमने perfect कहा. यहाँ इस amazing state की timeless, vibrant vibe मिलती है. यहाँ memories बनती हैं."
+    },
+    {
+      "host": "M",
+      "text": "सही",
+      "facts": [],
+      "source_turn": 14,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "सही"
+    },
+    {
+      "host": "F",
+      "text": "तुम dance कर सकते हो, खा सकते हो, shop कर सकते हो, और बस happy माहौल enjoy कर सकते हो.",
+      "facts": [],
+      "source": "You've said it perfectly. It captures the timeless, vibrant spirit of this incredible state. It’s a place where memories are made, where you can dance, eat, shop, and simply soak in the joyous atmosphere. So go on, explore every corner and let the magic of Chokhi Dhani sweep you off your feet!",
+      "changes": "Replaced sweep you off your feet with a natural Hinglish ending, keeping the call to explore and enjoy the atmosphere.",
+      "source_turn": 14,
+      "kind": "line",
+      "pause_after_ms": 80,
+      "spoken": "तुम dance कर सकते हो, खा सकते हो, shop कर सकते हो, और बस happy माहौल enjoy कर सकते हो."
+    },
+    {
+      "host": "M",
+      "text": "हाँ हाँ",
+      "facts": [],
+      "source_turn": 14,
+      "kind": "reaction",
+      "pause_after_ms": 120,
+      "spoken": "हाँ हाँ"
+    },
+    {
+      "host": "F",
+      "text": "तो चलो, हर corner explore करो, और चोखी ढाणी की magic vibe में खो जाओ!",
+      "facts": [],
+      "source": "You've said it perfectly. It captures the timeless, vibrant spirit of this incredible state. It’s a place where memories are made, where you can dance, eat, shop, and simply soak in the joyous atmosphere. So go on, explore every corner and let the magic of Chokhi Dhani sweep you off your feet!",
+      "changes": "Replaced sweep you off your feet with a natural Hinglish ending, keeping the call to explore and enjoy the atmosphere.",
+      "source_turn": 14,
+      "kind": "line",
+      "pause_after_ms": 600,
+      "spoken": "तो चलो, हर corner explore करो, और चोखी ढाणी की magic vibe में खो जाओ!"
+    }
+  ]
+}

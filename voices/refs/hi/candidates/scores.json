@@ -74,5 +74,57 @@
       "path": "voices/refs/hi/candidates/parler_female_take00.wav",
       "auto_best": false
     }
+  ],
+  "indicf5_male": [
+    {
+      "take": 2,
+      "score": 0.8463455509137763,
+      "path": "voices/refs/hi/candidates/indicf5_male_take02.wav",
+      "auto_best": true
+    },
+    {
+      "take": 1,
+      "score": 0.8058271555935572,
+      "path": "voices/refs/hi/candidates/indicf5_male_take01.wav",
+      "auto_best": false
+    },
+    {
+      "take": 0,
+      "score": 0.7515472892537665,
+      "path": "voices/refs/hi/candidates/indicf5_male_take00.wav",
+      "auto_best": false
+    },
+    {
+      "take": 3,
+      "score": 0.7347657622197489,
+      "path": "voices/refs/hi/candidates/indicf5_male_take03.wav",
+      "auto_best": false
+    }
+  ],
+  "indicf5_female": [
+    {
+      "take": 1,
+      "score": 0.5894774796920801,
+      "path": "voices/refs/hi/candidates/indicf5_female_take01.wav",
+      "auto_best": true
+    },
+    {
+      "take": 2,
+      "score": 0.3810859241137985,
+      "path": "voices/refs/hi/candidates/indicf5_female_take02.wav",
+      "auto_best": false
+    },
+    {
+      "take": 3,
+      "score": 0.3736393284764268,
+      "path": "voices/refs/hi/candidates/indicf5_female_take03.wav",
+      "auto_best": false
+    },
+    {
+      "take": 0,
+      "score": 0.2955979178472372,
+      "path": "voices/refs/hi/candidates/indicf5_female_take00.wav",
+      "auto_best": false
+    }
   ]
 }

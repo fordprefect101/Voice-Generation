@@ -69,3 +69,6 @@ places/*/runs/*/episode.*
 voices/refs/*/candidates/*.wav
 voices/refs/hinglish/candidates/
 output/llm_spend.json
+places/*/runs/*/sections/
+places/*/runs/*/*.wav
+output/context_test/

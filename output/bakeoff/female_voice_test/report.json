@@ -1,0 +1,434 @@
+[
+  {
+    "engine": "maya_mlx",
+    "voice": "Anirban",
+    "kind": "reactions",
+    "lines": [
+      {
+        "turn": 1,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/maya_mlx_Anirban_reactions/line_01.wav",
+        "passed": true,
+        "clarity": 0.889,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "वाव, जरा चारों तरफ देखो, लग रहा है जैसे टाइम पोर्टल से निकल कर सीधे राजस्थान के किसी रंगीन बिजी विलेज के बीच आ गए हैं।"
+      },
+      {
+        "turn": 37,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/maya_mlx_Anirban_reactions/line_37.wav",
+        "passed": true,
+        "clarity": 0.963,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "मैं तो already excited हूँ, मैंने इसके बारे में बहुत सुनाए, traditional style में serve करते हैं न?"
+      }
+    ]
+  },
+  {
+    "engine": "maya_mlx",
+    "voice": "Anirban",
+    "kind": "explanations",
+    "lines": [
+      {
+        "turn": 4,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/maya_mlx_Anirban_explanations/line_04.wav",
+        "passed": true,
+        "clarity": 1.0,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "बिलकुल breathtaking और हाँ, यही feel वो create करना चाहते हैं। चोखी ढानी का literal मतलब होता है fine hamlet या special village।"
+      },
+      {
+        "turn": 18,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/maya_mlx_Anirban_explanations/line_18.wav",
+        "passed": true,
+        "clarity": 0.907,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "और घूमर डैंसर्स अपने बेहत कलरफुल घागरों में घूमती हुई। इनकी एनरजी सच में infectious है।"
+      }
+    ]
+  },
+  {
+    "engine": "maya_mlx",
+    "voice": "Jahnavi",
+    "kind": "reactions",
+    "lines": [
+      {
+        "turn": 1,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/maya_mlx_Jahnavi_reactions/line_01.wav",
+        "passed": true,
+        "clarity": 0.889,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "वाव, जरा चारों तरफ देखो, लग रहा है जैसे टाइम पोर्टल से निकल कर सीधे राजस्थान के किसी रंगीन बिजी विलिज के बीच आ गए हैं।"
+      },
+      {
+        "turn": 37,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/maya_mlx_Jahnavi_reactions/line_37.wav",
+        "passed": true,
+        "clarity": 0.864,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "मैं तो अलड़ी excited हूँ, मैंने इसके बारे में बहुत सुना है, ट्रडिशनल स्टाइल में सर्फ करते हैं न?"
+      }
+    ]
+  },
+  {
+    "engine": "maya_mlx",
+    "voice": "Jahnavi",
+    "kind": "explanations",
+    "lines": [
+      {
+        "turn": 4,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/maya_mlx_Jahnavi_explanations/line_04.wav",
+        "passed": true,
+        "clarity": 0.99,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "बिलकुल breathtaking और हाँ, यही feel वो create करना चाते हैं। चोखी ढानी का literal मतलब होता है, fine hamlet या special village।"
+      },
+      {
+        "turn": 18,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/maya_mlx_Jahnavi_explanations/line_18.wav",
+        "passed": true,
+        "clarity": 0.92,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "और घूमर डांसर्स अपने बेहत कालरफुल घागरों में घूमती हुई। इनकी एनरजी सच में infectious है।"
+      }
+    ]
+  },
+  {
+    "engine": "maya_mlx",
+    "voice": "Charvi",
+    "kind": "reactions",
+    "lines": [
+      {
+        "turn": 1,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/maya_mlx_Charvi_reactions/line_01.wav",
+        "passed": true,
+        "clarity": 0.889,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "वाव, जरा चारों तरफ देखो, लग रहा है जैसे टाइम पोर्टल से निकल कर सीधे राजस्थान के किसी रंगीन बिजी विलिज के बीच आ गए हैं।"
+      },
+      {
+        "turn": 37,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/maya_mlx_Charvi_reactions/line_37.wav",
+        "passed": true,
+        "clarity": 0.988,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "मैं तो already excited हूँ, मैंने इसके बारे में बहुत सुना है, traditional style में serve करते हैं न?"
+      }
+    ]
+  },
+  {
+    "engine": "maya_mlx",
+    "voice": "Charvi",
+    "kind": "explanations",
+    "lines": [
+      {
+        "turn": 4,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/maya_mlx_Charvi_explanations/line_04.wav",
+        "passed": true,
+        "clarity": 0.941,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "बिलकुल Brett ठीक, और हाँ यही feel वो create करना चाहते हैं। चोखी ढ़ानी का literal मतलब होता है Fine Hamlet या Special Village।"
+      },
+      {
+        "turn": 18,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/maya_mlx_Charvi_explanations/line_18.wav",
+        "passed": true,
+        "clarity": 0.92,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "और घूमर डांसर्स अपने बेहत कलरफुल घागरों में घूमती हुई। इनकी एनरजी सच में infectious है।"
+      }
+    ]
+  },
+  {
+    "engine": "maya_mlx",
+    "voice": "Tanushree",
+    "kind": "reactions",
+    "lines": [
+      {
+        "turn": 1,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/maya_mlx_Tanushree_reactions/line_01.wav",
+        "passed": true,
+        "clarity": 0.889,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "वाव, जरा चारों तरफ देखो, लग रहा है जैसे टाइम पोर्टल से निकल कर सीधे राजस्थान के किसी रंगीन बिजी विलिज के बीच आ गए हैं।"
+      },
+      {
+        "turn": 37,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/maya_mlx_Tanushree_reactions/line_37.wav",
+        "passed": true,
+        "clarity": 0.988,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "मैं तो already excited हूँ, मैंने इसके बारे में बहुत सुना है, traditional style में serve करते हैं न?"
+      }
+    ]
+  },
+  {
+    "engine": "maya_mlx",
+    "voice": "Tanushree",
+    "kind": "explanations",
+    "lines": [
+      {
+        "turn": 4,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/maya_mlx_Tanushree_explanations/line_04.wav",
+        "passed": true,
+        "clarity": 0.99,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "बिलकुल breath shaking और हाँ, यही feel वो create करना चाहते हैं। चोखी ढानी का literal मतलब होता है, fine hamlet या special village।"
+      },
+      {
+        "turn": 18,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/maya_mlx_Tanushree_explanations/line_18.wav",
+        "passed": true,
+        "clarity": 0.92,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "और घूमर डांसर्स अपने बेहत कालरफुल घागरों में घूमती हुई, इनकी एनरजी सच में infectious है।"
+      }
+    ]
+  },
+  {
+    "engine": "rumik_mlx",
+    "voice": "Ira",
+    "kind": "reactions",
+    "lines": [
+      {
+        "turn": 1,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/rumik_mlx_Ira_reactions/line_01.wav",
+        "passed": true,
+        "clarity": 0.879,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "वाव, जरा चारों तरफ देखो, लग रहा है जैसे टाइम पोटल से निकल कर सीडे राजस्थान के किसी रंगीन बिजी विलिज के बीच आ गए हैं।"
+      },
+      {
+        "turn": 37,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/rumik_mlx_Ira_reactions/line_37.wav",
+        "passed": true,
+        "clarity": 0.889,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "मैं तो already excited हूँ, मैंने इसके बारी में बहुत सुना है, ठ्रडिशनल स्टाइल में सर्फ करते हैं न।"
+      }
+    ]
+  },
+  {
+    "engine": "rumik_mlx",
+    "voice": "Ira",
+    "kind": "explanations",
+    "lines": [
+      {
+        "turn": 4,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/rumik_mlx_Ira_explanations/line_04.wav",
+        "passed": true,
+        "clarity": 0.99,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "बिलकुल breath taking और हाँ यही feel वो create करना चाहते हैं। चोखी ढानी का literal मतलब होता है fine hamlet या special village।"
+      },
+      {
+        "turn": 18,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/rumik_mlx_Ira_explanations/line_18.wav",
+        "passed": true,
+        "clarity": 0.893,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "और घूमर डांसर्स अपने बेहैद कलरफुल घाघरों में घूमती हुई। इनकी एनरजी सच में इनफेक्शिस है।"
+      }
+    ]
+  },
+  {
+    "engine": "rumik_mlx",
+    "voice": "Siya",
+    "kind": "reactions",
+    "lines": [
+      {
+        "turn": 1,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/rumik_mlx_Siya_reactions/line_01.wav",
+        "passed": false,
+        "clarity": 0.838,
+        "tries": 2,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "वाओ, जहर चारों तरफ देखो, लग रहा है जैसे टाइम पोटल से निकल कर सीधे राजस्थान के किसी रंगीन दिजी विलिज के बीच आ गए हैं।"
+      },
+      {
+        "turn": 37,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/rumik_mlx_Siya_reactions/line_37.wav",
+        "passed": true,
+        "clarity": 0.877,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "मैं तो अलरेडी excited हूँ, मैंने इसके बारे में बहुत सुना है, ट्रेडिशनल स्टाइल में सर्फ करते हैं न।"
+      }
+    ]
+  },
+  {
+    "engine": "rumik_mlx",
+    "voice": "Siya",
+    "kind": "explanations",
+    "lines": [
+      {
+        "turn": 4,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/rumik_mlx_Siya_explanations/line_04.wav",
+        "passed": true,
+        "clarity": 0.95,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "बिलकुल breath taking और हाँ, यही feel वो create करना चाहते हैं। चोखी धानी का little मतलब होता है, fine hamlet या special village।"
+      },
+      {
+        "turn": 18,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/rumik_mlx_Siya_explanations/line_18.wav",
+        "passed": true,
+        "clarity": 0.92,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "और घूमर डांसर्स अपने बेहत कलरफुल घागरों में घूमती हुई। इनकी एनरजी सच में infectious है।"
+      }
+    ]
+  },
+  {
+    "engine": "rumik_mlx",
+    "voice": "Aisha",
+    "kind": "reactions",
+    "lines": [
+      {
+        "turn": 1,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/rumik_mlx_Aisha_reactions/line_01.wav",
+        "passed": true,
+        "clarity": 0.879,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "वौ। जरा चारों तरफ देखो, लग रहा है जैसे टाइम पॉर्डल से निकल कर सीधे राजस्थान के किसी रंगीन बिजी विलेज के बीच आ गए हैं।"
+      },
+      {
+        "turn": 37,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/rumik_mlx_Aisha_reactions/line_37.wav",
+        "passed": true,
+        "clarity": 0.889,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "मैं तो अल्रीडी एक्साइटेद हूँ, मैंने इसके बारे में बहुत सुना है, ट्रडिशनल स्टाइल में सर्फ करते हैं ना।"
+      }
+    ]
+  },
+  {
+    "engine": "rumik_mlx",
+    "voice": "Aisha",
+    "kind": "explanations",
+    "lines": [
+      {
+        "turn": 4,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/rumik_mlx_Aisha_explanations/line_04.wav",
+        "passed": true,
+        "clarity": 0.98,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "बिलकुल breath taking, और हां यही feel वो create करना चाहाते हैं। चोखी धानी का literal मतलब होता है, fine hamlet या special village।"
+      },
+      {
+        "turn": 18,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/rumik_mlx_Aisha_explanations/line_18.wav",
+        "passed": true,
+        "clarity": 0.907,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "और घुमर डांसर्स अपनी बेहिद कलरफुल घागरों में घुमती हुई। इनकी एनरजी सच में infectious है।"
+      }
+    ]
+  },
+  {
+    "engine": "rumik_mlx",
+    "voice": "Zoya",
+    "kind": "reactions",
+    "lines": [
+      {
+        "turn": 1,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/rumik_mlx_Zoya_reactions/line_01.wav",
+        "passed": true,
+        "clarity": 0.869,
+        "tries": 2,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "वाव, जरा चारों तरफ देखू, लग रहा है जैसे टाइम पोर्टल से निकल कर सीधे राजस्तान के किसी रंगीन बिजी विलिज की बीच आ गए हैं।"
+      },
+      {
+        "turn": 37,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/rumik_mlx_Zoya_reactions/line_37.wav",
+        "passed": true,
+        "clarity": 1.0,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "मैं तो already excited हूँ, मैंने इसके बारे में बहुत सुना है, traditional style में serve करते हैं ना।"
+      }
+    ]
+  },
+  {
+    "engine": "rumik_mlx",
+    "voice": "Zoya",
+    "kind": "explanations",
+    "lines": [
+      {
+        "turn": 4,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/rumik_mlx_Zoya_explanations/line_04.wav",
+        "passed": true,
+        "clarity": 0.97,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "बिलकुल breath taking और हाँ ये ही feel वो create करना चाहते हैं। जोखी धानी का literal मतलब होता है fine hamlet या special village।"
+      },
+      {
+        "turn": 18,
+        "clip": "/Users/cstech20/Desktop/Personal Projects/Voice-Generation/output/bakeoff/female_voice_test/rumik_mlx_Zoya_explanations/line_18.wav",
+        "passed": true,
+        "clarity": 0.907,
+        "tries": 1,
+        "names_ok": true,
+        "problems": [],
+        "transcript": "और घूमर डांसर्ज अपने बेहेद कलरफुल घाघरों में घूमती हुई। इनकी एनरजी सच में infectious है।"
+      }
+    ]
+  }
+]

@@ -62,7 +62,8 @@ def direct(turns: list[dict], *, tag: str = "hinglish-director") -> list[dict]:
         emotion = r.get("emotion") if r.get("emotion") in EMOTIONS else "calm"
         intensity = min(3, max(1, int(r.get("intensity") or 1)))
         text = strip_tags(t["text"])
-        fish = r.get("fish_text") or ""
+        # The model sometimes copies the "M:" or "F:" label from the prompt into its text.
+        fish = re.sub(r"^((?:\[[^\]]*\]\s*)*)[MF]:\s*", r"\1", (r.get("fish_text") or "").strip())
         fell_back = not _same_words(fish, text)
         if fell_back:
             start = FISH_START.get(emotion)

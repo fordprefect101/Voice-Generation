@@ -116,3 +116,12 @@ rounds:
         tags: false
         lines: [1, 2, 5, 6, 8, 11]
         voices: {M: {builtin: Anirban}, F: {builtin: Vaidehi}}
+      D6:
+        label: "Maya, Anirban + Vaidehi, no tags, hears the last 3 spoken lines of the conversation"
+        engine: maya_mlx
+        tags: false
+        context_lines: 3
+        lines: [1, 2, 5, 6, 8, 11]
+        voices:
+          M: {builtin: Anirban, ref_audio: voices/refs/hinglish_lively/male_ref.wav, ref_text_file: voices/refs/hinglish_lively/ref_texts.json, ref_text_key: male}
+          F: {builtin: Vaidehi, ref_audio: voices/refs/hinglish_lively/female_ref.wav, ref_text_file: voices/refs/hinglish_lively/ref_texts.json, ref_text_key: female}

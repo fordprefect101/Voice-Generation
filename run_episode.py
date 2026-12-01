@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import time
 from pathlib import Path
 
@@ -47,7 +48,8 @@ def voice_config(lang: str, setup: str | None) -> dict:
         s = matrix["rounds"][rnd]["setups"][name]
         return {"engine": s["engine"], "model": s.get("model"), "voices": s["voices"],
                 "form": s.get("form", matrix["rounds"][rnd].get("form", "mixed")),
-                "tags": s.get("tags", matrix["rounds"][rnd].get("tags", False)), "tts_lang": s.get("lang", "hi")}
+                "tags": s.get("tags", matrix["rounds"][rnd].get("tags", False)), "tts_lang": s.get("lang", "hi"),
+                "context_lines": s.get("context_lines", 0)}
     p = ROOT / "config" / "languages" / f"{lang}.yaml"
     if not p.exists():
         raise SystemExit(f"No {p}. Run the Phase 2 bake-off first, or pass --setup.")
@@ -79,9 +81,35 @@ def stage_write(slug: str, run_dir: Path, lang: str) -> None:
     _write(run_dir / "critique_history.json", history)
 
 
+def stage_adapt(slug: str, run_dir: Path, lang: str) -> None:
+    """Used instead of research, angle and write when the user's own script must be kept."""
+    from pipeline.adapter import adapt_checked
+    script, history = adapt_checked(slug, lang)
+    _write(run_dir / "script.json", script)
+    _write(run_dir / "adaptation_history.json", history)
+
+
+def stage_adapt_eval(run_dir: Path, script: dict) -> None:
+    """Faithfulness to the source decides pass or fail. Length, turn size, brochure-phrase
+    and fact-id rules are for scripts we write ourselves, so they do not apply here."""
+    from evals.adapt_checks import check_adaptation, write_review
+    from evals.script_checks import check_script
+    hard = check_script(script)
+    hard["problems"] = {k: v for k, v in hard["problems"].items() if k in ("names", "hinglish", "digits")}
+    hard["passed"] = not hard["problems"]
+    adaptation = check_adaptation(script)
+    _write(run_dir / "script_eval.json", {"hard": hard, "adaptation": adaptation})
+    write_review(script, adaptation, run_dir / "script_review.md")
+    if not hard["passed"] or not adaptation["passed"]:
+        raise SystemExit(f"Adapted script failed checks. See {run_dir / 'script_review.md'}")
+
+
 def stage_script_eval(slug: str, run_dir: Path, lang: str) -> None:
     from evals.script_checks import check_script
     script = _read(run_dir / "script.json")
+    if script.get("mode") == "adapt":
+        stage_adapt_eval(run_dir, script)
+        return
     result = {"hard": check_script(script)}
     try:
         from evals.script_judge import judge
@@ -104,7 +132,12 @@ def stage_direct(slug: str, run_dir: Path, lang: str, cfg: dict) -> None:
     parsed = [ParsedTurn(index=i + 1, speaker=t["host"], text=t["text"]) for i, t in enumerate(turns)]
     pauses = assign_pause_after_ms(parsed)
     out = []
-    for t, p in zip(turns, pauses):
+    for k, (t, p) in enumerate(zip(turns, pauses)):
+        # Reactions land quickly: a short gap before one, and a short gap back to the speaker.
+        if t.get("kind") == "reaction":
+            p = 120
+        elif k + 1 < len(turns) and turns[k + 1].get("kind") == "reaction":
+            p = 80
         text = t["text"]
         if not cfg.get("tags"):
             from evals.text_normalize import strip_tags
@@ -126,6 +159,43 @@ def stage_pronounce(slug: str, run_dir: Path, lang: str) -> None:
     _write(run_dir / "spoken.json", {**script, "turns": out})
 
 
+MAX_PART_WORDS = 28
+PART_GAP_MS = 180
+MAX_CONTEXT_CLIP_MS = 12000
+
+
+def split_for_voice(text: str) -> list[str]:
+    """Break a long turn at sentence ends into parts of at most about MAX_PART_WORDS words.
+    The words themselves never change."""
+    parts: list[str] = []
+    for sentence in re.split(r"(?<=[.!?।…])\s+", text.strip()):
+        if parts and len(parts[-1].split()) + len(sentence.split()) <= MAX_PART_WORDS:
+            parts[-1] += " " + sentence
+        else:
+            parts.append(sentence)
+    return parts
+
+
+def join_parts(results: list[dict], parts: list[str], wav: Path) -> dict:
+    """Join a turn's spoken parts into one clip and combine their listen-back results."""
+    from pydub import AudioSegment
+
+    from pipeline.mix import trim_silence
+    joined = AudioSegment.empty()
+    for k, r in enumerate(results):
+        if k:
+            joined += AudioSegment.silent(duration=PART_GAP_MS, frame_rate=joined.frame_rate)
+        joined += trim_silence(AudioSegment.from_wav(r["clip"]))
+    joined.export(wav, format="wav")
+    weights = [len(p.split()) for p in parts]
+    return {"clarity": sum(r["clarity"] * w for r, w in zip(results, weights)) / sum(weights),
+            "passed": all(r["passed"] for r in results),
+            "tries": max(r["tries"] for r in results),
+            "names": [n for r in results for n in r["names"]],
+            "audio": {"problems": [x for r in results for x in r["audio"]["problems"]]},
+            "transcript": " ".join(r["transcript"] for r in results)}
+
+
 def stage_voice(slug: str, run_dir: Path, lang: str, cfg: dict) -> None:
     from pipeline.backends.base import get_engine
     from run_bakeoff import run_line, voice_from
@@ -137,14 +207,33 @@ def stage_voice(slug: str, run_dir: Path, lang: str, cfg: dict) -> None:
     voices = {h: voice_from(v) for h, v in cfg["voices"].items()}
     asr_lang = {"hing": "hi", "en": "en", "es": "es"}[lang]
     rows, t0 = [], time.time()
-    for i, t in enumerate(script["turns"], 1):
+    from pydub import AudioSegment
+    context_lines = int(cfg.get("context_lines") or 0)
+    conversation: list[tuple[str, str, str]] = []
+
+    def speak(text: str, wav: Path) -> dict:
         # A name is present if its true spelling or its speak-form is in the line;
         # listen-back always checks for the true name.
         present = [n[key] for n in names
-                   if n[key] in t["spoken"] or (speak_key and n.get(speak_key) and n[speak_key] in t["spoken"])]
-        r = run_line(engine, voices[t["host"]], t["spoken"], present,
-                     run_dir / "clips" / f"turn_{i:03d}_{t['host']}.wav",
-                     lang=cfg.get("tts_lang", "hi" if lang == "hing" else lang), asr_lang=asr_lang)
+                   if n[key] in text or (speak_key and n.get(speak_key) and n[speak_key] in text)]
+        gen = {"history": conversation[-context_lines:]} if context_lines and conversation else None
+        r = run_line(engine, voices[t["host"]], text, present, wav,
+                     lang=cfg.get("tts_lang", "hi" if lang == "hing" else lang), asr_lang=asr_lang, gen=gen)
+        # Only clean, reasonably short clips are passed on as context for the next lines.
+        if context_lines and r["passed"] and len(AudioSegment.from_wav(r["clip"])) <= MAX_CONTEXT_CLIP_MS:
+            conversation.append((voices[t["host"]].builtin, text, str(r["clip"])))
+        return r
+
+    for i, t in enumerate(script["turns"], 1):
+        wav = run_dir / "clips" / f"turn_{i:03d}_{t['host']}.wav"
+        # Adapted scripts keep the user's long turns, so those are spoken in parts and joined.
+        parts = split_for_voice(t["spoken"]) if script.get("mode") == "adapt" else [t["spoken"]]
+        if len(parts) == 1:
+            r = speak(parts[0], wav)
+        else:
+            part_results = [speak(p, run_dir / "clips" / "parts" / f"turn_{i:03d}_{t['host']}_p{k}.wav")
+                            for k, p in enumerate(parts, 1)]
+            r = join_parts(part_results, parts, wav)
         rows.append({"turn": i, "host": t["host"], "clarity": r["clarity"], "passed": r["passed"],
                      "tries": r["tries"], "names": r["names"], "audio": r["audio"]["problems"],
                      "transcript": r["transcript"]})
@@ -200,7 +289,11 @@ def main() -> None:
     ap.add_argument("--until", choices=STAGES, default="assemble")
     ap.add_argument("--setup", default=None, help="use a bake-off setup instead of config/languages")
     ap.add_argument("--no-beds", action="store_true")
+    ap.add_argument("--adapt", action="store_true",
+                    help="keep the script in places/<place>/source/ and only adapt its wording")
     args = ap.parse_args()
+    if args.adapt and args.lang == "en":
+        ap.error("--adapt needs a target language other than English")
 
     run_dir = ROOT / "places" / args.place / "runs" / args.run
     run_dir.mkdir(parents=True, exist_ok=True)
@@ -213,6 +306,9 @@ def main() -> None:
         out = OUTPUTS.get(stage)
         forced = args.from_stage is not None and k >= start
         if args.from_stage is not None and k < start:
+            continue
+        if args.adapt and stage in ("research", "angle"):
+            print(f"[{stage}] not used when adapting")
             continue
         if stage == "research":
             if (ROOT / "places" / args.place / "dossier.json").exists() and not (forced and start == 0):
@@ -228,6 +324,8 @@ def main() -> None:
             globals()[f"stage_{stage}"](args.place, run_dir, args.lang, cfg)
         elif stage == "assemble":
             stage_assemble(args.place, run_dir, args.lang, with_beds=not args.no_beds)
+        elif stage == "write" and args.adapt:
+            stage_adapt(args.place, run_dir, args.lang)
         else:
             globals()[f"stage_{stage}"](args.place, run_dir, args.lang)
         log.stage_done(stage)

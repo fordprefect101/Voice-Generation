@@ -44,6 +44,21 @@ def load_pronunciations(path: str | None = None) -> list[dict[str, str]]:
     return out
 
 
+@lru_cache(maxsize=8)
+def whole_words_only(path: str | None = None) -> bool:
+    """True when the lexicon file sets `whole_words: true`: an entry then replaces only a
+    complete word ("serve" changes "serve" but not "servers" or "preserving")."""
+    p = Path(path) if path else CONFIG_PATH
+    if not p.exists():
+        return False
+    data = yaml.safe_load(p.read_text(encoding="utf-8")) or {}
+    return bool(data.get("whole_words"))
+
+
+# A word edge: no Latin or Devanagari letter, digit or vowel sign on that side.
+_WORD_CHAR = r"[\wऀ-ॿ]"
+
+
 def place_speak_forms(slug: str, lang: str = "en") -> list[dict[str, str]]:
     """Speak-forms from places/<slug>/names.yaml for one language."""
     p = Path("places") / slug / "names.yaml"
@@ -62,6 +77,7 @@ def place_speak_forms(slug: str, lang: str = "en") -> list[dict[str, str]]:
 def reload_pronunciations() -> None:
     """Call after editing pronunciations.yaml or after an LLM writer updates it."""
     load_pronunciations.cache_clear()
+    whole_words_only.cache_clear()
 
 
 def lexicon_map(path: str | None = None) -> dict[str, str]:
@@ -73,11 +89,15 @@ _FISH_TAG = re.compile(r"\[[^\[\]]*\]")
 
 def _apply_lexicon_span(text: str, *, path: str | None = None) -> str:
     result = text
+    whole = whole_words_only(path)
     for item in load_pronunciations(path):
         frm, to = item["from"], item["to"]
         if frm.lower() == to.lower() and frm == to:
             continue
-        pattern = re.compile(re.escape(frm), re.IGNORECASE)
+        body = re.escape(frm)
+        if whole:
+            body = rf"(?<!{_WORD_CHAR}){body}(?!{_WORD_CHAR})"
+        pattern = re.compile(body, re.IGNORECASE)
 
         def _sub(_m: re.Match[str], replacement: str = to) -> str:
             return replacement

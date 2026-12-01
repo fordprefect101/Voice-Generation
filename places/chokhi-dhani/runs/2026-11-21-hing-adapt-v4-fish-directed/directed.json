@@ -1,0 +1,450 @@
+[
+  {
+    "host": "M",
+    "text": "Wow! ज़रा चारों तरफ देखो. लग रहा है जैसे time portal से निकलकर सीधे राजस्थान के किसी रंगीन, busy village के बीच आ गए हैं!",
+    "emotion": "excited",
+    "intensity": 3,
+    "fish_text": "[excited] Wow! ज़रा चारों तरफ देखो. लग रहा है जैसे [emphasis]time portal से निकलकर सीधे राजस्थान के किसी रंगीन, busy village के बीच आ गए हैं!",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "अरे वाह",
+    "emotion": "surprised",
+    "intensity": 2,
+    "fish_text": "[surprised] अरे वाह",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "ये है चोखी ढाणी, और सच में कितना spectacular है, है ना?",
+    "emotion": "awed",
+    "intensity": 2,
+    "fish_text": "ये है [emphasis]चोखी ढाणी, और सच में कितना spectacular है, है ना?",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "बिल्कुल breathtaking! और हाँ, यही feel वो create करना चाहते हैं. चोखी ढाणी का literal मतलब होता है ‘Fine Hamlet’ या ‘Special Village’.",
+    "emotion": "warm",
+    "intensity": 2,
+    "fish_text": "[warm] बिल्कुल breathtaking! और हाँ, यही feel वो create करना चाहते हैं. चोखी ढाणी का literal मतलब होता है [emphasis]‘Fine Hamlet’ या ‘Special Village’.",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "अच्छा",
+    "emotion": "curious",
+    "intensity": 1,
+    "fish_text": "[curious] अच्छा",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "ये खुद कोई ancient, historical village नहीं है.",
+    "emotion": "calm",
+    "intensity": 1,
+    "fish_text": "ये खुद कोई ancient, historical village नहीं है.",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "हम्म",
+    "emotion": "calm",
+    "intensity": 1,
+    "fish_text": "हम्म",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "ये एक बड़ा, जीता-जागता recreation है, जहाँ हर visitor को राजस्थान की culture और heritage का real taste एक ही charming place में मिले.",
+    "emotion": "warm",
+    "intensity": 2,
+    "fish_text": "ये एक बड़ा, जीता-जागता recreation है, जहाँ हर visitor को राजस्थान की culture और heritage का [emphasis]real taste एक ही charming place में मिले.",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "हवा में ही महसूस हो रहा है! सुनो… folk music, दूर से ढोल की beat, लोगों की हँसी.",
+    "emotion": "awed",
+    "intensity": 2,
+    "fish_text": "[soft awe] हवा में ही महसूस हो रहा है! सुनो… [short pause] folk music, दूर से ढोल की beat, लोगों की हँसी.",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "हाँ",
+    "emotion": "warm",
+    "intensity": 1,
+    "fish_text": "हाँ",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "और smells! मिट्टी के बर्तनों की सोंधी खुशबू, साथ में कहीं पास बनते tasty food की smell.",
+    "emotion": "excited",
+    "intensity": 2,
+    "fish_text": "[excited] और smells! मिट्टी के बर्तनों की सोंधी खुशबू, साथ में कहीं पास बनते [emphasis]tasty food की smell.",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "वाह",
+    "emotion": "awed",
+    "intensity": 1,
+    "fish_text": "[soft awe] वाह",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "सूरज ढलते ही पूरा village सैकड़ों lanterns और दीयों से glow करने लगता है. सच में magic जैसी vibe है.",
+    "emotion": "awed",
+    "intensity": 3,
+    "fish_text": "[soft awe] सूरज ढलते ही पूरा village सैकड़ों lanterns और दीयों से glow करने लगता है. सच में [emphasis]magic जैसी vibe है.",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "Exactly! पूरा concept यही है कि तुम traditional village fair वाली atmosphere में डूब जाओ. उधर देखो!",
+    "emotion": "excited",
+    "intensity": 3,
+    "fish_text": "[excited] Exactly! पूरा concept यही है कि तुम traditional village fair वाली atmosphere में डूब जाओ. [emphasis]उधर देखो!",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "अच्छा",
+    "emotion": "curious",
+    "intensity": 1,
+    "fish_text": "[curious] अच्छा",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "ये राजस्थान के famous folk performers हैं. तुम्हें कालबेलिया dancers दिखेंगे, fluid snake-like movements के साथ.",
+    "emotion": "awed",
+    "intensity": 2,
+    "fish_text": "ये राजस्थान के famous folk performers हैं. तुम्हें [emphasis]कालबेलिया dancers दिखेंगे, fluid snake-like movements के साथ.",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "सही",
+    "emotion": "warm",
+    "intensity": 1,
+    "fish_text": "सही",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "और घूमर dancers, अपने बेहद colourful घाघरों में घूमती हुई. इनकी energy सच में infectious है!",
+    "emotion": "excited",
+    "intensity": 2,
+    "fish_text": "और [emphasis]घूमर dancers, अपने बेहद colourful घाघरों में घूमती हुई. इनकी energy सच में infectious है!",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "और पपेट shows! कठपुतली! मुझे बहुत पसंद है कि वो brightly dressed पपेट्स से kings और queens के पुराने किस्से सुनाते हैं.",
+    "emotion": "excited",
+    "intensity": 3,
+    "fish_text": "[excited] और पपेट shows! कठपुतली! मुझे बहुत पसंद है कि वो brightly dressed पपेट्स से [emphasis]kings और queens के पुराने किस्से सुनाते हैं.",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "हाँ हाँ",
+    "emotion": "amused",
+    "intensity": 1,
+    "fish_text": "[chuckle] हाँ हाँ",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "ये सिर्फ kids के लिए नहीं है. ये एक mesmerizing art form है, जो generations से चलता आया है.",
+    "emotion": "awed",
+    "intensity": 2,
+    "fish_text": "ये सिर्फ kids के लिए नहीं है. ये एक [emphasis]mesmerizing art form है, जो generations से चलता आया है.",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "सही में",
+    "emotion": "warm",
+    "intensity": 1,
+    "fish_text": "सही में",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "और traditions की बात चली है, तो camel ride जरूर try करनी है! या फिर elephant ride?",
+    "emotion": "excited",
+    "intensity": 2,
+    "fish_text": "और traditions की बात चली है, तो [emphasis]camel ride जरूर try करनी है! या फिर elephant ride?",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "दोनों क्यों नहीं? Camel की धीमी, झूलती चाल से पूरे fairground का fantastic view मिलता है.",
+    "emotion": "teasing",
+    "intensity": 2,
+    "fish_text": "[playful] दोनों क्यों नहीं? Camel की धीमी, झूलती चाल से पूरे fairground का [emphasis]fantastic view मिलता है.",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "सच में?",
+    "emotion": "surprised",
+    "intensity": 1,
+    "fish_text": "[surprised] सच में?",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "और देसी बैलगाड़ी की ride भी है, एक real village experience के लिए. थोड़ा bumpy है, पर बहुत मज़ा है!",
+    "emotion": "amused",
+    "intensity": 2,
+    "fish_text": "और देसी बैलगाड़ी की ride भी है, एक real village experience के लिए. थोड़ा [emphasis]bumpy है, पर बहुत मज़ा है!",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "बिल्कुल",
+    "emotion": "warm",
+    "intensity": 1,
+    "fish_text": "बिल्कुल",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "ये place participation वाला है. तुम सिर्फ देखते नहीं, खुद experience करते हो.",
+    "emotion": "warm",
+    "intensity": 2,
+    "fish_text": "ये place [emphasis]participation वाला है. तुम सिर्फ देखते नहीं, खुद experience करते हो.",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "Oh, for sure! तुम हाथों पर beautiful, intricate मेहंदी designs लगवा सकते हो. और artisans को काम करते देखो!",
+    "emotion": "excited",
+    "intensity": 2,
+    "fish_text": "[excited] Oh, for sure! तुम हाथों पर beautiful, intricate मेहंदी designs लगवा सकते हो. और artisans को काम करते देखो!",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "अरे वाह",
+    "emotion": "surprised",
+    "intensity": 2,
+    "fish_text": "[surprised] अरे वाह",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "potters wheel पर clay shape कर रहे हैं, वीवर्स incredible textiles बना रहे हैं, और painters delicate miniature art कर रहे हैं.",
+    "emotion": "awed",
+    "intensity": 2,
+    "fish_text": "potters wheel पर clay shape कर रहे हैं, वीवर्स incredible textiles बना रहे हैं, और painters [emphasis]delicate miniature art कर रहे हैं.",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "सही",
+    "emotion": "warm",
+    "intensity": 1,
+    "fish_text": "सही",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "ये राजस्थान की craftsmanship का living museum है.",
+    "emotion": "awed",
+    "intensity": 2,
+    "fish_text": "ये राजस्थान की craftsmanship का [emphasis]living museum है.",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "हाँ. और truly unique souvenir ढूँढने के लिए perfect place है.",
+    "emotion": "warm",
+    "intensity": 2,
+    "fish_text": "हाँ. और truly unique souvenir ढूँढने के लिए [emphasis]perfect place है.",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "ओहो",
+    "emotion": "amused",
+    "intensity": 1,
+    "fish_text": "[chuckle] ओहो",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "लेकिन crafts और rides से आगे, चोखी ढाणी सबसे ज़्यादा famous है एक चीज़ के लिए: इसकी legendary राजस्थान वाली feast. Ready हो जाओ, ये food journey याद रहने वाली है.",
+    "emotion": "excited",
+    "intensity": 3,
+    "fish_text": "[excited] लेकिन crafts और rides से आगे, चोखी ढाणी सबसे ज़्यादा famous है एक चीज़ के लिए: [short pause] इसकी [emphasis]legendary राजस्थान वाली feast. Ready हो जाओ, ये food journey याद रहने वाली है.",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "मैं तो already excited हूँ! मैंने इसके बारे में बहुत सुना है. Traditional style में serve करते हैं ना?",
+    "emotion": "excited",
+    "intensity": 3,
+    "fish_text": "[excited] मैं तो already excited हूँ! मैंने इसके बारे में बहुत सुना है. [emphasis]Traditional style में serve करते हैं ना?",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "हाँ",
+    "emotion": "warm",
+    "intensity": 1,
+    "fish_text": "हाँ",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "नीचे छोटे stools पर बैठकर, और खाना पत्तल में. ये सिर्फ खाना नहीं, पूरा event है, राजस्थान की legendary hospitality दिखाने वाला.",
+    "emotion": "awed",
+    "intensity": 2,
+    "fish_text": "नीचे छोटे stools पर बैठकर, और खाना पत्तल में. ये सिर्फ खाना नहीं, [emphasis]पूरा event है, राजस्थान की legendary hospitality दिखाने वाला.",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "हाँ वही. Ready रहो, इतना प्यार से serve होगा कि तुम एक bite और नहीं खा पाओगे! Star, of course, दाल बाटी चूरमा है.",
+    "emotion": "teasing",
+    "intensity": 2,
+    "fish_text": "[playful] हाँ वही. Ready रहो, इतना प्यार से serve होगा कि तुम एक bite और नहीं खा पाओगे! Star, of course, [emphasis]दाल बाटी चूरमा है.",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "हम्म",
+    "emotion": "calm",
+    "intensity": 1,
+    "fish_text": "हम्म",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "बाटी गेहूँ की सख़्त rolls होती हैं, perfect bake करके तोड़ी जाती हैं, फिर प्योर ghee में डुबोई जाती हैं.",
+    "emotion": "warm",
+    "intensity": 2,
+    "fish_text": "बाटी गेहूँ की सख़्त rolls होती हैं, perfect bake करके तोड़ी जाती हैं, फिर [emphasis]प्योर ghee में डुबोई जाती हैं.",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "वाह",
+    "emotion": "awed",
+    "intensity": 1,
+    "fish_text": "[soft awe] वाह",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "इन्हें spicy दाल, यानी lentil curry, और मीठे चूरमा, powdered wheat dessert, के साथ खाते हैं. हर bite में अलग ही flavour है.",
+    "emotion": "warm",
+    "intensity": 2,
+    "fish_text": "इन्हें spicy दाल, यानी lentil curry, और मीठे चूरमा, powdered wheat dessert, के साथ खाते हैं. हर bite में अलग ही [emphasis]flavour है.",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "मेरे मुँह में तो पानी आ गया! और क्या expect करें?",
+    "emotion": "excited",
+    "intensity": 3,
+    "fish_text": "[excited] मेरे मुँह में तो पानी आ गया! और क्या expect करें?",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "Oh, list तो endless है! गट्टे की सब्ज़ी है, breads के कई types, जैसे बाजरे की रोटी, tasty chutneys, और बहुत कुछ.",
+    "emotion": "excited",
+    "intensity": 3,
+    "fish_text": "[excited] Oh, list तो endless है! गट्टे की सब्ज़ी है, breads के कई types, जैसे बाजरे की रोटी, [emphasis]tasty chutneys, और बहुत कुछ.",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "सही में",
+    "emotion": "surprised",
+    "intensity": 1,
+    "fish_text": "[surprised] सही में",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "Servers warm smile के साथ insist करेंगे कि सब try करो. इसे मनुहार कहते हैं, प्यार से बार-बार खिलाना. Shy मत होना, बस enjoy करना!",
+    "emotion": "warm",
+    "intensity": 2,
+    "fish_text": "Servers warm smile के साथ insist करेंगे कि सब try करो. इसे [emphasis]मनुहार कहते हैं, प्यार से बार-बार खिलाना. Shy मत होना, बस enjoy करना!",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "तो चोखी ढाणी सिर्फ tourist spot नहीं है, है ना? ये celebration है.",
+    "emotion": "awed",
+    "intensity": 2,
+    "fish_text": "तो चोखी ढाणी सिर्फ tourist spot नहीं है, है ना? ये [emphasis]celebration है.",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "बिल्कुल",
+    "emotion": "warm",
+    "intensity": 1,
+    "fish_text": "बिल्कुल",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "एक evening में राजस्थान की soul feel करने का तरीका. उसके colours, flavours, music, और warm-hearted लोग, सब एक साथ.",
+    "emotion": "warm",
+    "intensity": 2,
+    "fish_text": "एक evening में राजस्थान की [emphasis]soul feel करने का तरीका. उसके colours, flavours, music, और warm-hearted लोग, सब एक साथ.",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "तुमने perfect कहा. यहाँ इस amazing state की timeless, vibrant vibe मिलती है. यहाँ memories बनती हैं.",
+    "emotion": "warm",
+    "intensity": 2,
+    "fish_text": "[warm] तुमने perfect कहा. यहाँ इस amazing state की timeless, vibrant vibe मिलती है. यहाँ [emphasis]memories बनती हैं.",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "सही",
+    "emotion": "warm",
+    "intensity": 1,
+    "fish_text": "सही",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "तुम dance कर सकते हो, खा सकते हो, shop कर सकते हो, और बस happy माहौल enjoy कर सकते हो.",
+    "emotion": "excited",
+    "intensity": 2,
+    "fish_text": "तुम dance कर सकते हो, खा सकते हो, shop कर सकते हो, और बस [emphasis]happy माहौल enjoy कर सकते हो.",
+    "director_fallback": false
+  },
+  {
+    "host": "M",
+    "text": "हाँ हाँ",
+    "emotion": "amused",
+    "intensity": 1,
+    "fish_text": "[chuckle] हाँ हाँ",
+    "director_fallback": false
+  },
+  {
+    "host": "F",
+    "text": "तो चलो, हर corner explore करो, और चोखी ढाणी की magic vibe में खो जाओ!",
+    "emotion": "excited",
+    "intensity": 3,
+    "fish_text": "[excited] तो चलो, हर corner explore करो, और चोखी ढाणी की [emphasis]magic vibe में खो जाओ!",
+    "director_fallback": false
+  }
+]

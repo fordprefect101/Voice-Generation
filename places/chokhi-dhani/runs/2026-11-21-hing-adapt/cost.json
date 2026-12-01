@@ -1,0 +1,30 @@
+{
+  "stages": {
+    "write": {
+      "seconds": 183.7,
+      "at": "2026-11-21 18:52"
+    },
+    "script_eval": {
+      "seconds": 52.3,
+      "at": "2026-11-21 18:58"
+    },
+    "direct": {
+      "seconds": 0.0,
+      "at": "2026-11-21 18:58"
+    },
+    "pronounce": {
+      "seconds": 0.0,
+      "at": "2026-11-21 18:58"
+    },
+    "voice": {
+      "seconds": 341.9,
+      "at": "2026-11-21 19:03"
+    },
+    "assemble": {
+      "seconds": 5.5,
+      "at": "2026-11-21 19:03"
+    }
+  },
+  "llm_usd": 0.3755,
+  "total_seconds": 583.4
+}

@@ -1,0 +1,719 @@
+{
+  "summary": {
+    "turns": 56,
+    "passed": 48,
+    "mean_clarity": 0.931,
+    "mean_tries": 1.38,
+    "names_failed": [],
+    "minutes": 13.1,
+    "engine": "maya_mlx",
+    "voices": {
+      "M": {
+        "builtin": "Anirban",
+        "ref_audio": "voices/refs/hinglish_lively/male_ref.wav",
+        "ref_text_file": "voices/refs/hinglish_lively/ref_texts.json",
+        "ref_text_key": "male"
+      },
+      "F": {
+        "builtin": "Vaidehi",
+        "ref_audio": "voices/refs/hinglish_lively/female_ref.wav",
+        "ref_text_file": "voices/refs/hinglish_lively/ref_texts.json",
+        "ref_text_key": "female"
+      }
+    }
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "host": "M",
+      "clarity": 0.879,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "राजस्थान",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "वाव, जड़ा चारों तरफ देखो, लग रहा है जैसे टाइम पोर्टल से निकल कर सीधे राजस्थान के किसी रंगीन बिजी विलिज के बीच आ गये है।"
+    },
+    {
+      "turn": 2,
+      "host": "F",
+      "clarity": 0.833,
+      "passed": false,
+      "tries": 3,
+      "names": [],
+      "audio": [],
+      "transcript": "अरे वाँ"
+    },
+    {
+      "turn": 3,
+      "host": "M",
+      "clarity": 0.881,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "चोखी ढाणी",
+          "score": 88.9,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "ये है चोखी धनिंग और सच में कितना स्पेक्टाकिर है। है ना।"
+    },
+    {
+      "turn": 4,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "चोखी ढाणी",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "बिलकुल breathtaking और हाँ, यही feel वो create करना चाहते हैं। चोकी ढानी का literal मतलब होता है fine hamlet या special village।"
+    },
+    {
+      "turn": 5,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "अच्छा"
+    },
+    {
+      "turn": 6,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "ये खुद कोई ancient historical village नहीं है।"
+    },
+    {
+      "turn": 7,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": false,
+      "tries": 3,
+      "names": [],
+      "audio": [
+        "cut_off"
+      ],
+      "transcript": "हम्"
+    },
+    {
+      "turn": 8,
+      "host": "F",
+      "clarity": 0.99,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "राजस्थान",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "ये एक बड़ा जीता जाकता recreation है, जहां हर visitor को राजस्थान की culture और heritage का real taste एक ही charming place में मिले।"
+    },
+    {
+      "turn": 9,
+      "host": "M",
+      "clarity": 0.984,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "ढोल",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "हवा में ही महसूस हो रहा है। सुनो, folk music, दूर से ढोल की beat, लोगों की हसी।"
+    },
+    {
+      "turn": 10,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "हाँ?"
+    },
+    {
+      "turn": 11,
+      "host": "M",
+      "clarity": 0.937,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "और Smells मिट्टी के बरतनों की सोंधी खुश्बू, साथ में कहीं पास बनते टेस्टी फूड की स्मेल।"
+    },
+    {
+      "turn": 12,
+      "host": "F",
+      "clarity": 0.667,
+      "passed": false,
+      "tries": 3,
+      "names": [],
+      "audio": [],
+      "transcript": "वा"
+    },
+    {
+      "turn": 13,
+      "host": "M",
+      "clarity": 0.915,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "सूरज ढलते ही पूरा विलेज, सैकडों, लैंटर्न्स और दीयों से ग्लो करने लगता है। सच में magic जैसी vibe है।"
+    },
+    {
+      "turn": 14,
+      "host": "F",
+      "clarity": 0.9,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "पूरा concept यही है कि तुम traditional village fair वाली atmosphere में डूब जाओ। उधर देखो।"
+    },
+    {
+      "turn": 15,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "आच्छा"
+    },
+    {
+      "turn": 16,
+      "host": "F",
+      "clarity": 0.932,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "राजस्थान",
+          "score": 87.5,
+          "ok": true
+        },
+        {
+          "name": "कालबेलिया",
+          "score": 80.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "ये राजिस्थान के famous folk performers हैं। तुम्हें काल बेल या dancers दिखेंगे, fluid snake-like movements के साथ।"
+    },
+    {
+      "turn": 17,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "सही।"
+    },
+    {
+      "turn": 18,
+      "host": "F",
+      "clarity": 0.92,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "घूमर",
+          "score": 80.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "और Goomer Dancers अपने बेहत कलरफुल घागरों में घूमती हुई। इनकी एनरजी सच में infectious है।"
+    },
+    {
+      "turn": 19,
+      "host": "M",
+      "clarity": 0.989,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "कठपुतली",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "और Puppet Shows कठपुतली, मुझे बहुत पसंद है कि वो brightly dressed Puppets से Kings और Queens के पुराने किस से सुनाते हैं।"
+    },
+    {
+      "turn": 20,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "हाँ हाँ"
+    },
+    {
+      "turn": 21,
+      "host": "M",
+      "clarity": 0.986,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "ये सिर्फ Kids के लिए नहीं है, ये एक mesmerizing art form है जो generation से चलता आया है।"
+    },
+    {
+      "turn": 22,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "सही में,"
+    },
+    {
+      "turn": 23,
+      "host": "M",
+      "clarity": 0.935,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "और traditions की बात चली है, तो camel right जरूर try करनी है। या फिर elephant right?"
+    },
+    {
+      "turn": 24,
+      "host": "F",
+      "clarity": 0.912,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "दोनों क्यों नहीं? कैमल की धीमी जूलती चाल से पूरे फेर ग्राउंड का फैंटास्टिक व्यू मिलता है।"
+    },
+    {
+      "turn": 25,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "सच में।"
+    },
+    {
+      "turn": 26,
+      "host": "F",
+      "clarity": 0.959,
+      "passed": true,
+      "tries": 3,
+      "names": [],
+      "audio": [],
+      "transcript": "और देसी बैलगाडी की राइड भी है, एक real village experience के लिए, थोड़ा bumpy है पर बहुत मज़ा है।"
+    },
+    {
+      "turn": 27,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": false,
+      "tries": 3,
+      "names": [],
+      "audio": [
+        "cut_off"
+      ],
+      "transcript": "बिलकुल"
+    },
+    {
+      "turn": 28,
+      "host": "F",
+      "clarity": 0.984,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "ये place participation वाला है, तुम सिर्फ देखते नहीं, खोद experience करते हो।"
+    },
+    {
+      "turn": 29,
+      "host": "M",
+      "clarity": 0.977,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "मेहंदी",
+          "score": 85.7,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "ओ, for sure, तुम हाथों पर beautiful, intricate महंदी designs लगवा सकते हो और artisans को काम करते देखो।"
+    },
+    {
+      "turn": 30,
+      "host": "F",
+      "clarity": 0.833,
+      "passed": false,
+      "tries": 3,
+      "names": [],
+      "audio": [],
+      "transcript": "अरे वाह।"
+    },
+    {
+      "turn": 31,
+      "host": "M",
+      "clarity": 0.98,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "Potters wheel पर clay shape कर रहे हैं, Weavers incredible textiles बना रहे हैं और Painters delicate miniature art कर रहे हैं।"
+    },
+    {
+      "turn": 32,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 2,
+      "names": [],
+      "audio": [],
+      "transcript": "सही।"
+    },
+    {
+      "turn": 33,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "राजस्थान",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "ये राजस्थान की Craftsmanship का Living Museum है।"
+    },
+    {
+      "turn": 34,
+      "host": "F",
+      "clarity": 0.938,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "हाँ, और truly unique souvenir ढूणने के लिए perfect place है।"
+    },
+    {
+      "turn": 35,
+      "host": "M",
+      "clarity": 0.333,
+      "passed": false,
+      "tries": 3,
+      "names": [],
+      "audio": [],
+      "transcript": "ओोूू।"
+    },
+    {
+      "turn": 36,
+      "host": "F",
+      "clarity": 0.9903225806451613,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "चोखी ढाणी",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "राजस्थान",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "लेकिन crafts और rides से आगे, चोखी ढानी सबसे ज्यादा famous है एक चीज के लिए। इसकी legendary राजस्थान वाली feast। रेडी हो जाओ, ये food journey याद रहने वाली है।"
+    },
+    {
+      "turn": 37,
+      "host": "M",
+      "clarity": 0.852,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "मैं तो अल्रेडी excited हूँ, मैंने इसके बारे में बहुत सुनाएं। ट्रेडिशनल स्टाइल में सर्व करते हैं न।"
+    },
+    {
+      "turn": 38,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "हाँ"
+    },
+    {
+      "turn": 39,
+      "host": "M",
+      "clarity": 0.913,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "राजस्थान",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "पत्तल",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "नीचे छोटे स्टूल्स पर बैठ कर और खाना पत्तल में, ये सिर्फ खाना नी पूरा इवेंट है, राजस्थान की लेजिंडरी हॉस्पिटालिटी दिखाने वाला।"
+    },
+    {
+      "turn": 40,
+      "host": "F",
+      "clarity": 0.917,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "दाल बाटी चूरमा",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "हाँ, वही, रेडी रहो, इतना प्यार से सर्व होगा कि तुम एक bite और महीं खापाओगे। स्टार, ओफकॉस दाल बाटी चूरमा है।"
+    },
+    {
+      "turn": 41,
+      "host": "M",
+      "clarity": 0.667,
+      "passed": false,
+      "tries": 3,
+      "names": [],
+      "audio": [],
+      "transcript": "हम।"
+    },
+    {
+      "turn": 42,
+      "host": "F",
+      "clarity": 0.922,
+      "passed": true,
+      "tries": 2,
+      "names": [],
+      "audio": [],
+      "transcript": "बाटी गेहूं की सक्त रोल्स होती हैं, परफेक्ट बेक करके तोड़ी जाती हैं, फिर प्योर घी में डुबोई जाती हैं।"
+    },
+    {
+      "turn": 43,
+      "host": "M",
+      "clarity": 0.667,
+      "passed": false,
+      "tries": 3,
+      "names": [],
+      "audio": [],
+      "transcript": "वा"
+    },
+    {
+      "turn": 44,
+      "host": "F",
+      "clarity": 0.966,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "इन्हें spicy दाल यानि lentil curry और मीठे चूर्मा powdered wheat dessert के साथ खाते हैं। हर बाइट में अलग ही flavor है।"
+    },
+    {
+      "turn": 45,
+      "host": "M",
+      "clarity": 0.974,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "मेरे मुँ में तो पानी आ गया, और क्या expect करें।"
+    },
+    {
+      "turn": 46,
+      "host": "F",
+      "clarity": 0.887,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "गट्टे की सब्ज़ी",
+          "score": 100.0,
+          "ok": true
+        },
+        {
+          "name": "बाजरे की रोटी",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "ओ, लिस्त तो endless है। गट्टे की सबजी है, ब्रेड्स के कई टाइप्स जैसे बाजरे की रोटी, टेस्टी चटनीज और बहुत कुछ।"
+    },
+    {
+      "turn": 47,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "सही में।"
+    },
+    {
+      "turn": 48,
+      "host": "F",
+      "clarity": 0.898,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "मनुहार",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "सर्वर्ज वार्म स्माइल के साथ इंसिस्ट करेंगे कि सब ट्राइ करो। इसे मनुहार कहते हैं प्यार से बार बार खिलाना, शाय मत होना, बस इंजॉय करना।"
+    },
+    {
+      "turn": 49,
+      "host": "M",
+      "clarity": 0.98,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "चोखी ढाणी",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "तो चोखी ढणी सिर्फ tourist spot नहीं है, हना ये celebration है।"
+    },
+    {
+      "turn": 50,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 2,
+      "names": [],
+      "audio": [],
+      "transcript": "बिलकुल"
+    },
+    {
+      "turn": 51,
+      "host": "M",
+      "clarity": 0.928,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "राजस्थान",
+          "score": 100.0,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "एक evening में राजस्थान की soul feel करने का तरीका, उसके colors, flavors, music और warm hearted लोग सब एक साथ।"
+    },
+    {
+      "turn": 52,
+      "host": "F",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "तुमने perfect कहा, यहां इस amazing state की timeless, vibrant vibe मिलती है, यहां memories बनती हैं।"
+    },
+    {
+      "turn": 53,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "सही।"
+    },
+    {
+      "turn": 54,
+      "host": "F",
+      "clarity": 0.967,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "तुम डांस कर सकते हो, खा सकते हो, शॉप कर सकते हो और बस हैपी महौल एंजॉई कर सकते हो।"
+    },
+    {
+      "turn": 55,
+      "host": "M",
+      "clarity": 1.0,
+      "passed": true,
+      "tries": 1,
+      "names": [],
+      "audio": [],
+      "transcript": "हाँ हाँ"
+    },
+    {
+      "turn": 56,
+      "host": "F",
+      "clarity": 0.946,
+      "passed": true,
+      "tries": 1,
+      "names": [
+        {
+          "name": "चोखी ढाणी",
+          "score": 87.5,
+          "ok": true
+        }
+      ],
+      "audio": [],
+      "transcript": "चलो, हर corner explore करो और चोखी ढ़ानी की magic vibe में खो जाओ।"
+    }
+  ]
+}
